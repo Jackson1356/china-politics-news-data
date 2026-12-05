@@ -1,0 +1,121 @@
+{
+  "id": "20261130-local_sha_men_ri_bao_cn_fj-7d7609",
+  "source": "local_sha_men_ri_bao_cn_fj",
+  "source_name_zh": "厦门日报",
+  "source_name_en": "厦门日报",
+  "source_media_id": "cac-cn-fj-df39a14a77",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-FJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.xmnn.cn/xmxw/202611/t20261130_465126.html",
+  "title_zh": "联合国教科文组织第21届非遗大会在厦门开幕，李书磊宣读习近平主席贺信并发表主旨演讲",
+  "title_en": "UNESCO's 21st Intangible Cultural Heritage Conference Opens in Xiamen; Li Shulei Reads Xi Jinping's Congratulatory Letter and Delivers Keynote Speech",
+  "summary_zh": "11月30日，联合国教科文组织第21届非遗大会在福建厦门开幕，中宣部部长李书磊出席，宣读习近平主席贺信并作主旨演讲。",
+  "summary_en": "On November 30, UNESCO's 21st session of the Intangible Cultural Heritage Conference opened in Xiamen, Fujian. Li Shulei, head of the Publicity Department, read Xi Jinping's congratulatory letter and gave a keynote speech.",
+  "body_zh": "新华社厦门11月30日电 11月30日，联合国教科文组织第21届非遗大会在福建厦门开幕。中共中央政治局委员、中宣部部长李书磊出席开幕式，宣读习近平主席贺信并作主旨演讲。\n与会嘉宾认为，这是联合国教科文组织非遗大会首次在中国召开，习近平主席专门发来贺信，充分体现了对大会的高度重视，展示了中国与国际社会携手推进非遗保护传承利用、推动文明交流互鉴的鲜明态度和坚定决心。\n与会嘉宾表示，非遗是文化遗产不可或缺的组成部分，承载着人类的文化记忆和情感认同。当今时代，人们的生产生活方式深刻变化，为非遗保护传承利用带来新的机遇，也提出新的课题。要共同守护活态文脉，激发传承活力，弘扬非遗价值，深化交流互鉴，推动非遗这一人类文明瑰宝历久弥新、代代相传。\n本届大会于11月30日至12月5日在福建厦门举行，由联合国教科文组织主办，文化和旅游部、福建省人民政府合作举办。来自130多个国家和地区的2000余位代表注册参会。",
+  "image_url": null,
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "foreign",
+  "keywords": [
+    "非物质文化遗产",
+    "文明交流互鉴",
+    "文化传承"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "li-shulei",
+      "name_zh": "李书磊",
+      "name_en": "Li Shulei"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "institution",
+      "id": "MCT",
+      "name_zh": "文化和旅游部",
+      "name_en": "Ministry of Culture and Tourism"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ-XM",
+      "name_zh": "厦门",
+      "name_en": "Xiamen"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": "Fujian"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "非物质文化遗产",
+      "name_en": "Intangible Cultural Heritage"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文明交流互鉴",
+      "name_en": "Cultural Exchange and Mutual Learning"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文化传承",
+      "name_en": "Cultural Transmission"
+    }
+  ],
+  "tags_zh": [
+    "李书磊",
+    "习近平",
+    "文化和旅游部",
+    "厦门",
+    "福建",
+    "非物质文化遗产",
+    "文明交流互鉴",
+    "文化传承"
+  ],
+  "tags_en": [
+    "Li Shulei",
+    "Xi Jinping",
+    "Ministry of Culture and Tourism",
+    "Xiamen",
+    "Fujian",
+    "Intangible Cultural Heritage",
+    "Cultural Exchange and Mutual Learning",
+    "Cultural Transmission"
+  ],
+  "entities": {
+    "politicians": [
+      "li-shulei",
+      "xi-jinping"
+    ],
+    "institutions": [
+      "MCT"
+    ],
+    "locations": [
+      "CN-FJ-XM",
+      "CN-FJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261130-local_sha_men_ri_bao_cn_fj-7d7609",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

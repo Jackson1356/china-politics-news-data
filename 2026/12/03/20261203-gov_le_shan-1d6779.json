@@ -1,0 +1,111 @@
+{
+  "id": "20261203-gov_le_shan-1d6779",
+  "source": "gov_le_shan",
+  "source_name_zh": "乐山市政府网",
+  "source_name_en": "乐山 Government Portal",
+  "source_media_id": "gov-cn-prefecture-le_shan",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SC",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087920.htm",
+  "title_zh": "王小洪分别会见克罗地亚、卡塔尔、摩洛哥、奥地利客人",
+  "title_en": "Wang Xiaohong Meets Separately with Guests from Croatia, Qatar, Morocco and Austria",
+  "summary_zh": "12月3日，国务委员、公安部部长王小洪在香港分别会见出席国际刑警组织第94届全体大会的克罗地亚、卡塔尔、摩洛哥、奥地利执法部门负责人，就深化执法合作、打击跨国犯罪交换意见。",
+  "summary_en": "On December 3, State Councilor and Minister of Public Security Wang Xiaohong met separately in Hong Kong with law enforcement chiefs from Croatia, Qatar, Morocco and Austria attending the 94th Interpol General Assembly, discussing deeper law enforcement cooperation and joint efforts against transnational crime.",
+  "body_zh": "新华社香港12月3日电 国务委员、公安部部长王小洪3日在香港分别会见出席国际刑警组织第94届全体大会的克罗地亚警察总局局长米利纳、卡塔尔内政部助理次大臣纳伊夫、摩洛哥国家安全总局兼国土监察总局局长哈穆奇、奥地利联邦刑警总局局长霍尔泽。\n王小洪表示，前不久在北京召开的中共二十届五中全会，对持之以恒推进全面从严治党作出战略部署，充分展示了中国共产党和中国人民进一步赢得强党强国历史主动的坚定自信和奋进姿态。中方愿同各方一道，积极践行习近平主席提出的四大全球倡议，始终高举合作、创新、法治、共赢旗帜，积极呼应和支持国际刑警组织的新愿景、新使命，不断丰富执法合作形式和内涵，合力打击电信网络诈骗等跨国犯罪，为推动构建普遍安全的人类命运共同体凝聚力量。\n外方嘉宾表示，国际刑警组织第94届全体大会专业、高效、卓越，感谢中方的精心组织和周密安排，愿同中方深化沟通交流，认真落实本次大会期间达成的诸多共识，推动执法合作朝着更高水平发展。",
+  "image_url": null,
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "event_date": "2026-12-03",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "foreign",
+  "keywords": [
+    "执法合作",
+    "打击跨国犯罪",
+    "电信网络诈骗"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-xiaohong",
+      "name_zh": "王小洪",
+      "name_en": "Wang Xiaohong"
+    },
+    {
+      "kind": "institution",
+      "id": "MPS",
+      "name_zh": "公安部",
+      "name_en": "Ministry of Public Security"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HK",
+      "name_zh": "香港",
+      "name_en": "Hong Kong"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "执法合作",
+      "name_en": "Law Enforcement Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "打击跨国犯罪",
+      "name_en": "Combating Transnational Crime"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "电信网络诈骗",
+      "name_en": "Telecom and Online Fraud"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "王小洪",
+    "公安部",
+    "香港",
+    "执法合作",
+    "打击跨国犯罪",
+    "电信网络诈骗",
+    "习近平"
+  ],
+  "tags_en": [
+    "Wang Xiaohong",
+    "Ministry of Public Security",
+    "Hong Kong",
+    "Law Enforcement Cooperation",
+    "Combating Transnational Crime",
+    "Telecom and Online Fraud"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-xiaohong",
+      "xi-jinping"
+    ],
+    "institutions": [
+      "MPS"
+    ],
+    "locations": [
+      "CN-HK"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261203-gov_cn_yaowen-1d6779",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

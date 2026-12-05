@@ -1,0 +1,134 @@
+{
+  "id": "20261204-gov_cn_yaowen-cebd6e",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088008.htm",
+  "title_zh": "何立峰会见美国欧亚集团总裁布雷默",
+  "title_en": "He Lifeng Meets Eurasia Group President Ian Bremmer",
+  "summary_zh": "12月4日下午，国务院副总理何立峰在北京人民大会堂会见美国欧亚集团总裁布雷默，就中美经贸关系与磋商机制交换意见。",
+  "summary_en": "On the afternoon of Dec 4, Vice Premier He Lifeng met Eurasia Group President Ian Bremmer at the Great Hall of the People in Beijing to discuss China-US trade ties and the bilateral economic consultation mechanism.",
+  "body_zh": "新华社北京12月4日电（记者马卓言）中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。\n何立峰指出，在两国元首的战略引领下，中美建立了基于尊重、公平、对等的建设性战略稳定关系，经贸磋商亦达成了一系列互利、平衡、积极成果。下一步，拟继续发挥中美经贸磋商机制作用，通过平等对话妥善解决分歧，推动中美经贸关系持续稳定发展。希望欧亚集团等美国企业多传递理性客观声音，为深化中美经贸等领域合作发展发挥积极作用。\n布雷默表示，美中关系是当今世界最重要的双边关系，愿继续为推动美中关系发展作出努力。",
+  "image_url": null,
+  "published_at": "2026-12-04T12:00:00+00:00",
+  "event_date": "2026-12-04",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "foreign",
+  "keywords": [
+    "中美经贸关系",
+    "经贸磋商机制",
+    "战略稳定"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "he-lifeng",
+      "name_zh": "何立峰",
+      "name_en": "He Lifeng"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "布雷默",
+      "name_en": "Ian Bremmer"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中美经贸关系",
+      "name_en": "China-US Economic and Trade Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经贸磋商机制",
+      "name_en": "Trade Consultation Mechanism"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略稳定",
+      "name_en": "Strategic Stability"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "雷默",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "何立峰",
+    "布雷默",
+    "国务院",
+    "北京",
+    "中美经贸关系",
+    "经贸磋商机制",
+    "战略稳定",
+    "雷默"
+  ],
+  "tags_en": [
+    "He Lifeng",
+    "Ian Bremmer",
+    "State Council",
+    "Beijing",
+    "China-US Economic and Trade Relations",
+    "Trade Consultation Mechanism",
+    "Strategic Stability"
+  ],
+  "entities": {
+    "politicians": [
+      "he-lifeng",
+      {
+        "id": null,
+        "name_zh": "布雷默"
+      },
+      {
+        "id": null,
+        "name_zh": "雷默"
+      }
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261204-gov_cn_yaowen-cebd6e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "cpcnews",
+      "source_tier": 1,
+      "url": "http://cpc.people.com.cn/n1/2026/1205/c64094-40846167.html",
+      "title_zh": "何立峰会见美国欧亚集团总裁布雷默",
+      "published_at": "2026-12-05T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

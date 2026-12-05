@@ -1,0 +1,108 @@
+{
+  "id": "20261201-gov_huai_an-d3373e",
+  "source": "gov_huai_an",
+  "source_name_zh": "淮安市政府网",
+  "source_name_en": "淮安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaian.gov.cn/col/16655_185673/art/17960544/17960867462369oIGQ52P.html",
+  "title_zh": "淮安市人大常委会主任月度办公会召开",
+  "title_en": "Huai'an Municipal People's Congress Standing Committee Holds Monthly Directors' Office Meeting",
+  "summary_zh": "11月30日，淮安市人大常委会召开主任月度办公会，常务副主任周青主持并讲话，会议部署换届选举、立法项目调研及市十届人大一次会议筹备等工作。",
+  "summary_en": "On November 30, the Standing Committee of the Huai'an Municipal People's Congress held its monthly directors' office meeting, chaired by Deputy Director Zhou Qing, to deploy election work, legislative research and preparations for the 10th Municipal People's Congress session.",
+  "body_zh": "市人大常委会主任月度办公会召开\n11月30日，市人大常委会主任月度办公会召开。市人大常委会常务副主任、党组副书记周青主持会议并讲话。市人大常委会领导李森、吴晓丹、董国喜、王向红、朱海波，秘书长江山参加会议。\n会议传达学习习近平总书记在亚太经合组织第三十三次领导人非正式会议上的重要讲话精神，听取各委室月度工作交流汇报，并部署下一阶段相关工作。\n周青强调，要扎实推进换届选举工作，持续抓好工作落实，提前谋划投票选举全流程工作，加强部门协同和信息共享，严肃换届纪律；要开好市九届人大常委会第三十九次会议，做好立法项目调研论证，形成高质量、有针对性的调研报告，提交常委会会议作为审议参考；要做好年度工作的收官总结，做到任务清、进度清、责任清，总结提升、查漏补缺；要做好市十届人大一次会议筹备工作，提高站位、提升认识，各司其职、各尽其责，严谨细致、精益求精地做好各项准备工作。",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "party",
+  "keywords": [
+    "换届选举",
+    "人大工作",
+    "立法调研"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "周青",
+      "name_en": "Zhou Qing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-HA",
+      "name_zh": "淮安",
+      "name_en": "Huai'an"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "换届选举",
+      "name_en": "Leadership Transition Elections"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人大工作",
+      "name_en": "People's Congress Work"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "立法调研",
+      "name_en": "Legislative Research"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "周青",
+    "淮安",
+    "换届选举",
+    "人大工作",
+    "立法调研",
+    "习近平"
+  ],
+  "tags_en": [
+    "Zhou Qing",
+    "Huai'an",
+    "Leadership Transition Elections",
+    "People's Congress Work",
+    "Legislative Research"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "周青"
+      },
+      {
+        "id": null,
+        "name_zh": "江山"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-HA"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261201-gov_huai_an-d3373e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

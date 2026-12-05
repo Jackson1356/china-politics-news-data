@@ -1,0 +1,120 @@
+{
+  "id": "20261202-xinhua_gz-7bdcfe",
+  "source": "xinhua_gz",
+  "source_name_zh": "新华网 贵州",
+  "source_name_en": "Xinhua Guizhou",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://gz.news.cn/20261202/1a045398949e424981042370980f9273/c.html",
+  "title_zh": "全省基础教育工作会议暨教材工作会议召开 徐麟李炳军作批示",
+  "title_en": "Guizhou Holds Provincial Conference on Basic Education and Textbooks; Xu Lin and Li Bingjun Issue Instructions",
+  "summary_zh": "12月1日，贵州省基础教育工作会议暨教材工作会议在贵阳召开，省委书记徐麟、省长李炳军作批示，部署基础教育高质量发展和教材工作。",
+  "summary_en": "On Dec 1, Guizhou held a provincial conference on basic education and textbooks in Guiyang, where Party Secretary Xu Lin and Governor Li Bingjun issued instructions on improving education quality.",
+  "body_zh": "12月1日，全省基础教育工作会议暨教材工作会议在贵阳市召开。省委书记徐麟，省委副书记、省长李炳军作批示。省委常委、省委宣传部部长、省委教育工委书记卢雍政讲话，副省长蔡朝林主持。\n徐麟在批示中肯定了全省基础教育工作取得的成绩。他强调，要深入学习贯彻习近平总书记关于教育的重要论述和考察贵州重要讲话精神，坚决落实党的二十届五中全会决策部署，全面贯彻党的教育方针，深化大中小学思政课一体化建设，提升“马院+书院”协同育人质效，深化教育综合改革，不断开创基础教育高质量发展新局面，为走新路展风采提供坚实支撑。\n李炳军在批示中要求，要适应人口变化优化教育资源配置，以学生成长为中心深化教育教学改革，推进教育数字化，扎实抓好控辍保学动态清零、学生心理健康和体育运动，提升校长治校能力和教师专业素养，守牢校园安全底线，严格保障基础教育投入，努力为每个孩子成长成才提供更加公平更加优质的基础教育。\n会议强调，要深入贯彻习近平总书记对基础教育工作作出的重要指示精神、全国基础教育工作会议和全国教材工作会议精神，认真落实省委十三届九次全会部署要求，扎实推动基础教育和教材工作提质增效，全力以赴办好人民满意的基础教育。\n会上，省教育厅、省委编办、省发改委、省财政厅、铜仁市、贵州师范大学、贵州交通职业大学、六盘水市进行交流发言。\n省委教育工作领导小组成员单位，有关省直部门负责同志等出席。（记者 权若青）",
+  "image_url": null,
+  "published_at": "2026-12-02T12:00:00+00:00",
+  "event_date": "2026-12-01",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "welfare",
+  "keywords": [
+    "基础教育",
+    "教材建设",
+    "教育资源配置",
+    "思政课一体化"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xu-lin",
+      "name_zh": "徐麟",
+      "name_en": "Xu Lin"
+    },
+    {
+      "kind": "person",
+      "id": "li-bingjun",
+      "name_zh": "李炳军",
+      "name_en": "Li Bingjun"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GZ-GY",
+      "name_zh": "贵阳",
+      "name_en": "Guiyang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GZ",
+      "name_zh": "贵州",
+      "name_en": "Guizhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "基础教育",
+      "name_en": "Basic Education"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "教材建设",
+      "name_en": "Textbook Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "教育资源配置",
+      "name_en": "Education Resource Allocation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "思政课一体化",
+      "name_en": "Integrated Ideological and Political Education"
+    }
+  ],
+  "tags_zh": [
+    "徐麟",
+    "李炳军",
+    "贵阳",
+    "贵州",
+    "基础教育",
+    "教材建设",
+    "教育资源配置",
+    "思政课一体化"
+  ],
+  "tags_en": [
+    "Xu Lin",
+    "Li Bingjun",
+    "Guiyang",
+    "Guizhou",
+    "Basic Education",
+    "Textbook Development",
+    "Education Resource Allocation",
+    "Integrated Ideological and Political Education"
+  ],
+  "entities": {
+    "politicians": [
+      "xu-lin",
+      "li-bingjun"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GZ-GY",
+      "CN-GZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261202-xinhua_gz-7bdcfe",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

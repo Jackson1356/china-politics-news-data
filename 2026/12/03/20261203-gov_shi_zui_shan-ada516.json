@@ -1,0 +1,126 @@
+{
+  "id": "20261203-gov_shi_zui_shan-ada516",
+  "source": "gov_shi_zui_shan",
+  "source_name_zh": "石嘴山市政府网",
+  "source_name_en": "石嘴山 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shi_zui_shan",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-NX",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shizuishan.gov.cn/xwzx/zwxx/qzfxx/202612/t20261203_5425826.html",
+  "title_zh": "张雨浦会见中国人民保险集团总裁赵鹏一行",
+  "title_en": "Zhang Yupu Meets PICC President Zhao Peng and Delegation",
+  "summary_zh": "12月2日，宁夏回族自治区主席张雨浦在银川会见中国人民保险集团总裁赵鹏一行，双方就深化保险与投资合作、推动央地合作发展进行交流。",
+  "summary_en": "On Dec 2, Ningxia Chairman Zhang Yupu met PICC President Zhao Peng in Yinchuan to discuss deeper cooperation on insurance, investment and central-local development initiatives.",
+  "body_zh": "张雨浦会见中国人民保险集团总裁赵鹏一行\n12月2日，自治区党委副书记、自治区主席张雨浦在银川会见了中国人民保险集团总裁赵鹏一行。\n张雨浦代表自治区党委、政府对赵鹏一行来宁表示欢迎，向中国人保长期以来给予宁夏发展的关心支持表示感谢。他说，当前，全区上下正深入学习贯彻党的二十届五中全会和习近平总书记考察宁夏重要讲话精神，聚力高质量发展首要任务，深入实施“五大战略”，着力推动经济稳中有进、向新向优。中国人保作为金融保险领域的主力军，多年来在支持宁夏经济社会发展中充分体现了央企担当、作出了积极贡献。站在“十五五”发展的新起点上，希望中国人保继续发挥保险和投资专业优势，聚焦宁夏高质量发展的关键着力点，在数字信息、新型能源、项目建设、民生保障、防灾减灾等领域进一步深化合作，并通过先行先试创新合作领域和合作方式，携手谱写央地合作发展、造福各族群众的新篇章。\n赵鹏表示，中国人保将深入践行“人民保险、服务人民”的使命担当，充分发挥金融央企的行业带头作用，做深做实金融“五篇大文章”，加大投资力度，优化产品供给，创新金融服务，推动保险业务更好服务支持宁夏经济社会发展，为加快建设美丽新宁夏、奋力谱写中国式现代化宁夏篇章贡献金融力量。\n自治区党委常委、副主席买彦州参加会见。（记者 周一青 陈瑶）",
+  "image_url": null,
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "event_date": "2026-12-02",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "economy",
+  "keywords": [
+    "央地合作",
+    "保险与投资",
+    "高质量发展"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhang-yupu",
+      "name_zh": "张雨浦",
+      "name_en": "Zhang Yupu"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "赵鹏",
+      "name_en": "Zhao Peng"
+    },
+    {
+      "kind": "location",
+      "id": "CN-NX",
+      "name_zh": "宁夏",
+      "name_en": "Ningxia"
+    },
+    {
+      "kind": "location",
+      "id": "CN-NX-YC",
+      "name_zh": "银川",
+      "name_en": "Yinchuan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "央地合作",
+      "name_en": "Central-Local Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "保险与投资",
+      "name_en": "Insurance and Investment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高质量发展",
+      "name_en": "High-Quality Development"
+    },
+    {
+      "kind": "person",
+      "id": "mai-yanzhou",
+      "name_zh": "买彦州",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "张雨浦",
+    "赵鹏",
+    "宁夏",
+    "银川",
+    "央地合作",
+    "保险与投资",
+    "高质量发展",
+    "买彦州"
+  ],
+  "tags_en": [
+    "Zhang Yupu",
+    "Zhao Peng",
+    "Ningxia",
+    "Yinchuan",
+    "Central-Local Cooperation",
+    "Insurance and Investment",
+    "High-Quality Development"
+  ],
+  "entities": {
+    "politicians": [
+      "mai-yanzhou",
+      "zhang-yupu",
+      {
+        "id": null,
+        "name_zh": "赵鹏"
+      },
+      {
+        "id": null,
+        "name_zh": "夏重要"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-NX",
+      "CN-NX-YC"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261203-gov_shi_zui_shan-ada516",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

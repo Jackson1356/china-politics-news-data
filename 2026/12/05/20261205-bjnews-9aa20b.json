@@ -1,0 +1,108 @@
+{
+  "id": "20261205-bjnews-9aa20b",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1796448086129524.html",
+  "title_zh": "国务院安委会对沈海高速福鼎段隧道着火事故查处挂牌督办",
+  "title_en": "State Council Work Safety Committee Supervises Investigation of Fuding Tunnel Fire Accident",
+  "summary_zh": "12月5日，国务院安委会决定对沈海高速福鼎段吉坑隧道车辆着火事故查处挂牌督办，要求尽快查明原因、严肃追责并加强交通安全监管。",
+  "summary_en": "On Dec 5, the State Council Work Safety Committee supervised the investigation of a vehicle fire in Jikeng Tunnel in Fuding, Fujian, and urged strict accountability and stronger traffic safety oversight.",
+  "body_zh": "据新华社北京12月5日电 记者5日从应急管理部获悉，国务院安委会决定对沈海高速福鼎段隧道着火事故查处挂牌督办。\n12月5日上午，国务院安委会办公室召开全国安全防范工作视频会议，通报了福建宁德福鼎段吉坑隧道车辆着火事故，要求全力救治伤员，做好善后处置工作，尽快查明事故原因，严肃追究事故责任。会议强调，要深刻汲取事故教训，进一步加强道路交通运输等领域安全监管，深入排查整治风险隐患，坚决防范遏制各类重特大事故发生，切实维护人民群众生命财产安全和社会大局稳定。\n会议指出，岁末年初安全风险交织叠加，历来是事故高发期，做好安全防范工作责任重大。各地区各有关部门要时刻绷紧安全生产这根弦，清醒认识当前安全形势的严峻性复杂性，深入研判本地区本行业领域重大风险隐患和安全防范薄弱环节，采取更加坚决有力措施，层层压实安全责任，牢牢守住安全底线。要深刻汲取教训，从严管控旅游包车、货车、长途客车等重点车辆和隧道、桥梁等重点部位，严查超载超限、非法营运等违法行为，举一反三加强铁路、民航、水上等交通运输重点领域安全隐患排查整治。加强恶劣天气监测预警，强化应急响应处置，及时采取交通管控措施，严防恶劣天气引发群死群伤事故。\n会议强调，要严密防控火灾安全风险，紧盯人员密集型场所，重点整治违规动火作业、消防控制室无人值守、生命通道被占用等火灾隐患。要毫不放松加强重点行业领域安全监管，全力做好防灾减灾救灾各项工作，深入研判、科学防范超强厄尔尼诺事件致灾风险，加强低温雨雪冰冻、强对流天气、森林草原火灾等防范应对，做好抢险救援队伍、装备、物资等应急准备。",
+  "image_url": null,
+  "published_at": "2026-12-05T12:00:00+00:00",
+  "event_date": "2026-12-05",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "industry",
+  "keywords": [
+    "安全生产",
+    "事故调查",
+    "交通运输安全",
+    "挂牌督办"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": "Fujian"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "福鼎",
+      "name_en": "Fuding"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "安全生产",
+      "name_en": "Work Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "事故调查",
+      "name_en": "Accident Investigation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "交通运输安全",
+      "name_en": "Transport Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "挂牌督办",
+      "name_en": "Supervised Handling"
+    }
+  ],
+  "tags_zh": [
+    "福建",
+    "福鼎",
+    "安全生产",
+    "事故调查",
+    "交通运输安全",
+    "挂牌督办"
+  ],
+  "tags_en": [
+    "Fujian",
+    "Fuding",
+    "Work Safety",
+    "Accident Investigation",
+    "Transport Safety",
+    "Supervised Handling"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-FJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 3,
+  "cluster_id": "evt-20261205-bjnews-9aa20b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gmw",
+      "source_tier": 5,
+      "url": "https://politics.gmw.cn/2026-12/05/content_39140680.htm",
+      "title_zh": "国务院安委会对沈海高速福鼎段隧道着火事故查处挂牌督办",
+      "published_at": "2026-12-05T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

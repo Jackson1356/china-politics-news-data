@@ -1,0 +1,136 @@
+{
+  "id": "20261203-gov_tong_hua-63703e",
+  "source": "gov_tong_hua",
+  "source_name_zh": "通化市政府网",
+  "source_name_en": "通化 Government Portal",
+  "source_media_id": "gov-cn-prefecture-tong_hua",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.jl.gov.cn/yaowen/202612/t20261203_3691809.html",
+  "title_zh": "黄强胡玉亭会见国家电投集团董事长刘明胜",
+  "title_en": "Huang Qiang and Hu Yuting Meet SPIC Chairman Liu Mingsheng",
+  "summary_zh": "12月3日，吉林省委书记黄强、省长胡玉亭在长春会见国家电投集团董事长刘明胜，商谈深化清洁能源与氢能领域合作。",
+  "summary_en": "On Dec 3, Jilin Party Secretary Huang Qiang and Governor Hu Yuting met SPIC Chairman Liu Mingsheng in Changchun to discuss deeper cooperation on clean energy and hydrogen.",
+  "body_zh": "黄强胡玉亭会见国家电投集团董事长刘明胜\n12月3日，省委书记黄强，省委副书记、省长胡玉亭在长春会见国家电力投资集团有限公司董事长、党组书记刘明胜一行。\n黄强、胡玉亭向刘明胜一行表示欢迎，对国家电投集团给予吉林的大力支持表示感谢。黄强说，吉林作为国家重要清洁能源基地，肩负着维护国家能源安全的重要使命。去年双方签署战略合作协议以来，相关工作取得积极进展，吉能集团重整步伐加快，“吉电入京”项目稳步推进，我省煤电保供能力进一步增强。近年来，吉林新能源产业强势崛起，一批标志性项目顺利投产，绿色氢氨醇产能持续增加，绿醇绿氨产品成功出口。我们正在积极推进跨省区绿醇管输通道建设，努力创造更加丰富的氢能应用场景。希望国家电投集团持续深化与吉林合作，协同推进风、光、火、储、氢全链条开发，联合开展氢能领域科研攻关，把国家所需、吉林所长、国电投所能结合起来，携手为构建新型能源体系、建设能源强国作出更大贡献。\n刘明胜表示，国家电投集团将扎实践行央企职责使命，进一步加强与吉林合作，加快推进东北松辽清洁能源基地建设，积极投资布局重大项目，共同推动氢能开发利用，全力支持吉能集团转型发展，更好服务吉林高质量发展。\n刘凯参加会见。（刘宁宁）",
+  "image_url": null,
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "event_date": "2026-12-03",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "economy",
+  "keywords": [
+    "央地合作",
+    "能源安全",
+    "清洁能源",
+    "氢能产业"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "huang-qiang",
+      "name_zh": "黄强",
+      "name_en": "Huang Qiang"
+    },
+    {
+      "kind": "person",
+      "id": "hu-yuting",
+      "name_zh": "胡玉亭",
+      "name_en": "Hu Yuting"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "刘明胜",
+      "name_en": "Liu Mingsheng"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL",
+      "name_zh": "吉林",
+      "name_en": "Jilin"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL-CC",
+      "name_zh": "长春",
+      "name_en": "Changchun"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "央地合作",
+      "name_en": "Central-Local Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "能源安全",
+      "name_en": "Energy Security"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "清洁能源",
+      "name_en": "Clean Energy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "氢能产业",
+      "name_en": "Hydrogen Industry"
+    }
+  ],
+  "tags_zh": [
+    "黄强",
+    "胡玉亭",
+    "刘明胜",
+    "吉林",
+    "长春",
+    "央地合作",
+    "能源安全",
+    "清洁能源",
+    "氢能产业"
+  ],
+  "tags_en": [
+    "Huang Qiang",
+    "Hu Yuting",
+    "Liu Mingsheng",
+    "Jilin",
+    "Changchun",
+    "Central-Local Cooperation",
+    "Energy Security",
+    "Clean Energy",
+    "Hydrogen Industry"
+  ],
+  "entities": {
+    "politicians": [
+      "huang-qiang",
+      "hu-yuting",
+      {
+        "id": null,
+        "name_zh": "刘明胜"
+      },
+      {
+        "id": null,
+        "name_zh": "刘凯"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JL",
+      "CN-JL-CC"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261203-gov_tong_hua-63703e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

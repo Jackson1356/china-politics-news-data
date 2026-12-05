@@ -1,0 +1,141 @@
+{
+  "id": "20261128-local_da_zhong_wang_cn_sd-bbfe9a",
+  "source": "local_da_zhong_wang_cn_sd",
+  "source_name_zh": "大众网",
+  "source_name_en": "大众网",
+  "source_media_id": "cac-cn-sd-9149c52ad8",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-SD",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://sd.dzwww.com/sdnews/202611/t20261128_18342792.htm",
+  "title_zh": "林武周乃翔会见中国宝武客人",
+  "title_en": "Lin Wu and Zhou Naixiang Meet China Baowu Delegation",
+  "summary_zh": "11月27日下午，山东省委书记林武、省长周乃翔在济南会见中国宝武董事长胡望明、总经理侯安贵一行，就项目合作和钢铁产业升级交换意见。",
+  "summary_en": "On Nov 27, Shandong Party Secretary Lin Wu and Governor Zhou Naixiang met China Baowu Chairman Hu Wangming and General Manager Hou Angui in Jinan to discuss project cooperation and steel industry upgrading.",
+  "body_zh": "大众新闻\n11月27日下午，省委书记林武，省委副书记、省长周乃翔在济南会见了中国宝武党委书记、董事长胡望明和总经理、党委副书记侯安贵一行。林武、胡望明分别介绍了山东省、中国宝武发展情况，围绕加强项目合作、优化产业布局、推动钢铁产业高端化智能化绿色化发展等交换了意见，表示将进一步深化交流合作，推动各项工作落实落地，努力实现互利共赢。省领导张海波、单义、孙喜民参加。\n审核：迟斌",
+  "image_url": null,
+  "published_at": "2026-11-28T12:00:00+00:00",
+  "event_date": "2026-11-27",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "economy",
+  "keywords": [
+    "项目合作",
+    "产业布局",
+    "钢铁产业升级"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "lin-wu",
+      "name_zh": "林武",
+      "name_en": "Lin Wu"
+    },
+    {
+      "kind": "person",
+      "id": "zhou-naixiang",
+      "name_zh": "周乃翔",
+      "name_en": "Zhou Naixiang"
+    },
+    {
+      "kind": "institution",
+      "id": "BAOWU",
+      "name_zh": "中国宝武",
+      "name_en": "China Baowu"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-JN",
+      "name_zh": "济南",
+      "name_en": "Jinan"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD",
+      "name_zh": "山东",
+      "name_en": "Shandong"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "项目合作",
+      "name_en": "Project Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业布局",
+      "name_en": "Industrial Layout"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "钢铁产业升级",
+      "name_en": "Steel Industry Upgrading"
+    },
+    {
+      "kind": "person",
+      "id": "zhang-haibo",
+      "name_zh": "张海波",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": "shan-yi-shandong",
+      "name_zh": "单义",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "林武",
+    "周乃翔",
+    "中国宝武",
+    "济南",
+    "山东",
+    "项目合作",
+    "产业布局",
+    "钢铁产业升级",
+    "张海波",
+    "单义"
+  ],
+  "tags_en": [
+    "Lin Wu",
+    "Zhou Naixiang",
+    "China Baowu",
+    "Jinan",
+    "Shandong",
+    "Project Cooperation",
+    "Industrial Layout",
+    "Steel Industry Upgrading"
+  ],
+  "entities": {
+    "politicians": [
+      "zhou-naixiang",
+      "shan-yi-shandong",
+      "lin-wu",
+      "zhang-haibo",
+      {
+        "id": null,
+        "name_zh": "孙喜民"
+      }
+    ],
+    "institutions": [
+      "BAOWU"
+    ],
+    "locations": [
+      "CN-SD-JN",
+      "CN-SD"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261128-local_da_zhong_wang_cn_sd-bbfe9a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "20261204-paper_zhengjing-b895d1",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34625805",
+  "title_zh": "中央纪委国家监委召开河北暗访调研情况反馈会",
+  "title_en": "CCDI and National Supervisory Commission Holds Feedback Meeting on Hebei Undercover Inspections",
+  "summary_zh": "12月4日，中央纪委国家监委向河北省市两级纪委监委反馈群众身边不正之风和腐败问题集中整治暗访调研情况，刘金国出席并讲话。",
+  "summary_en": "On Dec 4, the CCDI and National Supervisory Commission gave feedback to Hebei's provincial and municipal discipline inspection commissions on undercover inspections of rectification work on misconduct and corruption around the public; Liu Jinguo attended and spoke.",
+  "body_zh": "中央纪委国家监委召开河北暗访调研情况反馈会\n新华社\n近期，中央纪委国家监委派出11个工作组，不打招呼、直插村居，用15天时间，深入河北省167个县市区，暗访调研群众身边不正之风和腐败问题集中整治情况。12月4日，中央纪委国家监委向河北省市两级纪委监委反馈情况，中共中央书记处书记、中央纪委副书记刘金国出席会议并讲话。\n刘金国说，集中整治抓了近三年，各方面反响很好，但群众切身感受如何、还有什么期待和建议，下步怎样抓更好，光在办公室看材料不行。从调研看，河北集中整治成效明显，同时问题也不少，有些还很突出。河北要狠抓整改，实打实解决问题，努力把“样本”变成“样板”。其他地方也要举一反三改进工作。\n刘金国强调，三年集中整治只是开始，转入常态化后还要毫不放松抓下去。要深入学习贯彻习近平党建思想和党的二十届五中全会精神，保持整治力度不减、盯住突出问题不放，下更大气力抓好县乡村，从严从实推进案件查办、项目整治、民生信访化解等工作，确保集中整治大见成效、常态整治良好开局。",
+  "image_url": null,
+  "published_at": "2026-12-04T12:00:00+00:00",
+  "event_date": "2026-12-04",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "discipline",
+  "keywords": [
+    "集中整治",
+    "反腐败",
+    "群众身边不正之风"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "liu-jinguo",
+      "name_zh": "刘金国",
+      "name_en": "Liu Jinguo"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中央纪委国家监委",
+      "name_en": "Central Commission for Discipline Inspection and National Supervisory Commission"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HE",
+      "name_zh": "河北",
+      "name_en": "Hebei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "集中整治",
+      "name_en": "Concentrated Rectification"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "反腐败",
+      "name_en": "Anti-Corruption"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "群众身边不正之风",
+      "name_en": "Misconduct Harming the Public"
+    }
+  ],
+  "tags_zh": [
+    "刘金国",
+    "中央纪委国家监委",
+    "河北",
+    "集中整治",
+    "反腐败",
+    "群众身边不正之风"
+  ],
+  "tags_en": [
+    "Liu Jinguo",
+    "Central Commission for Discipline Inspection and National Supervisory Commission",
+    "Hebei",
+    "Concentrated Rectification",
+    "Anti-Corruption",
+    "Misconduct Harming the Public"
+  ],
+  "entities": {
+    "politicians": [
+      "liu-jinguo"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HE"
+    ],
+    "companies": [
+      {
+        "name_zh": "中央纪委国家监委",
+        "name_en": "Central Commission for Discipline Inspection and National Supervisory Commission"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261204-paper_zhengjing-b895d1",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "cpcnews",
+      "source_tier": 1,
+      "url": "http://cpc.people.com.cn/n1/2026/1205/c64094-40846165.html",
+      "title_zh": "中央纪委国家监委召开河北暗访调研情况反馈会",
+      "published_at": "2026-12-05T12:00:00+00:00"
+    },
+    {
+      "source": "peoples_he",
+      "source_tier": 3,
+      "url": "http://he.people.com.cn/n2/2026/1205/c192235-41770614.html",
+      "title_zh": "中央纪委国家监委召开河北暗访调研情况反馈会",
+      "published_at": "2026-12-05T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

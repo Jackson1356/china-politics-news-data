@@ -1,0 +1,92 @@
+{
+  "id": "20261130-gov_cn_yaowen-b78e83",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087659.htm",
+  "title_zh": "我国已建成幸福河湖5522条",
+  "title_en": "China Has Built 5,522 'Happy Rivers and Lakes'",
+  "summary_zh": "11月30日，国务院新闻办举行发布会，水利部介绍全面推行河长制十周年情况：全国建成幸福河湖5522条，清理整治河湖问题31.5万个，并将在2027年开展首轮全国河湖普查。",
+  "summary_en": "At a Nov 30 press briefing, the Ministry of Water Resources marked the 10th anniversary of the river chief system, reporting 5,522 'happy rivers and lakes' built, 315,000 illegal occupation, construction, mining and dumping cases rectified, and a first nationwide survey of rivers and lakes planned for 2027.",
+  "body_zh": "国务院新闻办今天（11月30日）举行新闻发布会，水利部相关负责人介绍了全面推行河长制十周年的有关情况。\n十年来，全国建成幸福河湖5522条；累计清理整治乱占、乱建、乱采、乱堆问题31.5万个，清除阻水围堤2.1万公里，清理垃圾超1亿吨。\n十年来，我国河长体系全面建立、机制运转高效。推动解决了一大批长期想解决而没有解决的河湖保护治理难题。下一步，我国将建立河湖定期普查制度，首轮全国河湖普查将在2027年开展，摸清全国河湖“家底”。此外，我国还将积极推进新技术应用，到2027年，基本构建起全链条监测感知网，为各级河长湖长履职提供技术支撑。",
+  "image_url": null,
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "welfare",
+  "keywords": [
+    "河长制",
+    "幸福河湖",
+    "河湖生态治理"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "SCIO",
+      "name_zh": "国务院新闻办",
+      "name_en": "State Council Information Office"
+    },
+    {
+      "kind": "institution",
+      "id": "MWR",
+      "name_zh": "水利部",
+      "name_en": "Ministry of Water Resources"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "河长制",
+      "name_en": "River Chief System"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "幸福河湖",
+      "name_en": "Happy Rivers and Lakes"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "河湖生态治理",
+      "name_en": "River and Lake Governance"
+    }
+  ],
+  "tags_zh": [
+    "国务院新闻办",
+    "水利部",
+    "河长制",
+    "幸福河湖",
+    "河湖生态治理"
+  ],
+  "tags_en": [
+    "State Council Information Office",
+    "Ministry of Water Resources",
+    "River Chief System",
+    "Happy Rivers and Lakes",
+    "River and Lake Governance"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "SCIO",
+      "MWR"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261130-gov_cn_yaowen-b78e83",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

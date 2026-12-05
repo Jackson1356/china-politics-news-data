@@ -1,0 +1,136 @@
+{
+  "id": "20261202-gov_cn_yaowen-21a56e",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://tv.cctv.com/2026/12/02/VIDEi9Cl6xooFkxPn91nYOvl261202.shtml",
+  "title_zh": "李强同主要国际经济组织负责人举行“1+10”对话会",
+  "title_en": "Li Qiang Holds \"1+10\" Dialogue with Heads of Major International Economic Organizations",
+  "summary_zh": "12月2日，国务院总理李强在厦门同主要国际经济组织负责人举行“1+10”对话会，就开放合作、全球经济治理与多边主义交换意见。",
+  "summary_en": "On December 2, Premier Li Qiang held a \"1+10\" dialogue in Xiamen with heads of major international economic organizations, exchanging views on open cooperation, global economic governance and multilateralism.",
+  "body_zh": "主要内容\n央视网消息（新闻联播）：12月2日，国务院总理李强在厦门同主要国际经济组织负责人举行“1+10”对话会。新开发银行、世界银行、国际货币基金组织、世贸组织、联合国贸发会议、国际劳工组织、经合组织、国际清算银行、金融稳定理事会和亚投行负责人出席。\n李强指出，近年来，中国高质量发展成效不断增强，对世界经济的贡献正从“规模与数量”向“质量与效益”跃升。中国作为超级买家、超级卖家、创新大国，为世界经济提供了可预期的确定力量、可信赖的稳定力量、可负担的赋能力量。中方愿同各方一道，共同坚持开放合作的正确方向，加力推动经济治理的提质增效，积极营造普惠包容的发展环境，更好发挥科技创新的赋能作用，惠及世界人民。\n各组织负责人表示，中国经济保持韧性和增长，是世界经济的稳定力量和重要引擎。中国“十五五”规划为世界提供合作机遇，愿同中方加强各领域合作，维护多边主义和供应链稳定。\n吴政隆参加活动。",
+  "image_url": null,
+  "published_at": "2026-12-02T12:00:00+00:00",
+  "event_date": "2026-12-02",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "economy",
+  "keywords": [
+    "开放合作",
+    "全球经济治理",
+    "高质量发展",
+    "多边主义"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "li-qiang",
+      "name_zh": "李强",
+      "name_en": "Li Qiang"
+    },
+    {
+      "kind": "person",
+      "id": "wu-zhenglong",
+      "name_zh": "吴政隆",
+      "name_en": "Wu Zhenglong"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ-XM",
+      "name_zh": "厦门",
+      "name_en": "Xiamen"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "开放合作",
+      "name_en": "Open Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全球经济治理",
+      "name_en": "Global Economic Governance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高质量发展",
+      "name_en": "High-quality Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "多边主义",
+      "name_en": "Multilateralism"
+    }
+  ],
+  "tags_zh": [
+    "李强",
+    "吴政隆",
+    "国务院",
+    "厦门",
+    "开放合作",
+    "全球经济治理",
+    "高质量发展",
+    "多边主义"
+  ],
+  "tags_en": [
+    "Li Qiang",
+    "Wu Zhenglong",
+    "State Council",
+    "Xiamen",
+    "Open Cooperation",
+    "Global Economic Governance",
+    "High-quality Development",
+    "Multilateralism"
+  ],
+  "entities": {
+    "politicians": [
+      "wu-zhenglong",
+      "li-qiang"
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-FJ-XM"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261202-gov_cn_yaowen-21a56e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087805.htm",
+      "title_zh": "李强同主要国际经济组织负责人举行“1+10”对话会",
+      "published_at": "2026-12-02T12:00:00+00:00"
+    },
+    {
+      "source": "gov_chang_de",
+      "source_tier": null,
+      "url": "http://www.hunan.gov.cn/hnszf/hnyw/ywtj/202612/t20261203_34117875.html",
+      "title_zh": "李强同主要国际经济组织负责人举行“1+10”对话会",
+      "published_at": "2026-12-03T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

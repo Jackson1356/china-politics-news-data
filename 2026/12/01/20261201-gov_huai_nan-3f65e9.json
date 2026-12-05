@@ -1,0 +1,100 @@
+{
+  "id": "20261201-gov_huai_nan-3f65e9",
+  "source": "gov_huai_nan",
+  "source_name_zh": "淮南市政府网",
+  "source_name_en": "淮南 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_nan",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-AH",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huainan.gov.cn/zwgk/jrhn/1261146703.html",
+  "title_zh": "淮南市十七届人大常委会举行第三十九次会议",
+  "title_en": "Huainan Municipal People's Congress Standing Committee Holds 39th Session",
+  "summary_zh": "11月30日，淮南市十七届人大常委会举行第三十九次会议，决定2027年1月中下旬召开市十八届人大一次会议，并表决通过人事任免事项。",
+  "summary_en": "On Nov 30, Huainan's 17th Municipal People's Congress Standing Committee held its 39th session, deciding to convene the first session of the 18th congress in mid-to-late January 2027 and approving personnel appointments.",
+  "body_zh": "市十七届人大常委会举行第三十九次会议\n决定2027年1月中下旬召开市十八届人大一次会议 陈儒江出席\n11月30日下午，市十七届人大常委会举行第三十九次会议。市人大常委会主任陈儒江出席并主持第一次全体会议。市人大常委会副主任夏智明，秘书长束学叁出席会议；副主任张友贤出席并主持第二次全体会议。\n市人民政府副市长陈长勇，市中级人民法院院长潘晓晖，市人民检察院检察长朱瑞文，市监察委员会负责同志，市人大常委会各工委室负责同志，各县区人大常委会、毛集实验区人大工委负责同志，部分省市人大代表列席会议。\n会议表决通过了关于召开市十八届人大一次会议的决定，决定2027年1月中下旬在市政务中心召开淮南市第十八届人民代表大会第一次会议。\n会议表决通过了市政府关于市十七届人大六次会议议案和代表建议、批评、意见办理情况的报告，市政府关于2026年市人大常委会审议意见办理情况的报告，关于个别代表的代表资格审查报告。会议还表决通过了人事任免事项。会议审议了《淮南市城市更新条例（草案修改稿）》。\n会议强调，市十八届人大一次会议是在全市上下深入学习贯彻党的二十届五中全会精神，全面落实省市第十二次党代会部署要求，奋力谱写中国式现代化淮南篇章的关键时期，召开的一次十分重要的会议，是全市人民政治生活中的一件大事。大家要提高政治站位，依法履职尽责，共同把这次会议开成一次解放思想、民主团结、求真务实的大会，为推动淮南高质量发展作出自己应有的贡献。\n（记者 朱庆磊）",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "party",
+  "keywords": [
+    "人大会议",
+    "人事任免",
+    "城市更新"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "陈儒江",
+      "name_en": "Chen Rujiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-AH-HN",
+      "name_zh": "淮南",
+      "name_en": "Huainan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人大会议",
+      "name_en": "People's Congress Session"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事任免",
+      "name_en": "Personnel Appointments"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "城市更新",
+      "name_en": "Urban Renewal"
+    }
+  ],
+  "tags_zh": [
+    "陈儒江",
+    "淮南",
+    "人大会议",
+    "人事任免",
+    "城市更新"
+  ],
+  "tags_en": [
+    "Chen Rujiang",
+    "Huainan",
+    "People's Congress Session",
+    "Personnel Appointments",
+    "Urban Renewal"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "陈儒江"
+      },
+      {
+        "id": null,
+        "name_zh": "张友贤"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-AH-HN"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261201-gov_huai_nan-3f65e9",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

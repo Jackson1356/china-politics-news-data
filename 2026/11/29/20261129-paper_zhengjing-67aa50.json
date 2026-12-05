@@ -1,0 +1,93 @@
+{
+  "id": "20261129-paper_zhengjing-67aa50",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34588644",
+  "title_zh": "2027年度国考公共科目笔试举行，270.4万人参加",
+  "title_en": "2027 National Civil Service Exam Written Test Held, 2.704 Million Candidates Sit",
+  "summary_zh": "11月29日，中央机关及其直属机构2027年度考试录用公务员公共科目笔试在全国248个城市同时举行，270.4万人参加，参考率约88.6%，考录比约76:1。",
+  "summary_en": "On Nov 29, the written test for the 2027 national civil service exam was held simultaneously in 248 cities across China, with 2.704 million candidates sitting the test, an attendance rate of about 88.6% and roughly 76 applicants per vacancy.",
+  "body_zh": "2027年度国考公共科目笔试举行，270.4万人参加\n陈钰洁、张芊芊/央视新闻\n中央机关及其直属机构2027年度考试录用公务员公共科目笔试今天在全国31个省（自治区、直辖市）的248个城市、103494个考场同时举行，270.4万人参加考试，参考率约为88.6%，参加考试人数与录用计划数之比约为76:1，有29万名监考、巡考和考务工作人员提供服务保障。\n各地区各有关部门按照统一部署，加强领导、精心组织、密切配合，优化考试服务、防范考试作弊，营造了公平、公正、安全的考试环境。广大考生认真遵守考试纪律，诚实参考、文明参考，总体考试秩序井然、考风考纪良好。",
+  "image_url": null,
+  "published_at": "2026-11-29T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "personnel",
+  "keywords": [
+    "公务员考试",
+    "公务员招录",
+    "考风考纪"
+  ],
+  "tags": [
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "公务员考试",
+      "name_en": "Civil Service Examination"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "公务员招录",
+      "name_en": "Civil Service Recruitment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "考风考纪",
+      "name_en": "Exam Discipline"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "万人",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "公务员考试",
+    "公务员招录",
+    "考风考纪",
+    "万人"
+  ],
+  "tags_en": [
+    "Civil Service Examination",
+    "Civil Service Recruitment",
+    "Exam Discipline"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "万人"
+      }
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261129-paper_zhengjing-67aa50",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "local_yang_zi_wan_bao_wang_cn_js",
+      "source_tier": 3,
+      "url": "https://www.yzwb.net/news/txs/202611/t20261129_417516.html",
+      "title_zh": "2027年度国考公共科目笔试举行 270.4万人参加",
+      "published_at": "2026-11-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}
