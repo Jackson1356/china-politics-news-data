@@ -1,0 +1,107 @@
+{
+  "id": "20261201-cpcnews-d859ab",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1201/c64387-40843581.html",
+  "title_zh": "前10月完成交通固定资产投资2.75万亿元",
+  "title_en": "China Completes 2.75 Trillion Yuan in Transportation Fixed-Asset Investment in First 10 Months",
+  "summary_zh": "11月30日，交通运输部新闻发布会通报，1至10月完成营业性货运量480.1亿吨、交通固定资产投资2.75万亿元，投资新增长点凸显。",
+  "summary_en": "At a Ministry of Transport press conference on Nov 30, officials reported 48.01 billion tons of commercial freight and 2.75 trillion yuan in transportation fixed-asset investment in the first 10 months of the year, with new investment growth drivers emerging.",
+  "body_zh": "投资新增长点凸显\n本报北京11月30日电 （记者韩鑫）“今年以来，交通运输经济运行总体平稳，主要指标均实现不同程度增长。”11月30日，交通运输部例行新闻发布会上，交通运输部综合规划司副司长刘东给出一组数据——\n货运量保持增长。1至10月，完成营业性货运量480.1亿吨，同比增长2.2%。其中，中欧班列开行列数等增速在10%以上，国际运输显示出较强韧性。\n港口货物吞吐量稳定增长。1至10月，完成港口货物吞吐量140.0亿吨，同比增长0.7%。\n跨区域人员流动量持续增加。1至10月，完成跨区域人员流动量573.7亿人次，同比增长0.9%。\n交通固定资产投资规模保持高位。1至10月，完成交通固定资产投资2.75万亿元。投资新增长点凸显，前10月公路水路基础设施更新和数智化改造完成投资6677亿元，占公路水路投资比重为33.4%。\n综合交通枢纽是现代化综合交通运输体系的重要组成。“‘十五五’时期，综合交通枢纽发展进入系统优化、集成融合、更新提质的新阶段。”刘东介绍。\n交通运输是人工智能创新应用的重要领域。今年6月，交通运输部等5部门印发《“人工智能+交通运输”典型应用场景创新行动方案》，目前已正式推出首批354个典型应用场景项目。\n得益于政策体系加快完善、保障能力持续增强，今年以来，新能源重卡规模化应用取得积极进展。1至10月，我国新能源重卡市场渗透率达39.8%，其中，10月单月渗透率达57%，成为交通运输绿色转型的一抹亮色。\n《 人民日报 》（ 2026年12月01日 07 版）",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "economy",
+  "keywords": [
+    "交通固定资产投资",
+    "货运物流",
+    "绿色转型",
+    "人工智能应用"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MOT",
+      "name_zh": "交通运输部",
+      "name_en": "Ministry of Transport"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "交通固定资产投资",
+      "name_en": "Transportation Fixed-Asset Investment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "货运物流",
+      "name_en": "Freight Logistics"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "绿色转型",
+      "name_en": "Green Transition"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能应用",
+      "name_en": "AI Application"
+    }
+  ],
+  "tags_zh": [
+    "交通运输部",
+    "北京",
+    "交通固定资产投资",
+    "货运物流",
+    "绿色转型",
+    "人工智能应用"
+  ],
+  "tags_en": [
+    "Ministry of Transport",
+    "Beijing",
+    "Transportation Fixed-Asset Investment",
+    "Freight Logistics",
+    "Green Transition",
+    "AI Application"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "刘东"
+      }
+    ],
+    "institutions": [
+      "MOT"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261201-cpcnews-d859ab",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

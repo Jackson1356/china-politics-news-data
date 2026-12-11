@@ -1,0 +1,119 @@
+{
+  "id": "20261203-gov_cn_yaowen-1c0112",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087964.htm",
+  "title_zh": "王毅同卢森堡副首相兼外交大臣贝泰尔会谈",
+  "title_en": "Wang Yi Holds Talks with Luxembourg Deputy Prime Minister and Foreign Minister Bettel",
+  "summary_zh": "12月3日，中共中央政治局委员、外交部长王毅在北京同卢森堡副首相兼外交大臣贝泰尔会谈，双方表示将以明年两国建交55周年为契机推动中卢关系发展。",
+  "summary_en": "On Dec 3, Chinese Foreign Minister Wang Yi held talks in Beijing with Luxembourg Deputy Prime Minister and Foreign Minister Xavier Bettel, with both sides pledging to advance bilateral ties ahead of the 55th anniversary of diplomatic relations next year.",
+  "body_zh": "新华社北京12月3日电 中共中央政治局委员、外交部长王毅3日在北京同卢森堡副首相兼外交大臣贝泰尔会谈。\n王毅表示，中国和卢森堡共同走出了一条不同国情、不同大小国家互利共赢、和谐相处的成功道路。中方愿同卢方以明年两国建交55周年为契机，推动中卢关系迈上新台阶，也为中欧关系健康稳定发展作出新贡献。\n贝泰尔表示，卢方坚定奉行一个中国政策。愿同中方深化航空物流、人工智能等领域交流合作，加强多边协作，共同反对单边行径，应对全球性挑战。",
+  "image_url": null,
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "event_date": "2026-12-03",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "foreign",
+  "keywords": [
+    "中卢关系",
+    "中欧关系",
+    "一个中国政策"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "贝泰尔",
+      "name_en": "Xavier Bettel"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中卢关系",
+      "name_en": "China-Luxembourg Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中欧关系",
+      "name_en": "China-EU Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "一个中国政策",
+      "name_en": "One-China Policy"
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "贝泰尔",
+    "外交部",
+    "北京",
+    "中卢关系",
+    "中欧关系",
+    "一个中国政策"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Xavier Bettel",
+    "Ministry of Foreign Affairs",
+    "Beijing",
+    "China-Luxembourg Relations",
+    "China-EU Relations",
+    "One-China Policy"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-yi"
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261203-gov_cn_yaowen-1c0112",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_chang_zhou",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087964.htm",
+      "title_zh": "王毅同卢森堡副首相兼外交大臣贝泰尔会谈",
+      "published_at": "2026-12-04T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "20261211-peoples_politics-bca760",
+  "source": "peoples_politics",
+  "source_name_zh": "人民网 政治",
+  "source_name_en": "People's Daily Politics",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://politics.people.com.cn/n1/2026/1211/c1001-40849876.html",
+  "title_zh": "王毅会见英国首相国家安全事务顾问鲍威尔",
+  "title_en": "Wang Yi Meets UK Prime Minister's National Security Adviser Powell",
+  "summary_zh": "12月11日，中共中央政治局委员、中央外办主任王毅在北京会见英国首相国家安全事务顾问鲍威尔，双方就中英关系及战略沟通交换意见。",
+  "summary_en": "On December 11, Wang Yi, member of the CPC Central Committee Political Bureau and director of the Central Foreign Affairs Commission Office, met in Beijing with Jonathan Powell, UK Prime Minister's National Security Adviser, to discuss China-UK relations and strategic communication.",
+  "body_zh": "王毅会见英国首相国家安全事务顾问鲍威尔\n新华社北京12月11日电 中共中央政治局委员、中央外办主任王毅11日在北京会见英国首相国家安全事务顾问鲍威尔。\n王毅表示，在两国领导人战略引领下，中英关系今年实现了企稳向好、稳中有进。中方愿同英方保持高层交往，增进政治互信，深化务实合作，加强人文交流。中英要带头遵守联合国宪章，践行多边主义，致力于和平解决争端，推进世界多极化进程。\n鲍威尔表示，在双方高层共同努力下，英国工党政府致力于发展长期稳定的英中全面战略伙伴关系。英方重视中国在国际地区事务中的重要作用，期待同中方保持密切战略沟通。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-11",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "foreign",
+  "keywords": [
+    "中英关系",
+    "战略沟通",
+    "多边主义"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "鲍威尔",
+      "name_en": "Jonathan Powell"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中英关系",
+      "name_en": "China-UK Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略沟通",
+      "name_en": "Strategic Communication"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "多边主义",
+      "name_en": "Multilateralism"
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "鲍威尔",
+    "北京",
+    "中英关系",
+    "战略沟通",
+    "多边主义"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Jonathan Powell",
+    "Beijing",
+    "China-UK Relations",
+    "Strategic Communication",
+    "Multilateralism"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-yi",
+      {
+        "id": null,
+        "name_zh": "鲍威尔"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261211-peoples_politics-bca760",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "xinhua_leaders",
+      "source_tier": 1,
+      "url": "https://www.news.cn/politics/leaders/20261211/c5e3a9dc4bd34b61ad9ceccdc1bf7d01/c.html",
+      "title_zh": "王毅会见英国首相国家安全事务顾问鲍威尔",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "source": "chinanews_gn",
+      "source_tier": 1,
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747265.shtml",
+      "title_zh": "王毅会见英国首相国家安全事务顾问鲍威尔",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

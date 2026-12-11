@@ -1,0 +1,95 @@
+{
+  "id": "20261211-peoples_politics-cfb954",
+  "source": "peoples_politics",
+  "source_name_zh": "人民网 政治",
+  "source_name_en": "People's Daily Politics",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://politics.people.com.cn/n1/2026/1211/c461001-40849848.html",
+  "title_zh": "中国作协新一届领导机构产生 张宏森连任中国作协主席",
+  "title_en": "New Leadership of China Writers Association Elected, Zhang Hongsen Reappointed Chairman",
+  "summary_zh": "中国作家协会第十一届全委会第一次会议12月10日在北京举行，选举产生新一届领导机构，张宏森连任主席。",
+  "summary_en": "The first plenary session of the 11th National Committee of the China Writers Association was held in Beijing on Dec 10, electing a new leadership with Zhang Hongsen re-elected as chairman.",
+  "body_zh": "中国作协新一届领导机构产生 张宏森连任中国作协主席\n新华社北京12月11日电 中国作家协会第十一届全委会第一次会议10日在北京举行，会议选举产生新一届领导机构，张宏森连任中国作家协会主席。\n王斌来（满族）、毕飞宇、刘亮程、刘笑伟、麦家、李敬泽、吴义勤、邱华栋、何向阳（女）、迟子建（女）、阿来（藏族）、陈彦、格非、谢有顺当选新一届中国作家协会副主席。\n马伯庸（满族）、王跃文、毛广程、艾伟、东西、叶尔克西·胡尔曼别克（女，哈萨克族）、老藤、乔叶（女）、刘慈欣、孙甘露、苏童、李一鸣、李少君、李骏虎、吴志良、张威（唐家三少）、张楚、陈二厚、邵丽（女）、范稳、欧阳黔森、金仁顺（女，朝鲜族）、柳建伟、施战军、徐则臣、郭文斌当选主席团委员。\n张宏森、邱华栋、何向阳（女）、王斌来（满族）、毛广程、陈二厚、徐则臣、刘大先（挂职）被推举为中国作家协会第十一届书记处书记。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-10",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "personnel",
+  "keywords": [
+    "群团组织换届",
+    "文学事业"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "张宏森",
+      "name_en": "Zhang Hongsen"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "群团组织换届",
+      "name_en": "Leadership Election"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文学事业",
+      "name_en": "Literature"
+    }
+  ],
+  "tags_zh": [
+    "张宏森",
+    "北京",
+    "群团组织换届",
+    "文学事业"
+  ],
+  "tags_en": [
+    "Zhang Hongsen",
+    "Beijing",
+    "Leadership Election",
+    "Literature"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "张宏森"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261211-peoples_politics-cfb954",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "paper_zhengjing",
+      "source_tier": 1,
+      "url": "https://www.thepaper.cn/newsDetail_forward_34677563",
+      "title_zh": "中国作协新一届领导机构产生，张宏森连任中国作协主席",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "20261211-peoples_politics-39b261",
+  "source": "peoples_politics",
+  "source_name_zh": "人民网 政治",
+  "source_name_en": "People's Daily Politics",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://politics.people.com.cn/n1/2026/1211/c461001-40849835.html",
+  "title_zh": "中国文联新一届领导机构产生 铁凝连任中国文联主席",
+  "title_en": "New Leadership of China Federation of Literary and Art Circles Elected, Tie Ning Re-elected as Chair",
+  "summary_zh": "12月10日，中国文联第十二届全国委员会第一次会议在北京举行，选举产生新一届领导机构，铁凝连任主席，21人当选副主席。",
+  "summary_en": "The China Federation of Literary and Art Circles held the first meeting of its 12th National Committee in Beijing on Dec 10, electing its new leadership, with Tie Ning re-elected as chair and 21 vice chairs chosen.",
+  "body_zh": "中国文联新一届领导机构产生 铁凝连任中国文联主席\n新华社北京12月11日电 中国文联第十二届全国委员会第一次会议10日在京举行，会议选举产生新一届领导机构，铁凝连任中国文联主席。\n王六顺、卢映川、朱彤、李宁（回族）、李舸、张政、张继、陈涌泉、林蓝（女）、迪丽娜尔·阿布拉（女，维吾尔族）、孟广禄、胡智锋、美朗多吉（藏族）、徐姗娜（女）、高世名、诸迪、盛小云（女）、阎晶明、彭丽媛（女）、傅若清、潘鲁生21人当选新一届中国文联副主席。\n李昕、杨发航、吴越（女）、周莉亚（女）、赵麟、靳东、霍启刚7人当选主席团委员。\n张政、诸迪、高世名、徐姗娜（女）、陈涌泉、李昕、杨发航、任孟山（挂职）8人被推举为中国文联第十二届书记处书记。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-10",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "personnel",
+  "keywords": [
+    "领导机构选举",
+    "文艺工作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "铁凝",
+      "name_en": "Tie Ning"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "领导机构选举",
+      "name_en": "Leadership Election"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文艺工作",
+      "name_en": "Literary and Art Work"
+    }
+  ],
+  "tags_zh": [
+    "铁凝",
+    "北京",
+    "领导机构选举",
+    "文艺工作"
+  ],
+  "tags_en": [
+    "Tie Ning",
+    "Beijing",
+    "Leadership Election",
+    "Literary and Art Work"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "铁凝"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261211-peoples_politics-39b261",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "paper_zhengjing",
+      "source_tier": 1,
+      "url": "https://www.thepaper.cn/newsDetail_forward_34677437",
+      "title_zh": "中国文联新一届领导机构产生，铁凝连任中国文联主席",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

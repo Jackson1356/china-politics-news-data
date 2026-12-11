@@ -1,0 +1,101 @@
+{
+  "id": "20261209-local_si_chuan_zai_xian_cn_sc-4a4154",
+  "source": "local_si_chuan_zai_xian_cn_sc",
+  "source_name_zh": "四川在线",
+  "source_name_en": "四川在线",
+  "source_media_id": "cac-cn-sc-41f549a4b1",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-SC",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.scol.com.cn/zlts_ss/202612/83371524.html",
+  "title_zh": "日本北海道民众集会 要求停止部署长射程导弹",
+  "title_en": "Hokkaido Residents Rally in Japan to Demand Halt to Long-Range Missile Deployment",
+  "summary_zh": "当地时间12月8日傍晚，日本民众在北海道札幌市集会，反对政府扩军备武，要求停止在上富良野驻屯地部署「25式高速滑翔弹」。",
+  "summary_en": "On the evening of Dec 8, local time, Japanese citizens rallied in Sapporo, Hokkaido, opposing the government's military buildup and demanding a halt to the deployment of Type-25 hypersonic glide bombs at the Kamifurano garrison.",
+  "body_zh": "当地时间8日傍晚，部分日本民众在北海道札幌市举行集会，反对日本政府推进长射程导弹部署及扩军备武，要求停止在陆上自卫队上富良野驻屯地部署“25式高速滑翔弹”。\n集会参加者认为，日本政府这一系列的危险举动可能加剧地区紧张局势，还会给当地带来安全风险。\n集会参加者：这简直太不像话了，战后这么多年来，我认为日本一直坚守着绝不发动战争的立场。可如今他们（日本政府）完全不考虑这一点，我真的希望现在的高市政权赶紧下台。\n集会参加者：不仅仅是北海道，日本全国目前都在推进军事扩张。不断建设弹药库，部署长射程导弹，战争准备正在一步步推进。对此，我有非常强烈的危机感。\n集会参加者：日本政府在没有向北海道居民和当地市民充分说明情况的前提下，就这样不断推进相关部署，我认为是非常危险的。我认为，高市政权为了发动战争，正在进行各种准备。不听取各方民众的意见，就单方面推进这些事情，我认为是非常不妥的。而且，一旦真的发生战争，遭受伤害的终究是普通民众。所以，我希望日本政府停止这样的做法。\n集会参加者：日本现在还在谈论所谓的“持续作战能力”，也就是持续进行战争的能力。但我认为，这种做法从宪法层面来说也是不被允许的。日本政府在日本全国各地的自卫队基地部署导弹；另一方面，日本民众在日元贬值、物价高涨的情况下，生活日益窘迫。在民众生活如此艰难的情况下部署导弹，从宪法层面来说也是不应该的。因此，我认为政府应该停止这种做法。",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "foreign",
+  "keywords": [
+    "扩军备武",
+    "长射程导弹部署",
+    "地区安全"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "北海道",
+      "name_en": "Hokkaido"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "扩军备武",
+      "name_en": "Military Expansion"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "长射程导弹部署",
+      "name_en": "Long-Range Missile Deployment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "地区安全",
+      "name_en": "Regional Security"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "程导弹",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "北海道",
+    "扩军备武",
+    "长射程导弹部署",
+    "地区安全",
+    "程导弹"
+  ],
+  "tags_en": [
+    "Hokkaido",
+    "Military Expansion",
+    "Long-Range Missile Deployment",
+    "Regional Security"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "程导弹"
+      }
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 2,
+  "cluster_id": "evt-20261209-local_si_chuan_zai_xian_cn_sc-4a4154",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "local_xin_hua_ri_bao_cn_js",
+      "source_tier": 3,
+      "url": "https://www.xhby.net/content/s6b1966f0e4b095f36c6b3850.html",
+      "title_zh": "视频丨日本北海道民众集会 要求停止部署长射程导弹",
+      "published_at": "2026-12-09T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

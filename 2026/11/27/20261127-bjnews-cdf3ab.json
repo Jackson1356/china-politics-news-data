@@ -1,0 +1,96 @@
+{
+  "id": "20261127-bjnews-cdf3ab",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1795784465169396.html",
+  "title_zh": "首都机场公安查处多起违规携带无人机案件，公布三起典型案例",
+  "title_en": "Capital Airport Police Handle Multiple Cases of Illegally Carrying Drones, Release Three Typical Cases",
+  "summary_zh": "新修订的《北京市无人驾驶航空器管理规定》11月15日实施后，首都机场公安查处多起违规携带、持有无人机案件，并对相关人员作出没收无人机、罚款等处罚。",
+  "summary_en": "After the revised Beijing regulation on unmanned aircraft took effect on November 15, Capital Airport police investigated multiple cases of passengers illegally carrying or possessing drones, imposing confiscation and fines.",
+  "body_zh": "新京报讯（记者张静姝 通讯员寇松 李冬）新京报记者获悉，新修订的《北京市无人驾驶航空器管理规定》（以下简称《规定》）于2026年11月15日正式实施以来，首都机场公安依法查处多起违规携带、违规持有无人驾驶航空器及其核心部件案件。\n旅客陈某携带一架无人机从国内某机场乘坐航班到京，经出发地机场公安机关劝阻并明确告知《北京市无人驾驶航空器管理规定》后，陈某仍坚持违规携带无人机乘机进京。首都机场公安局大兴机场分局依据《规定》，对陈某依法作出没收无人机的行政处罚。\n某外籍旅客携带4架无人机从国内某机场乘坐航班到京，欲在京中转航班出境，经出发地机场公安机关劝阻并明确告知《北京市无人驾驶航空器管理规定》后，该外籍旅客仍坚持违规携带无人机乘机进京。首都机场公安局首都机场分局依据《规定》，对该外籍旅客依法作出没收无人机并处罚款的处罚。\n旅客吕某从市内到达首都机场，计划乘坐航班离京，在办理值机时被发现携带一架无人机。吕某自称无人机为参加年会发放，一直未启封存于北京家中，此前未按照有关政策进行疏解转移出京。首都机场公安局首都机场分局依照《规定》，依法对吕某作出没收无人机并处罚款的处罚。\n根据《北京市无人驾驶航空器管理规定》第三条第四款规定，禁止运输、携带无人驾驶航空器及其核心部件进入本市行政区域。违反本规定的，由公安机关没收无人驾驶航空器及其核心部件，对个人可以处五百元以上五千元以下罚款，对单位可以处五千元以上五万元以下罚款。\n首都机场公安局提示广大旅客朋友：《北京市无人驾驶航空器管理规定》不仅适用于直接以北京为目的地的旅客，也包括乘机到京后中转其他航班或转乘其他交通工具离京的旅客。请广大旅客朋友出行前务必提前规划行程，检查行李中是否携带无人机及其核心部件，避免因此耽误行程并受到行政处罚。",
+  "image_url": null,
+  "published_at": "2026-11-27T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "discipline",
+  "keywords": [
+    "无人机管理",
+    "航空安全",
+    "行政处罚"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "首都机场公安局",
+      "name_en": "Capital Airport Public Security Bureau"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "无人机管理",
+      "name_en": "Drone Regulation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "航空安全",
+      "name_en": "Aviation Security"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "行政处罚",
+      "name_en": "Administrative Penalties"
+    }
+  ],
+  "tags_zh": [
+    "首都机场公安局",
+    "北京",
+    "无人机管理",
+    "航空安全",
+    "行政处罚"
+  ],
+  "tags_en": [
+    "Capital Airport Public Security Bureau",
+    "Beijing",
+    "Drone Regulation",
+    "Aviation Security",
+    "Administrative Penalties"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "首都机场公安局",
+        "name_en": "Capital Airport Public Security Bureau"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261127-bjnews-cdf3ab",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

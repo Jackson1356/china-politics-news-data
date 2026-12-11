@@ -1,0 +1,85 @@
+{
+  "id": "20261209-beijing_daily-f4f96e",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/09/12060255.shtml",
+  "title_zh": "白宫通讯主任张振熙宣布将离职",
+  "title_en": "White House Communications Director Steven Cheung Announces Departure",
+  "summary_zh": "据中国新闻社12月9日消息，白宫通讯主任史蒂文·张（张振熙）宣布将在新年前离开政府，转入私营部门工作。",
+  "summary_en": "White House Communications Director Steven Cheung announced he will leave the government for the private sector before the new year, according to a China News Service report on Dec 9.",
+  "body_zh": "据中国新闻社12月9日消息，白宫通讯主任史蒂文·张（张振熙）宣布，将在新年来临前离开政府部门，进入私营部门工作。\n他在帖子中写道：“感恩特朗普总统，感恩他组建的团队，也感恩‘让美国再次伟大’运动。”“从来没有‘再见’，只有‘后会有期’。”\n张振熙出生于1982年，在加利福尼亚州首府萨克拉门托长大，父母是华裔移民。他就读于加利福尼亚州立大学萨克拉门托分校，主修政治学，还曾是世界综合格斗组织UFC（终极格斗冠军赛）的通讯官。\n2016年，张振熙加入特朗普竞选团队，并在其首个任期内担任白宫战略应对主任。2018年，他离开白宫，自己创立咨询公司，作为特朗普的竞选顾问协助组织共和党全国大会。\n2024年11月，张振熙被特朗普任命为白宫通讯联络办公室主任兼总统助理，他也是特朗普当选后公布的新政府名单中首个华裔成员。他长期担任特朗普的顾问与发言人，以强硬维护总统而闻名。\n今年8月，张振熙还被视为接替白宫新闻秘书卡罗琳·莱维特的热门人选之一。\n12月4日，特朗普宣布，美国常驻联合国代表迈克尔·华尔兹将于2027年1月1日出任白宫新闻秘书。\n中期选举后，特朗普政府核心团队已出现多起高层人事变动，白宫办公厅副主任斯蒂芬·米勒接替苏茜·怀尔斯，出任白宫办公厅主任。怀尔斯调至特朗普政治运营团队。\n此外，上月美司法部有多名高官相继离职。张振熙的离职，使离开特朗普第二届政府的高级官员名单继续拉长。据估计，总统白宫高级幕僚职位中已有60%发生人事变动。\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-09",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "foreign",
+  "keywords": [
+    "人事变动",
+    "白宫团队"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "张振熙",
+      "name_en": "Steven Cheung"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "美国",
+      "name_en": "United States"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事变动",
+      "name_en": "Personnel Changes"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "白宫团队",
+      "name_en": "White House Staff"
+    }
+  ],
+  "tags_zh": [
+    "张振熙",
+    "美国",
+    "人事变动",
+    "白宫团队"
+  ],
+  "tags_en": [
+    "Steven Cheung",
+    "United States",
+    "Personnel Changes",
+    "White House Staff"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "张振熙"
+      }
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261209-beijing_daily-f4f96e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

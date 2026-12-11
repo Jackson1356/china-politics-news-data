@@ -1,0 +1,112 @@
+{
+  "id": "20261209-local_zhong_guo_ji_lin_wang_cn_jl-49ddcf",
+  "source": "local_zhong_guo_ji_lin_wang_cn_jl",
+  "source_name_zh": "中国吉林网",
+  "source_name_en": "中国吉林网",
+  "source_media_id": "cac-cn-jl-6505f31674",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-JL",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.cnjiwang.com/gj/202612/4105939.html",
+  "title_zh": "外交部：美方情报机构窃取别国商业机密 扰乱全球经贸秩序",
+  "title_en": "Foreign Ministry: US Intelligence Agencies Steal Other Countries' Commercial Secrets, Disrupting Global Trade Order",
+  "summary_zh": "12月9日，外交部发言人毛宁在例行记者会上表示，美方情报机构窃取别国商业机密、谋求技术垄断，扰乱全球经贸秩序，中方将坚决维护自身发展权利和中国企业正当权益。",
+  "summary_en": "On December 9, Foreign Ministry spokesperson Mao Ning told a regular press briefing that US intelligence agencies steal other countries' commercial secrets and seek technological monopoly, disrupting the global trade order, and that China will resolutely defend its development rights and the legitimate interests of Chinese companies.",
+  "body_zh": "12月9日，外交部发言人毛宁主持例行记者会。有记者就美情报部门涉人工智能相关问题提问。\n毛宁表示，中方注意到有关报道，对此表示严重关切，人工智能关乎人类共同福祉，各方应当携手推动人工智能开放普惠发展，而非不择手段，谋求绝对优势和技术垄断。\n美方情报机构混淆安全与竞争的边界，窃取别国商业机密，是对市场经济和公平竞争的破坏，扰乱全球经贸秩序。中方将坚决维护自身发展权利和中国企业的正当权益。\n（总台央视记者 朱若梦）\n初审：  李超\n复审：  张彦梅\n终审：  朱宝明\n吉网新闻热线：0431-82902222",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-09",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "foreign",
+  "keywords": [
+    "人工智能治理",
+    "商业机密窃取",
+    "全球经贸秩序",
+    "中美关系"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能治理",
+      "name_en": "AI Governance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "商业机密窃取",
+      "name_en": "Commercial Espionage"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全球经贸秩序",
+      "name_en": "Global Trade Order"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中美关系",
+      "name_en": "China-US Relations"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "人工智能治理",
+    "商业机密窃取",
+    "全球经贸秩序",
+    "中美关系"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "AI Governance",
+    "Commercial Espionage",
+    "Global Trade Order",
+    "China-US Relations"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "毛宁"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 3,
+  "cluster_id": "evt-20261209-local_zhong_guo_ji_lin_wang_cn_jl-49ddcf",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "beijing_daily",
+      "source_tier": 4,
+      "url": "https://news.bjd.com.cn/2026/12/09/12061176.shtml",
+      "title_zh": "CIA正在协助美国顶级人工智能公司保持对华领先优势？外交部：中方注意到有关报道，对此表示严重关切",
+      "published_at": "2026-12-09T12:00:00+00:00"
+    },
+    {
+      "source": "local_xin_hua_ri_bao_cn_js",
+      "source_tier": 3,
+      "url": "https://www.xhby.net/content/s6b1966cce4b0ba96baf06347.html",
+      "title_zh": "视频丨外交部：美方情报机构窃取别国商业机密 扰乱全球经贸秩序",
+      "published_at": "2026-12-09T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

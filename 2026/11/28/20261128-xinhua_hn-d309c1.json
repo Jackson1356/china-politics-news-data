@@ -1,0 +1,117 @@
+{
+  "id": "20261128-xinhua_hn-d309c1",
+  "source": "xinhua_hn",
+  "source_name_zh": "新华网 湖南",
+  "source_name_en": "Xinhua Hunan",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://hn.news.cn/20261128/480512cb3ae345e182c1fa745c5c4816/c.html",
+  "title_zh": "湖南省政府与宁德时代签署战略合作协议",
+  "title_en": "Hunan Provincial Government Signs Strategic Cooperation Agreement with CATL",
+  "summary_zh": "11月27日，湖南省政府与宁德时代在长沙签署战略合作协议，省委书记王志军见证签约，代省长谢卫江与宁德时代董事长曾毓群会谈。",
+  "summary_en": "On Nov 27, the Hunan Provincial Government and CATL signed a strategic cooperation agreement, witnessed by Party Secretary Wang Zhijun, with Acting Governor Xie Weijiang holding talks with CATL Chairman Robin Zeng.",
+  "body_zh": "省政府与宁德时代签署战略合作协议\n王志军见证签约 谢卫江曾毓群会谈\n湖南日报11月27日讯（全媒体记者 杨佳俊）27日，省人民政府与宁德时代新能源科技股份有限公司签署战略合作协议。省委书记王志军见证签约，省委副书记、代省长谢卫江与宁德时代董事长曾毓群举行会谈。\n省领导王道席、余红胜参加。\n宁德时代是全球领先的零碳新能源科技公司，连续四年入选世界500强，近年来深耕湖南锂电配套产业，重点布局电池回收、正极材料、换电储能等领域。\n会谈中，谢卫江感谢宁德时代长期以来对湖南的大力支持，并简要介绍湖南经济社会发展情况。他说，近年来，湖南深入贯彻落实习近平总书记关于湖南工作的重要指示精神，不断培育壮大新能源、新材料等新兴产业集群，形成了从上游材料、核心部件到整车（机）制造、回收利用的完整产业链。2025年全省新能源产业规模以上企业营收6484亿元、同比增长9.1%，新能源汽车产量突破100万辆。希望双方以此次签约为新起点，进一步深化务实合作，加快推进重点项目落地，着力补齐新能源产业链供应链短板，深入推动科产融合，持续拓宽应用场景，携手实现高水平互利共赢。湖南将持续用力打造“三化”一流营商环境，为企业在湘发展创造更好条件。\n曾毓群表示，湖南产业基础坚实、科教资源丰富、营商环境优良、市场规模巨大，宁德时代将持续加大在湘战略布局，更好助力湖南高质量发展。\n根据协议，双方将围绕绿色能源开发利用、应用场景示范落地、科技创新与产教融合等领域深化合作，构建多领域、多层次、多形式的合作格局。\n现场，长沙市人民政府、岳阳市人民政府、郴州市人民政府还分别与宁德时代签署相关合作协议。",
+  "image_url": null,
+  "published_at": "2026-11-28T12:00:00+00:00",
+  "event_date": "2026-11-27",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "industry",
+  "keywords": [
+    "战略合作",
+    "新能源产业",
+    "营商环境"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xie-weijiang",
+      "name_zh": "谢卫江",
+      "name_en": "Xie Weijiang"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "曾毓群",
+      "name_en": "Robin Zeng"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HN",
+      "name_zh": "湖南",
+      "name_en": "Hunan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略合作",
+      "name_en": "Strategic Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源产业",
+      "name_en": "New Energy Industry"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "营商环境",
+      "name_en": "Business Environment"
+    },
+    {
+      "kind": "person",
+      "id": "wang-daoxi",
+      "name_zh": "王道席",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "谢卫江",
+    "曾毓群",
+    "湖南",
+    "战略合作",
+    "新能源产业",
+    "营商环境",
+    "王道席"
+  ],
+  "tags_en": [
+    "Xie Weijiang",
+    "Robin Zeng",
+    "Hunan",
+    "Strategic Cooperation",
+    "New Energy Industry",
+    "Business Environment"
+  ],
+  "entities": {
+    "politicians": [
+      "xie-weijiang",
+      "wang-daoxi",
+      {
+        "id": null,
+        "name_zh": "余红胜"
+      },
+      {
+        "id": null,
+        "name_zh": "曾毓群"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261128-xinhua_hn-d309c1",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

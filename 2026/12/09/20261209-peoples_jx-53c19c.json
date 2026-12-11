@@ -1,0 +1,101 @@
+{
+  "id": "20261209-peoples_jx-53c19c",
+  "source": "peoples_jx",
+  "source_name_zh": "人民网 江西",
+  "source_name_en": "People's Daily Jiangxi",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://jx.people.com.cn/n2/2026/1209/c190260-41774651.html",
+  "title_zh": "瑞梅铁路（江西段）启动静态验收",
+  "title_en": "Ruijin-Meizhou Railway's Jiangxi Section Begins Static Acceptance",
+  "summary_zh": "12月9日，瑞梅铁路（江西段）静态验收启动会议在江西赣州召开，该线路预计2027年开通运营。",
+  "summary_en": "On Dec 9, a meeting in Ganzhou, Jiangxi launched static acceptance for the Jiangxi section of the Ruijin-Meizhou Railway, which is expected to open in 2027.",
+  "body_zh": "瑞梅铁路（江西段）启动静态验收\n人民网赣州12月9日电 （记者时雨）9日，新建瑞金至梅州铁路（瑞梅铁路）南昌局管段工程静态验收启动会议在江西赣州召开，标志着瑞梅铁路（江西段）进入静态验收阶段。\n瑞梅铁路北起江西瑞金，经会昌、安远、寻乌进入广东梅州，正线全长约240公里，其中江西段165.23公里，设计时速160公里，为国铁Ⅰ级单线电气化客货共线铁路，预计2027年开通运营。\n作为新建铁路工程竣工验收中的“体检”环节，静态验收既是判定工程质量是否合格的关键依据，也是决定线路能否按期投入运营的重要程序。验收完成后，线路将转入动态检测与运行试验阶段，通过动态验证进一步确保安全可靠，为正式开通运营奠定坚实基础。\n据瑞梅铁路工程建设指挥部副指挥长兼总工程师唐郭伟介绍，铁路部门将成立静态验收专业组，依据国家铁路建设标准，分专业对轨道、桥隧、通信、信号、电力牵引等工程开展全覆盖检查检测，通过逐项核验，确保符合设计标准和开通要求。\n瑞梅铁路建成通车后，将结束江西省寻乌县、安远县和广东省平远县不通铁路的历史，补齐赣南、粤东北地区路网结构。届时，赣南老区至粤港澳大湾区的时空距离将大幅压缩，赣南的脐橙、蜜橘等特色农产品可通过铁路快速进入大湾区市场，沿线红色旅游资源与客家文化资源也将获得更便捷的客流通道。",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-09",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "economy",
+  "keywords": [
+    "铁路建设",
+    "交通基础设施",
+    "赣南老区发展",
+    "粤港澳大湾区"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-JX",
+      "name_zh": "江西",
+      "name_en": "Jiangxi"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JX-GZ",
+      "name_zh": "赣州",
+      "name_en": "Ganzhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "铁路建设",
+      "name_en": "Railway Construction"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "交通基础设施",
+      "name_en": "Transport Infrastructure"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "赣南老区发展",
+      "name_en": "Revitalization of Old Revolutionary Base Areas in Southern Jiangxi"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "粤港澳大湾区",
+      "name_en": "Guangdong-Hong Kong-Macao Greater Bay Area"
+    }
+  ],
+  "tags_zh": [
+    "江西",
+    "赣州",
+    "铁路建设",
+    "交通基础设施",
+    "赣南老区发展",
+    "粤港澳大湾区"
+  ],
+  "tags_en": [
+    "Jiangxi",
+    "Ganzhou",
+    "Railway Construction",
+    "Transport Infrastructure",
+    "Revitalization of Old Revolutionary Base Areas in Southern Jiangxi",
+    "Guangdong-Hong Kong-Macao Greater Bay Area"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-JX",
+      "CN-JX-GZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261209-peoples_jx-53c19c",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

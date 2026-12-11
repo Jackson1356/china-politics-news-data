@@ -1,0 +1,83 @@
+{
+  "id": "20261210-xinhua_politics-909318",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261210/990a8808f5a74075b09755e357da084f/c.html",
+  "title_zh": "我国成功发射遥感五十六号22-27星",
+  "title_en": "China Successfully Launches Yaogan-56 22-27 Satellites",
+  "summary_zh": "12月10日7时27分，我国在酒泉卫星发射中心用长征四号乙运载火箭成功发射遥感五十六号22-27星，卫星顺利入轨，发射任务圆满成功。",
+  "summary_en": "At 7:27 a.m. on Dec 10, China successfully launched the Yaogan-56 22-27 satellites atop a Long March 4B rocket from the Jiuquan Satellite Launch Center, with the satellites entering their planned orbits.",
+  "body_zh": "新华社酒泉12月10日电（李国利、张艳）12月10日7时27分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号22-27星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。\n遥感五十六号22-27星主要用于科学试验、国土资源普查、农产品估产和防灾减灾等领域。\n这次任务是长征系列运载火箭的第684次飞行。",
+  "image_url": null,
+  "published_at": "2026-12-10T12:00:00+00:00",
+  "event_date": "2026-12-10",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "industry",
+  "keywords": [
+    "航天发射",
+    "遥感卫星",
+    "防灾减灾"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-GS-JQ",
+      "name_zh": "酒泉",
+      "name_en": "Jiuquan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "航天发射",
+      "name_en": "Space Launch"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "遥感卫星",
+      "name_en": "Remote Sensing Satellites"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "防灾减灾",
+      "name_en": "Disaster Prevention and Mitigation"
+    }
+  ],
+  "tags_zh": [
+    "酒泉",
+    "航天发射",
+    "遥感卫星",
+    "防灾减灾"
+  ],
+  "tags_en": [
+    "Jiuquan",
+    "Space Launch",
+    "Remote Sensing Satellites",
+    "Disaster Prevention and Mitigation"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-GS-JQ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261210-xinhua_politics-909318",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

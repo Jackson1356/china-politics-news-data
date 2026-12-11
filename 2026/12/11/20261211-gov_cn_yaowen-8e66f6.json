@@ -1,0 +1,119 @@
+{
+  "id": "20261211-gov_cn_yaowen-8e66f6",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/lianbo/202612/content_7088441.htm",
+  "title_zh": "外交部介绍习近平主席出席二十国集团领导人峰会安排",
+  "title_en": "Foreign Ministry Briefs on President Xi Jinping's G20 Summit Arrangements",
+  "summary_zh": "12月11日，外交部发言人毛宁在北京例行记者会上介绍，习近平将于12月13日至16日赴美国迈阿密出席二十国集团领导人第二十一次峰会并发表讲话。",
+  "summary_en": "On December 11, Foreign Ministry spokesperson Mao Ning told a regular briefing in Beijing that President Xi Jinping will attend the 21st G20 Leaders' Summit in Miami from December 13 to 16 and deliver a speech.",
+  "body_zh": "新华社北京12月11日电（记者董雪、邵艺博）应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。外交部发言人毛宁11日在例行记者会上介绍有关安排和中方期待。\n毛宁表示，当前，百年变局加速演进，国际形势变乱交织，世界经济增长乏力。国际社会普遍期待二十国集团发挥国际经济合作主要论坛作用，为促进世界增长注入动力，为完善全球经济治理作出贡献。\n“习近平主席将出席峰会并发表重要讲话，围绕‘促进经济增长和繁荣’主题，阐述中方立场主张。”毛宁表示，中方愿同各方一道努力，合作应对挑战，共谋全球治理，共商全球发展，推动迈阿密峰会取得积极成果。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-11",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "foreign",
+  "keywords": [
+    "二十国集团",
+    "全球经济治理",
+    "国际合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "迈阿密",
+      "name_en": "Miami"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "二十国集团",
+      "name_en": "G20"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全球经济治理",
+      "name_en": "Global Economic Governance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国际合作",
+      "name_en": "International Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "外交部",
+    "北京",
+    "迈阿密",
+    "二十国集团",
+    "全球经济治理",
+    "国际合作"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Ministry of Foreign Affairs",
+    "Beijing",
+    "Miami",
+    "G20",
+    "Global Economic Governance",
+    "International Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261211-gov_cn_yaowen-8e66f6",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "xinhua_leaders",
+      "source_tier": 1,
+      "url": "https://www.news.cn/politics/leaders/20261211/b941e01b7a5348dfbb066070dc44667d/c.html",
+      "title_zh": "外交部介绍习近平主席出席二十国集团领导人峰会安排",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

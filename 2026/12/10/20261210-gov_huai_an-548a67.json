@@ -1,0 +1,101 @@
+{
+  "id": "20261210-gov_huai_an-548a67",
+  "source": "gov_huai_an",
+  "source_name_zh": "淮安市政府网",
+  "source_name_en": "淮安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaian.gov.cn/col/16654_124374/art/17960544/1796884397238Imxh5YMa.html",
+  "title_zh": "省级财金协同平台淮安项目合作成功签约",
+  "title_en": "Huai'an Project Cooperation under Provincial Fiscal-Financial Coordination Platform Signed",
+  "summary_zh": "12月9日，省级财金协同平台淮安项目合作签约，市长杨新忠与江苏省国金集团总经理周爱国签署合作备忘录。",
+  "summary_en": "On Dec 9, Huai'an Mayor Yang Xinzhong and Jiangsu Guojin Group General Manager Zhou Aiguo signed a cooperation memorandum on the provincial fiscal-financial coordination platform project in Huai'an.",
+  "body_zh": "您所在的位置：　首页 > 新闻资讯 > 图片新闻\n省级财金协同平台淮安项目合作成功签约\n关联阅读:\n12月9日，省级财金协同平台淮安项目合作成功签约。省财政厅厅长王天琦，市委书记顾坤出席并致辞。省国金集团董事长孙风介绍省级财金协同平台发展情况。市长杨新忠，省国金集团总经理周爱国签署淮安市人民政府与省国金集团合作备忘录。副市长封蕴珊主持。",
+  "image_url": null,
+  "published_at": "2026-12-10T12:00:00+00:00",
+  "event_date": "2026-12-09",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "economy",
+  "keywords": [
+    "财金协同",
+    "政企合作",
+    "项目签约"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "gu-kun-huaian",
+      "name_zh": "顾坤",
+      "name_en": "Gu Kun"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-HA",
+      "name_zh": "淮安",
+      "name_en": "Huai'an"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "财金协同",
+      "name_en": "Fiscal-Financial Coordination"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "政企合作",
+      "name_en": "Government-Enterprise Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "项目签约",
+      "name_en": "Project Signing"
+    }
+  ],
+  "tags_zh": [
+    "顾坤",
+    "淮安",
+    "财金协同",
+    "政企合作",
+    "项目签约"
+  ],
+  "tags_en": [
+    "Gu Kun",
+    "Huai'an",
+    "Fiscal-Financial Coordination",
+    "Government-Enterprise Cooperation",
+    "Project Signing"
+  ],
+  "entities": {
+    "politicians": [
+      "gu-kun-huaian"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-HA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261210-gov_huai_an-548a67",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_huai_an",
+      "source_tier": null,
+      "url": "https://www.huaian.gov.cn/col/16655_185673/art/17960544/1796864801031U4X7vYo8.html",
+      "title_zh": "省级财金协同平台淮安项目合作成功签约",
+      "published_at": "2026-12-10T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

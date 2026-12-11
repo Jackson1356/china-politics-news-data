@@ -1,0 +1,114 @@
+{
+  "id": "20261211-gov_yan_cheng-388773",
+  "source": "gov_yan_cheng",
+  "source_name_zh": "盐城市政府网",
+  "source_name_en": "盐城 Government Portal",
+  "source_media_id": "gov-cn-prefecture-yan_cheng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.jiangsu.gov.cn/art/2026/12/11/art_60096_11873170.html",
+  "title_zh": "2026长三角政府参事专题座谈会在苏州举行",
+  "title_en": "2026 Yangtze River Delta Government Counselors Symposium Held in Suzhou",
+  "summary_zh": "近日，沪苏浙皖政府参事室共同在苏州举办2026长三角政府参事专题座谈会，江苏省委常委、常务副省长张文兵和国务院参事室副主任郑宏英出席并讲话。",
+  "summary_en": "The 2026 Yangtze River Delta government counselors symposium was held in Suzhou, jointly hosted by the counselor offices of Shanghai, Jiangsu, Zhejiang and Anhui, with Vice Governor Zhang Wenbing and State Council counseling office deputy head Zheng Hongying delivering speeches.",
+  "body_zh": "当前位置：\n2026长三角政府参事专题座谈会在苏州举行\n为深入学习贯彻习近平总书记关于人工智能的重要论述和关于长三角一体化发展的重要讲话精神，更好助力长三角三省一市人工智能产业发展，近日，上海市、江苏省、浙江省、安徽省政府参事室共同在苏州举办2026长三角政府参事专题座谈会。省委常委、常务副省长张文兵，国务院参事室党组成员、副主任郑宏英出席并讲话。\n张文兵指出，长三角三省一市人工智能产业快速发展，在创新策源、产业协同、生态构建等方面，形成了密切协作、联动互补的良性格局。期待各位参事专家积极调查研究、建言献策，共同推动长三角成为人工智能产业发展高地、协同创新样板，努力为全国发展大局贡献更多智慧和力量。\n郑宏英表示，希望长三角三省一市参事专家围绕会议主题深入研讨，在思想碰撞中凝聚共识，把真知灼见转化为务实举措，助力构建优势互补、互利共赢的长三角一体化人工智能产业格局。\n会议期间，国务院参事鲜祖德、人工智能专家和沪苏浙皖政府参事、特约研究员代表作主题发言，部分参事和专家分别围绕“人工智能产业协同创新”“人工智能产业差异化发展”专题座谈交流，并赴人工智能企业学习考察。\n沪苏浙皖政府参事室负责同志和参事、特约研究员代表，人工智能有关单位代表，江苏省及苏州市有关部门单位负责同志等，共100余人参加会议。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "industry",
+  "keywords": [
+    "人工智能",
+    "长三角一体化",
+    "产业协同创新"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhang-wenbing",
+      "name_zh": "张文兵",
+      "name_en": "Zhang Wenbing"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "郑宏英",
+      "name_en": "Zheng Hongying"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS",
+      "name_zh": "江苏",
+      "name_en": "Jiangsu"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-SZ",
+      "name_zh": "苏州",
+      "name_en": "Suzhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能",
+      "name_en": "Artificial Intelligence"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "长三角一体化",
+      "name_en": "Yangtze River Delta Integration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业协同创新",
+      "name_en": "Industrial Collaborative Innovation"
+    }
+  ],
+  "tags_zh": [
+    "张文兵",
+    "郑宏英",
+    "江苏",
+    "苏州",
+    "人工智能",
+    "长三角一体化",
+    "产业协同创新"
+  ],
+  "tags_en": [
+    "Zhang Wenbing",
+    "Zheng Hongying",
+    "Jiangsu",
+    "Suzhou",
+    "Artificial Intelligence",
+    "Yangtze River Delta Integration",
+    "Industrial Collaborative Innovation"
+  ],
+  "entities": {
+    "politicians": [
+      "zhang-wenbing",
+      {
+        "id": null,
+        "name_zh": "郑宏英"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS",
+      "CN-JS-SZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261211-gov_yan_cheng-388773",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

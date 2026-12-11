@@ -1,0 +1,135 @@
+{
+  "id": "20261208-gov_yan_cheng-237bab",
+  "source": "gov_yan_cheng",
+  "source_name_zh": "盐城市政府网",
+  "source_name_en": "盐城 Government Portal",
+  "source_media_id": "gov-cn-prefecture-yan_cheng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.jiangsu.gov.cn/art/2026/12/8/art_60096_11871753.html",
+  "title_zh": "信长星会见重庆市万州区代表团",
+  "title_en": "Xin Changxing Meets Delegation from Wanzhou District, Chongqing",
+  "summary_zh": "12月7日，江苏省委书记信长星在南京会见重庆市委常委、万州区委书记卢红率领的万州区代表团，双方就对口支援三峡库区、深化产业与民生合作交换意见。",
+  "summary_en": "On December 7, Jiangsu Provincial Party Secretary Xin Changxing met in Nanjing with a delegation from Wanzhou District, Chongqing, led by Lu Hong, to discuss paired assistance for the Three Gorges reservoir area and deeper cooperation on industry and livelihoods.",
+  "body_zh": "当前位置：\n信长星会见重庆市万州区代表团\n12月7日，省委书记信长星在南京会见重庆市委常委、万州区委书记卢红带队的万州区代表团。\n信长星代表省委、省政府对万州区代表团来江苏考察表示欢迎。他说，对口支援三峡库区是党中央确定的重要政治任务，是推动区域协调发展、促进共同富裕的重大举措。江苏与重庆、与万州共饮一江水，我们将深入贯彻落实习近平总书记重要指示精神和党中央决策部署，聚焦长江大保护、产业合作、民生改善等，扎实做好“十五五”对口支援工作，更好助力万州高质量发展，更好服务全国发展大局。\n卢红感谢江苏多年来对万州发展的支持帮助，表示将学习借鉴江苏的好经验好做法，进一步深化两地交流合作，推动万州现代化建设不断取得新成效。\n省领导张文兵、陈忠伟参加会见。",
+  "image_url": null,
+  "published_at": "2026-12-08T12:00:00+00:00",
+  "event_date": "2026-12-07",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "economy",
+  "keywords": [
+    "对口支援三峡库区",
+    "区域协调发展",
+    "产业合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xin-changxing",
+      "name_zh": "信长星",
+      "name_en": "Xin Changxing"
+    },
+    {
+      "kind": "person",
+      "id": "lu-hong-chongqing",
+      "name_zh": "卢红",
+      "name_en": "Lu Hong"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS",
+      "name_zh": "江苏",
+      "name_en": "Jiangsu"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-NJ",
+      "name_zh": "南京",
+      "name_en": "Nanjing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "对口支援三峡库区",
+      "name_en": "Paired Assistance to the Three Gorges Reservoir Area"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "区域协调发展",
+      "name_en": "Coordinated Regional Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业合作",
+      "name_en": "Industrial Cooperation"
+    },
+    {
+      "kind": "person",
+      "id": "zhang-wenbing",
+      "name_zh": "张文兵",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": "chen-zhongwei-jiangsu",
+      "name_zh": "陈忠伟",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "信长星",
+    "卢红",
+    "江苏",
+    "南京",
+    "对口支援三峡库区",
+    "区域协调发展",
+    "产业合作",
+    "张文兵",
+    "陈忠伟"
+  ],
+  "tags_en": [
+    "Xin Changxing",
+    "Lu Hong",
+    "Jiangsu",
+    "Nanjing",
+    "Paired Assistance to the Three Gorges Reservoir Area",
+    "Coordinated Regional Development",
+    "Industrial Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "chen-zhongwei-jiangsu",
+      "xin-changxing",
+      "zhang-wenbing",
+      "lu-hong-chongqing",
+      {
+        "id": null,
+        "name_zh": "苏考察"
+      },
+      {
+        "id": null,
+        "name_zh": "江苏"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS",
+      "CN-JS-NJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261207-local_zhong_guo_jiang_su_wang_cn_js-77afa0",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

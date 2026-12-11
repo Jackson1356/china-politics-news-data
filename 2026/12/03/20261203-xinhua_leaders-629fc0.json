@@ -1,0 +1,132 @@
+{
+  "id": "20261203-xinhua_leaders-629fc0",
+  "source": "xinhua_leaders",
+  "source_name_zh": "新华网 领导人活动",
+  "source_name_en": "Xinhua Leaders' Activities",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/leaders/20261203/a31de7c877d74602b8e3c8cec6d10d1a/c.html",
+  "title_zh": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津",
+  "title_en": "Wang Huning Accompanies DPRK's Kim Jong Un on Visit to Tianjin",
+  "summary_zh": "12月2日至3日，金正恩在王沪宁陪同下访问天津，参观天津市规划展览馆、天津港、古文化街和有关企业，双方表示将加强战略协作与务实合作。",
+  "summary_en": "From Dec 2-3, Kim Jong Un visited Tianjin with Wang Huning, touring its planning hall, port, ancient culture street and firms; both sides pledged stronger strategic coordination and practical cooperation.",
+  "body_zh": "新华社天津12月3日电（记者邵艺博）12月2日至3日，朝鲜劳动党总书记、国务委员长金正恩在中共中央政治局常委、全国政协主席王沪宁陪同下访问天津。\n金正恩参观考察了天津市规划展览馆、天津港、古文化街和有关企业，听取情况介绍，实地了解中国在基础设施建设、城市规划、公共文化设施、民生产业发展等方面的做法和经验。他表示，中国的发展为朝方提供了值得学习的典范。朝方希同中方加强各层级交往，推动两国关系取得更大发展。\n王沪宁表示，此访期间，习近平总书记同金正恩总书记同志长时间深入交流，共同为中朝关系作出顶层设计和战略指引。访问取得圆满成功。中方愿同朝方加强战略协作与务实合作，深化现代化建设经验交流，推动中朝关系迈向更高水平。\n陈敏尔参加上述活动。",
+  "image_url": null,
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "event_date": "2026-12-03",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "foreign",
+  "keywords": [
+    "中朝关系",
+    "战略协作",
+    "务实合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-huning",
+      "name_zh": "王沪宁",
+      "name_en": "Wang Huning"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "金正恩",
+      "name_en": "Kim Jong Un"
+    },
+    {
+      "kind": "location",
+      "id": "CN-TJ",
+      "name_zh": "天津",
+      "name_en": "Tianjin"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中朝关系",
+      "name_en": "China-DPRK Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略协作",
+      "name_en": "Strategic Coordination"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "务实合作",
+      "name_en": "Practical Cooperation"
+    },
+    {
+      "kind": "person",
+      "id": "chen-min-jiangxi",
+      "name_zh": "陈敏",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": "chen-miner",
+      "name_zh": "陈敏尔",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "王沪宁",
+    "金正恩",
+    "天津",
+    "中朝关系",
+    "战略协作",
+    "务实合作",
+    "陈敏",
+    "陈敏尔"
+  ],
+  "tags_en": [
+    "Wang Huning",
+    "Kim Jong Un",
+    "Tianjin",
+    "China-DPRK Relations",
+    "Strategic Coordination",
+    "Practical Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "chen-miner",
+      "chen-min-jiangxi",
+      "wang-huning"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-TJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261203-xinhua_leaders-629fc0",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "bjnews",
+      "source_tier": 4,
+      "url": "https://www.bjnews.com.cn/detail/1796270802129948.html",
+      "title_zh": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津",
+      "published_at": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "source": "cpcnews",
+      "source_tier": 1,
+      "url": "http://cpc.people.com.cn/n1/2026/1204/c64094-40845603.html",
+      "title_zh": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津",
+      "published_at": "2026-12-04T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

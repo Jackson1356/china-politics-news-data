@@ -1,0 +1,115 @@
+{
+  "id": "20261207-gov_ying_kou-8ef0f6",
+  "source": "gov_ying_kou",
+  "source_name_zh": "营口市政府网",
+  "source_name_en": "营口 Government Portal",
+  "source_media_id": "gov-cn-prefecture-ying_kou",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.yingkou.gov.cn/001/001003/20261207/f879c38f-a147-4dfc-a555-0552c1420395.html",
+  "title_zh": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
+  "title_en": "Seven Departments Including CPC Central Committee Organization Department and CMC Political Work Department Jointly Issue Revised Regulations on Full-Time People's Armed Forces Cadres",
+  "summary_zh": "近日，中共中央组织部、教育部、财政部等7部门联合印发新修订的《专职人民武装干部工作规定》，共9章41条，全面规范专职人民武装干部的身份属性、任免交流、待遇保障等制度。",
+  "summary_en": "Seven Chinese departments, including the CPC Central Committee Organization Department and the CMC Political Work Department, jointly issued a revised regulation on full-time people's armed forces cadres, with 9 chapters and 41 articles covering their status, appointment, training and benefits.",
+  "body_zh": "新华社北京12月5日电 近日，中共中央组织部、教育部、财政部、人力资源社会保障部、退役军人事务部、中央军委政治工作部、中央军委国防动员部联合印发新修订的《专职人民武装干部工作规定》（以下简称《规定》）。\n新修订的《规定》坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻习近平强军思想，坚持党管武装，突出问题导向，强化继承创新，注重衔接配套，对专职人民武装干部工作制度进行调整完善，为加强专职人民武装干部队伍建设提供制度支撑。\n新修订的《规定》共9章41条，主要对专职人民武装干部的身份属性、机构设置、条件来源、任免交流、培训考核、待遇保障、奖励处分等作了全面规范，对加快锻造高素质专业化专职人民武装干部队伍，推动新时代人民武装工作高质量发展，具有重要意义。",
+  "image_url": null,
+  "published_at": "2026-12-07T12:00:00+00:00",
+  "event_date": "2026-12-05",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "party",
+  "keywords": [
+    "党管武装",
+    "干部队伍建设",
+    "人民武装工作"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中共中央组织部",
+      "name_en": "Organization Department of the CPC Central Committee"
+    },
+    {
+      "kind": "institution",
+      "id": "CMC-PWD",
+      "name_zh": "中央军委政治工作部",
+      "name_en": "Political Work Department of the Central Military Commission"
+    },
+    {
+      "kind": "institution",
+      "id": "CMC-NDM",
+      "name_zh": "中央军委国防动员部",
+      "name_en": "National Defense Mobilization Department of the Central Military Commission"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党管武装",
+      "name_en": "Party Leadership over Armed Forces"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "干部队伍建设",
+      "name_en": "Cadre Team Building"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人民武装工作",
+      "name_en": "People's Armed Forces Work"
+    }
+  ],
+  "tags_zh": [
+    "中共中央组织部",
+    "中央军委政治工作部",
+    "中央军委国防动员部",
+    "北京",
+    "党管武装",
+    "干部队伍建设",
+    "人民武装工作"
+  ],
+  "tags_en": [
+    "Organization Department of the CPC Central Committee",
+    "Political Work Department of the Central Military Commission",
+    "National Defense Mobilization Department of the Central Military Commission",
+    "Beijing",
+    "Party Leadership over Armed Forces",
+    "Cadre Team Building",
+    "People's Armed Forces Work"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CMC-PWD",
+      "CMC-NDM"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中共中央组织部",
+        "name_en": "Organization Department of the CPC Central Committee"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261205-chinanews_gn-1a37b8",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

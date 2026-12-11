@@ -1,0 +1,103 @@
+{
+  "id": "20261127-gov_cn_yaowen-f3aa38",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://tv.cctv.com/2026/11/27/VIDE5scywxqwWlXy0NwEhGCZ261127.shtml",
+  "title_zh": "李强将与全球主要国际经济组织负责人举行“1+10”对话会",
+  "title_en": "Li Qiang to Hold \"1+10\" Dialogue with Heads of Major Global Economic Organizations",
+  "summary_zh": "国务院总理李强将于12月2日上午在福建省厦门市与主要国际经济组织负责人举行“1+10”对话会，主题为“以创新推动持续增长，以开放促进共同发展”。",
+  "summary_en": "Premier Li Qiang will hold a \"1+10\" dialogue with heads of major international economic organizations in Xiamen, Fujian, on the morning of Dec 2, under the theme of innovation-driven growth and openness for shared development.",
+  "body_zh": "主要内容\n央视网消息（新闻联播）：国务院总理李强将于12月2日上午在福建省厦门市同新开发银行行长罗塞芙、世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃、世界贸易组织总干事伊维拉、联合国贸易和发展会议代理秘书长马雷诺、国际劳工组织助理总干事汤普森、经济合作与发展组织秘书长科尔曼、国际清算银行总经理德科斯、金融稳定理事会主席贝利和亚洲基础设施投资银行行长邹加怡等国际经济组织负责人举行“1＋10”对话会。对话会主题为“以创新推动持续增长，以开放促进共同发展”。",
+  "image_url": null,
+  "published_at": "2026-11-27T12:00:00+00:00",
+  "event_date": "2026-12-02",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "economy",
+  "keywords": [
+    "国际经济合作",
+    "创新驱动增长",
+    "对外开放"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "li-qiang",
+      "name_zh": "李强",
+      "name_en": "Li Qiang"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": "Fujian"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国际经济合作",
+      "name_en": "International Economic Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "创新驱动增长",
+      "name_en": "Innovation-Driven Growth"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "对外开放",
+      "name_en": "Opening Up"
+    }
+  ],
+  "tags_zh": [
+    "李强",
+    "国务院",
+    "福建",
+    "国际经济合作",
+    "创新驱动增长",
+    "对外开放"
+  ],
+  "tags_en": [
+    "Li Qiang",
+    "State Council",
+    "Fujian",
+    "International Economic Cooperation",
+    "Innovation-Driven Growth",
+    "Opening Up"
+  ],
+  "entities": {
+    "politicians": [
+      "li-qiang"
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-FJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261127-gov_cn_yaowen-076f73",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "20261211-gov_wu_hu-4e2787",
+  "source": "gov_wu_hu",
+  "source_name_zh": "芜湖市政府网",
+  "source_name_en": "芜湖 Government Portal",
+  "source_media_id": "gov-cn-prefecture-wu_hu",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-AH",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.wuhu.gov.cn/tpxw/41440078.html",
+  "title_zh": "习近平出席中央经济工作会议并发表重要讲话",
+  "title_en": "Xi Jinping Attends Central Economic Work Conference and Delivers Important Speech",
+  "summary_zh": "12月9日至10日，中央经济工作会议在北京举行，习近平出席会议并发表重要讲话，李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席。",
+  "summary_en": "The Central Economic Work Conference was held in Beijing on Dec 9-10, where Xi Jinping attended and delivered an important speech, joined by Li Qiang, Zhao Leji, Wang Huning, Cai Qi, Ding Xuexiang and Li Xi.",
+  "body_zh": "12月9日至10日，中央经济工作会议在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。\n12月9日至10日，中央经济工作会议在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席会议。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-09",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "economy",
+  "keywords": [
+    "中央经济工作会议",
+    "经济工作",
+    "宏观政策"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "person",
+      "id": "li-qiang",
+      "name_zh": "李强",
+      "name_en": "Li Qiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中央经济工作会议",
+      "name_en": "Central Economic Work Conference"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经济工作",
+      "name_en": "Economic Work"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "宏观政策",
+      "name_en": "Macro Policy"
+    },
+    {
+      "kind": "person",
+      "id": "zhao-leji",
+      "name_zh": "赵乐际",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": "wang-huning",
+      "name_zh": "王沪宁",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": "cai-qi",
+      "name_zh": "蔡奇",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": "ding-xuexiang",
+      "name_zh": "丁薛祥",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": "li-xi",
+      "name_zh": "李希",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "李强",
+    "北京",
+    "中央经济工作会议",
+    "经济工作",
+    "宏观政策",
+    "赵乐际",
+    "王沪宁",
+    "蔡奇",
+    "丁薛祥",
+    "李希"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Li Qiang",
+    "Beijing",
+    "Central Economic Work Conference",
+    "Economic Work",
+    "Macro Policy"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "li-qiang",
+      "zhao-leji",
+      "wang-huning",
+      "cai-qi",
+      "ding-xuexiang",
+      "li-xi"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261211-gov_wu_hu-4e2787",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gmw",
+      "source_tier": 5,
+      "url": "https://politics.gmw.cn/2026-12/11/content_39148764.htm",
+      "title_zh": "习近平出席中央经济工作会议并发表重要讲话",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "source": "gov_shi_zui_shan",
+      "source_tier": null,
+      "url": "https://www.gov.cn/home/toutu/202612/content_7088344.htm",
+      "title_zh": "习近平出席中央经济工作会议并发表重要讲话",
+      "published_at": "2026-12-10T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

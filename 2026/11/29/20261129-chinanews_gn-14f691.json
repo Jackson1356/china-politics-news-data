@@ -1,0 +1,122 @@
+{
+  "id": "20261129-chinanews_gn-14f691",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/11-29/10739719.shtml",
+  "title_zh": "赵龙当选中共福建省委书记",
+  "title_en": "Zhao Long Elected Secretary of the Fujian Provincial Party Committee",
+  "summary_zh": "2026年11月29日，中共福建省第十二届委员会第一次全体会议选举赵龙为省委书记，郭宁宁、林涛为省委副书记；省纪委全会选举史文斌为省纪委书记。",
+  "summary_en": "On November 29, 2026, the first plenary session of the 12th Fujian Provincial Party Committee elected Zhao Long as Party secretary, with Guo Ningning and Lin Tao as deputy secretaries; the provincial discipline commission elected Shi Wenbin as its secretary.",
+  "body_zh": "赵龙当选中共福建省委书记\n中国共产党福建省第十二届委员会第一次全体会议11月29日选举赵龙为省委书记，郭宁宁(女)、林涛为省委副书记，当选为省委常委的还有张彦、吴偕林、史文斌、石好勇、秦海翔、徐青森、赵世通、赵增连、陈岳峰。\n中国共产党福建省第十二届纪律检查委员会第一次全体会议选举史文斌为省纪委书记，陈铁晗(女)、张娇兴、苏文光、吴国顺为省纪委副书记。\n国内新闻精选：\n- 2026年11月29日 13:23:34\n- 2026年11月29日 11:22:31\n- 2026年11月29日 10:53:48\n- 2026年11月28日 10:51:13\n- 2026年11月27日 21:54:55\n- 2026年11月27日 21:29:11\n- 2026年11月27日 19:09:56\n- 2026年11月27日 18:21:01\n- 2026年11月27日 15:32:10\n- 2026年11月27日 14:14:22",
+  "image_url": null,
+  "published_at": "2026-11-29T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "personnel",
+  "keywords": [
+    "省级党委换届",
+    "干部人事",
+    "纪检监察"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhao-long-fujian",
+      "name_zh": "赵龙",
+      "name_en": "Zhao Long"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中共福建省委",
+      "name_en": "Fujian Provincial Committee of the CPC"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": "Fujian"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "省级党委换届",
+      "name_en": "Provincial Party Committee Elections"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "干部人事",
+      "name_en": "Cadre Personnel"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪检监察",
+      "name_en": "Discipline Inspection"
+    },
+    {
+      "kind": "person",
+      "id": "chen-yuefeng-sanming",
+      "name_zh": "陈岳峰",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "赵龙",
+    "中共福建省委",
+    "福建",
+    "省级党委换届",
+    "干部人事",
+    "纪检监察",
+    "陈岳峰"
+  ],
+  "tags_en": [
+    "Zhao Long",
+    "Fujian Provincial Committee of the CPC",
+    "Fujian",
+    "Provincial Party Committee Elections",
+    "Cadre Personnel",
+    "Discipline Inspection"
+  ],
+  "entities": {
+    "politicians": [
+      "chen-yuefeng-sanming",
+      "zhao-long-fujian"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-FJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中共福建省委",
+        "name_en": "Fujian Provincial Committee of the CPC"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261129-chinanews_gn-14f691",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "bjnews",
+      "source_tier": 4,
+      "url": "https://www.bjnews.com.cn/detail/1795951633129332.html",
+      "title_zh": "赵龙当选中共福建省委书记",
+      "published_at": "2026-11-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

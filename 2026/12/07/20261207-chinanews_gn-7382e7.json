@@ -1,0 +1,111 @@
+{
+  "id": "20261207-chinanews_gn-7382e7",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-07/10744410.shtml",
+  "title_zh": "上海市委主要负责同志职务调整 张国清兼任上海市委书记",
+  "title_en": "Zhang Guoqing Concurrently Appointed Shanghai Party Secretary in Leadership Reshuffle",
+  "summary_zh": "12月7日，上海市召开领导干部会议，中央组织部部长石泰峰宣布中央决定，张国清兼任上海市委委员、常委、书记。",
+  "summary_en": "On December 7, a meeting of Shanghai officials was held where Shi Taifeng, head of the CPC Central Committee Organization Department, announced the central leadership's decision that Zhang Guoqing will concurrently serve as Shanghai Party Secretary.",
+  "body_zh": "上海市委主要负责同志职务调整 张国清兼任上海市委书记\n新华网上海12月7日电 日前，中央对上海市委主要负责同志职务进行了调整，张国清同志兼任上海市委委员、常委、书记。\n12月7日，上海市召开领导干部会议，中央政治局委员、中央组织部部长石泰峰同志在会上宣布了中央决定，称这次调整是中央从大局出发，根据工作需要和上海市领导班子建设实际，经过通盘考虑、慎重研究决定的。\n张国清同志1964年8月出生，河南罗山人。曾任中国兵器工业集团公司党组书记、总经理，重庆市委副书记，2017年1月后任重庆市市长，天津市市长，辽宁省委书记，2022年10月任中央政治局委员、辽宁省委书记，2023年3月任中央政治局委员、国务院副总理。是十七届中央候补委员，十八届、十九届、二十届中央委员，二十届中央政治局委员。\n国内新闻精选：\n- 2026年12月07日 17:32:07\n- 2026年12月07日 16:30:30\n- 2026年12月07日 14:05:48\n- 2026年12月07日 11:48:20\n- 2026年12月07日 11:25:27\n- 2026年12月07日 08:12:35\n- 2026年12月06日 13:47:30\n- 2026年12月05日 19:51:22\n- 2026年12月05日 16:02:47\n- 2026年12月05日 12:30:38",
+  "image_url": null,
+  "published_at": "2026-12-07T12:00:00+00:00",
+  "event_date": "2026-12-07",
+  "ingested_at": "2026-12-07T13:40:00Z",
+  "topic": "personnel",
+  "keywords": [
+    "人事调整",
+    "领导班子建设"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhang-guoqing",
+      "name_zh": "张国清",
+      "name_en": "Zhang Guoqing"
+    },
+    {
+      "kind": "person",
+      "id": "shi-taifeng",
+      "name_zh": "石泰峰",
+      "name_en": "Shi Taifeng"
+    },
+    {
+      "kind": "institution",
+      "id": "CCOD",
+      "name_zh": "中央组织部",
+      "name_en": "CPC Central Committee Organization Department"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SH",
+      "name_zh": "上海",
+      "name_en": "Shanghai"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事调整",
+      "name_en": "Personnel Adjustment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "领导班子建设",
+      "name_en": "Leadership Team Building"
+    }
+  ],
+  "tags_zh": [
+    "张国清",
+    "石泰峰",
+    "中央组织部",
+    "上海",
+    "人事调整",
+    "领导班子建设"
+  ],
+  "tags_en": [
+    "Zhang Guoqing",
+    "Shi Taifeng",
+    "CPC Central Committee Organization Department",
+    "Shanghai",
+    "Personnel Adjustment",
+    "Leadership Team Building"
+  ],
+  "entities": {
+    "politicians": [
+      "shi-taifeng",
+      "zhang-guoqing"
+    ],
+    "institutions": [
+      "CCOD"
+    ],
+    "locations": [
+      "CN-SH"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 5,
+  "cluster_id": "evt-20261207-chinanews_gn-7382e7",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "bjnews",
+      "source_tier": 4,
+      "url": "https://www.bjnews.com.cn/detail/1796640294129049.html",
+      "title_zh": "上海市委主要负责同志职务调整 张国清兼任上海市委书记",
+      "published_at": "2026-12-07T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

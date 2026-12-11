@@ -1,0 +1,123 @@
+{
+  "id": "20261129-gov_xi_an-92c2de",
+  "source": "gov_xi_an",
+  "source_name_zh": "西安市政府网",
+  "source_name_en": "西安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-xi_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.xa.gov.cn/xw/xayw/2127219963018178562.html",
+  "title_zh": "西安交通大学人工智能创新发展大会暨“智源”前沿讲坛举行",
+  "title_en": "Xi'an Jiaotong University Hosts AI Innovation and Development Conference and 'Zhiyuan' Frontier Forum",
+  "summary_zh": "11月28日，西安交通大学人工智能创新发展大会暨“智源”前沿讲坛在西安举行，发布人工智能行动计划并揭牌数据科学研究院。",
+  "summary_en": "On Nov 28, Xi'an Jiaotong University held an AI innovation conference in Xi'an, releasing a 2026-2030 action plan and unveiling a data science institute.",
+  "body_zh": "11月28日，以“传承西迁薪火，智创强国根基”为主题的西安交通大学人工智能创新发展大会暨“智源”前沿讲坛在西安举行。\n省委常委、市委书记、省人工智能（大数据）产业链链长蒿慧杰，西安交通大学党委书记吴国生出席并致辞。西安交通大学校长、中国工程院院士张立群，长安大学校长、中国科学院院士李树涛，两院院士侯洵、陶文铨、徐宗本、江碧涛、胡德文、苏光辉出席。中国工程院院士郑南宁、科大讯飞股份有限公司董事长刘庆峰分别作主旨报告。\n蒿慧杰指出，在全球数智变革的浪潮中，唯有校地企携手并进、产学研深度融合，才能把握机遇、勇立潮头。希望高校、地方、企业携手夯实基础底座，共建算力创新生态，深挖数据应用价值，拓展算法框架模型，共同构筑新支点；携手加强技术攻关，重点围绕智能芯片、垂类模型、具身智能等领域，加大基础研究、关键技术攻关力度，让更多创新成果加快从“实验室”走向“生产线”，共同开辟新赛道；携手深化场景应用，深入实施“人工智能+”行动，推动“有形场景”成就“无限前景”，共同拓展新空间。\n大会发布了《西安交通大学人工智能创新发展行动计划（2026—2030年）》，举行了数据科学研究院揭牌仪式和算力创新生态共建启动仪式。\n省市有关部门负责同志，部分高校、科研院所和企业代表等参加。",
+  "image_url": null,
+  "published_at": "2026-11-29T12:00:00+00:00",
+  "event_date": "2026-11-28",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "industry",
+  "keywords": [
+    "人工智能",
+    "产学研融合",
+    "算力生态",
+    "数据科学"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "hao-huijie",
+      "name_zh": "蒿慧杰",
+      "name_en": "Hao Huijie"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "西安交通大学",
+      "name_en": "Xi'an Jiaotong University"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SN-XA",
+      "name_zh": "西安",
+      "name_en": "Xi'an"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能",
+      "name_en": "Artificial Intelligence"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产学研融合",
+      "name_en": "Industry-University-Research Integration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "算力生态",
+      "name_en": "Computing Power Ecosystem"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数据科学",
+      "name_en": "Data Science"
+    }
+  ],
+  "tags_zh": [
+    "蒿慧杰",
+    "西安交通大学",
+    "西安",
+    "人工智能",
+    "产学研融合",
+    "算力生态",
+    "数据科学"
+  ],
+  "tags_en": [
+    "Hao Huijie",
+    "Xi'an Jiaotong University",
+    "Xi'an",
+    "Artificial Intelligence",
+    "Industry-University-Research Integration",
+    "Computing Power Ecosystem",
+    "Data Science"
+  ],
+  "entities": {
+    "politicians": [
+      "hao-huijie",
+      {
+        "id": null,
+        "name_zh": "苏光辉"
+      },
+      {
+        "id": null,
+        "name_zh": "吴国生"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SN-XA"
+    ],
+    "companies": [
+      {
+        "name_zh": "西安交通大学",
+        "name_en": "Xi'an Jiaotong University"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261129-gov_xi_an-92c2de",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

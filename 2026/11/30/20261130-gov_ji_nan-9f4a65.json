@@ -1,0 +1,112 @@
+{
+  "id": "20261130-gov_ji_nan-9f4a65",
+  "source": "gov_ji_nan",
+  "source_name_zh": "济南市政府网",
+  "source_name_en": "济南 Government Portal",
+  "source_media_id": "gov-cn-prefecture-ji_nan",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.jinan.gov.cn/col/col52/art/2026/art_9996792205364fa38f1791269be8f5be.html",
+  "title_zh": "刘国中在山东调研时强调扎实做好冬季农业生产工作",
+  "title_en": "Liu Guozhong Inspects Shandong, Stresses Solid Winter Agricultural Production",
+  "summary_zh": "11月29日，中共中央政治局委员、国务院副总理刘国中赴山东济南调研，要求抓好冬季农业生产和“菜篮子”产品稳产保供。",
+  "summary_en": "On Nov 29, Vice Premier Liu Guozhong inspected Jinan, Shandong, urging solid efforts in winter agricultural production and stable supply of food products.",
+  "body_zh": "刘国中在山东调研时强调 扎实做好冬季农业生产工作\n新华社济南11月29日电 中共中央政治局委员、国务院副总理刘国中11月29日到山东调研。他强调，要深入学习贯彻党的二十届五中全会精神，全面贯彻习近平总书记关于“三农”工作的重要论述，按照党中央、国务院部署，压紧压实责任，强化工作举措，毫不放松抓好冬季农业生产工作，扎实做好“菜篮子”产品稳产保供，为经济社会发展提供有力保障。\n刘国中来到济南市长清区的家庭农场，详细了解冬小麦苗情、土壤墒情、田间管理等情况。他强调，要加强冬小麦田间管理，有效防范寒潮、干旱等灾害性天气，培育冬前壮苗，确保安全越冬，夯实明年夏粮生产基础。要加强气象监测预报，完善农业防灾减灾救灾预案，做好应对准备。要加强农资保供稳价，加大原料供给保障力度，做好化肥生产、储备和调运，保障明年春耕用肥需求。要精心组织好秋粮收购，统筹市场化收购和政策性收储，引导各类经营主体积极入市，确保粮食市场售粮顺畅和运行平稳，保护好农民种粮积极性。\n刘国中还来到蔬菜生产基地，调研“菜篮子”供应保障等情况。他强调，冬季是“菜篮子”产品消费旺季，要全面落实市长负责制，切实抓好稳产保供各项工作，满足市场多样化需求。要稳定蔬菜生产，持续加强生猪产能综合调控，统筹抓好肉蛋奶、水产品等生产，落实各项防灾减灾和疫病防控措施。要积极发展设施农业，构建多元化食物供给体系，提升农业现代化水平，更好带动农民增收。要严格农产品全链条质量安全监管，加强冷链物流体系建设，做好产销衔接和市场调控，保障市场供应充足、品种丰富和价格基本稳定。",
+  "image_url": null,
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "economy",
+  "keywords": [
+    "冬季农业生产",
+    "菜篮子保供",
+    "粮食安全"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "liu-guozhong",
+      "name_zh": "刘国中",
+      "name_en": "Liu Guozhong"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD",
+      "name_zh": "山东",
+      "name_en": "Shandong"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-JN",
+      "name_zh": "济南",
+      "name_en": "Jinan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "冬季农业生产",
+      "name_en": "Winter Agricultural Production"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "菜篮子保供",
+      "name_en": "Food Supply Security"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "粮食安全",
+      "name_en": "Food Security"
+    }
+  ],
+  "tags_zh": [
+    "刘国中",
+    "国务院",
+    "山东",
+    "济南",
+    "冬季农业生产",
+    "菜篮子保供",
+    "粮食安全"
+  ],
+  "tags_en": [
+    "Liu Guozhong",
+    "State Council",
+    "Shandong",
+    "Jinan",
+    "Winter Agricultural Production",
+    "Food Supply Security",
+    "Food Security"
+  ],
+  "entities": {
+    "politicians": [
+      "liu-guozhong"
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-SD",
+      "CN-SD-JN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261130-gov_ji_nan-9f4a65",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "20261211-gov_huai_an-90739e",
+  "source": "gov_huai_an",
+  "source_name_zh": "淮安市政府网",
+  "source_name_en": "淮安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaian.gov.cn/col/16655_185673/art/17960544/1796950857068G14Rh0BZ.html",
+  "title_zh": "淮安市政府党组会议和常务会议召开",
+  "title_en": "Huaian Municipal Government Holds Party Group and Executive Meetings",
+  "summary_zh": "12月10日，淮安市市长杨新忠主持召开市政府党组会议和常务会议，学习习近平总书记重要讲话精神，审议“十五五”专项规划和突发事件应急预案。",
+  "summary_en": "On Dec 10, Mayor Yang Xinzhong chaired the Huaian city government's party group and executive meetings, studying Xi Jinping's speeches and reviewing 15th Five-Year Plan special plans and the emergency response plan.",
+  "body_zh": "市政府党组会议和常务会议召开\n12月10日，市政府党组会议和常务会议召开，深入学习贯彻习近平总书记重要讲话精神，按照省委、省政府总体部署和市委工作要求，研究部署有关重点工作。市政府党组书记、市长杨新忠主持会议。\n会议深入学习了习近平总书记在中共中央政治局会议和党外人士座谈会上的重要讲话精神、在纪念朱德同志诞辰140周年座谈会上的重要讲话精神和在中国文联十二大、中国作协十一大开幕式上的重要讲话精神，强调要紧扣高质量发展首要任务，精准施策，真抓实干，推动经济持续向新向优向好发展；传承弘扬老一辈革命家的崇高思想品德和精神风范，为实现高质量发展凝聚奋进力量；深入挖掘城市文化资源，创作文艺精品，讲好淮安故事。\n会议集中学习了《中华人民共和国生态环境法典》，要求全市政府系统加强学习宣传，抓好政策衔接，严格执法监管，全面提升生态环境治理法治化水平。\n会议审议了“十五五”新型工业化、科技创新、开放型经济、教育、卫生健康、水安全、消防救援、气象等专项规划，强调要加强规划衔接，强化项目支撑，认真组织实施，以高水平规划引领高质量发展。\n会议听取了我市河湖长制落实情况的汇报，强调要进一步完善监测机制，压紧压实巡河责任，及时发现解决问题，持续提升河湖治理水平。\n会议研究通过了新修订的《淮安市突发事件总体应急预案》，强调要坚持人民至上、生命至上，牢固树立底线思维、极限思维，全面提升突发事件防范和应对处置能力。当前正值岁末年初，要时刻绷紧安全生产这根弦，结合季节性特点深入开展风险隐患排查整治，坚决防范遏制重特大事故发生。\n会议还审议了气象探测设施规划建设和气象数据管理办法，研究了招商选资、12345热线运行等工作。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-10",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "party",
+  "keywords": [
+    "高质量发展",
+    "十五五规划",
+    "安全生产"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-JS-HA",
+      "name_zh": "淮安",
+      "name_en": "Huaian"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高质量发展",
+      "name_en": "High-quality Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "十五五规划",
+      "name_en": "15th Five-Year Plan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "安全生产",
+      "name_en": "Work Safety"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "淮安",
+    "高质量发展",
+    "十五五规划",
+    "安全生产",
+    "习近平"
+  ],
+  "tags_en": [
+    "Huaian",
+    "High-quality Development",
+    "15th Five-Year Plan",
+    "Work Safety"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-HA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261211-gov_huai_an-90739e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

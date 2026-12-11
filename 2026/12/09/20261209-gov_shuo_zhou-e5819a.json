@@ -1,0 +1,105 @@
+{
+  "id": "20261209-gov_shuo_zhou-e5819a",
+  "source": "gov_shuo_zhou",
+  "source_name_zh": "朔州市政府网",
+  "source_name_en": "朔州 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shuo_zhou",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SX",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.shuozhou.gov.cn/xwzx/jrsz/szsyw/202612/t20261209_817326.shtml",
+  "title_zh": "朔州市工商业联合会（总商会）第七次代表大会召开",
+  "title_en": "Shuozhou Federation of Industry and Commerce Holds Seventh Congress",
+  "summary_zh": "12月8日，朔州市工商联（总商会）第七次代表大会召开，审议通过第六届执委会工作报告，选举产生新一届执委会和领导班子。",
+  "summary_en": "On Dec 8, the Shuozhou Federation of Industry and Commerce (General Chamber of Commerce) held its seventh congress, approving the sixth executive committee's work report and electing a new committee and leadership.",
+  "body_zh": "12月8日，朔州市工商业联合会（总商会）第七次代表大会召开。省工商联党组成员、副主席李强到会指导，市委常委、统战部部长、宣传部部长彭雁出席并讲话。市人大常委会副主任段兴金，副市长黄勇，市政协副主席吴文莉出席开幕大会。\n会议听取并审议通过了朔州市工商业联合会（总商会）第六届执行委员会工作报告，选举产生了朔州市工商业联合会（总商会）第七届执行委员会和新一届领导班子。\n李强希望，新一届市工商联要持续发挥桥梁纽带作用，用心用情做好企业服务，畅通诉求反映渠道，帮助民营企业纾困解难，持续优化营商环境，凝聚起朔州民营经济团结奋进的强大合力。\n彭雁指出，广大民营企业要准确把握形势，辩证看待困难，坚定信心、鼓足干劲，在攻坚克难中赢得未来。新一届市工商联领导班子要主动适应民营经济人士结构变化、需求变化的新特点，持续深化工商联改革和建设，创新工作方式方法，健全完善工作机制，着力锻造一支高素质、专业化的工商联干部队伍。（耿敏）",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "personnel",
+  "keywords": [
+    "工商联换届",
+    "民营经济",
+    "营商环境"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "彭雁",
+      "name_en": "Peng Yan"
+    },
+    {
+      "kind": "person",
+      "id": "li-qiang",
+      "name_zh": "李强",
+      "name_en": "Li Qiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SX-SZ",
+      "name_zh": "朔州",
+      "name_en": "Shuozhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "工商联换届",
+      "name_en": "Federation Leadership Election"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民营经济",
+      "name_en": "Private Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "营商环境",
+      "name_en": "Business Environment"
+    }
+  ],
+  "tags_zh": [
+    "彭雁",
+    "李强",
+    "朔州",
+    "工商联换届",
+    "民营经济",
+    "营商环境"
+  ],
+  "tags_en": [
+    "Peng Yan",
+    "Li Qiang",
+    "Shuozhou",
+    "Federation Leadership Election",
+    "Private Economy",
+    "Business Environment"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "彭雁"
+      },
+      "li-qiang"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SX-SZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261209-gov_shuo_zhou-e5819a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

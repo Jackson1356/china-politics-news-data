@@ -1,0 +1,114 @@
+{
+  "id": "20261128-gov_chang_chun-5099a3",
+  "source": "gov_chang_chun",
+  "source_name_zh": "长春市政府网",
+  "source_name_en": "长春 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chang_chun",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JL",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.changchun.gov.cn/szf/zfld/swsj/zyhd/202611/t20261128_3528601.html",
+  "title_zh": "连茂君顾刚会见中国旅游集团党委书记董事长石岱一行",
+  "title_en": "Lian Maojun and Gu Gang Meet China Tourism Group Chairman Shi Dai and Delegation",
+  "summary_zh": "11月27日，长春市委书记连茂君、市长顾刚会见中国旅游集团党委书记、董事长石岱一行，就景区运营、机场商业、冰雪文旅等领域合作深入交流。",
+  "summary_en": "On Nov 27, Changchun Party Secretary Lian Maojun and Mayor Gu Gang met China Tourism Group Chairman Shi Dai to discuss cooperation in scenic-area operations, airport commerce and ice-snow tourism.",
+  "body_zh": "连茂君顾刚会见中国旅游集团\n党委书记董事长石岱一行\n11月27日，市委书记连茂君、市长顾刚会见中国旅游集团有限公司党委书记、董事长石岱。\n连茂君、顾刚欢迎石岱一行，对中国旅游集团长期以来给予长春发展的关心和支持表示感谢。连茂君说，当前，长春正深入学习贯彻习近平总书记关于东北全面振兴和吉林工作的系列重要指示精神，聚焦现代化产业体系建设，加速把文旅产业培育打造成为支柱产业，持续擦亮“四时俱好是长春”品牌，推动流量向全域产品转化，抓住大冬会赛事机遇，丰富“赛事+文旅”消费场景，区域文旅承载力和城市美誉度不断提升。希望中国旅游集团发挥自身优势，在景区运营、机场商业、旅行服务等领域与长春深入合作，积极对接长春航空、冰雪文旅资源，与我们携手培育更多文旅新增长点，实现互利共赢发展。\n石岱表示，长春交通区位优越，产业基础扎实，营商环境良好，文旅发展潜力巨大。将坚定在长发展信心，在酒店运营、赛事文创及旅游零售等方面加快推进合作项目落地，为长春经济社会高质量发展贡献中旅力量。\n阮刚辉参加会见。\n长春市人民政府 www.changchun.gov.cn\n时间：2026-11-28 08:31",
+  "image_url": null,
+  "published_at": "2026-11-28T12:00:00+00:00",
+  "event_date": "2026-11-27",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "economy",
+  "keywords": [
+    "文旅产业",
+    "央地合作",
+    "冰雪旅游"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "lian-maojun",
+      "name_zh": "连茂君",
+      "name_en": "Lian Maojun"
+    },
+    {
+      "kind": "person",
+      "id": "gu-gang-hainan",
+      "name_zh": "顾刚",
+      "name_en": "Gu Gang"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "石岱",
+      "name_en": "Shi Dai"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL-CC",
+      "name_zh": "长春",
+      "name_en": "Changchun"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文旅产业",
+      "name_en": "Culture and Tourism Industry"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "央地合作",
+      "name_en": "Central-Local Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "冰雪旅游",
+      "name_en": "Ice and Snow Tourism"
+    }
+  ],
+  "tags_zh": [
+    "连茂君",
+    "顾刚",
+    "石岱",
+    "长春",
+    "文旅产业",
+    "央地合作",
+    "冰雪旅游"
+  ],
+  "tags_en": [
+    "Lian Maojun",
+    "Gu Gang",
+    "Shi Dai",
+    "Changchun",
+    "Culture and Tourism Industry",
+    "Central-Local Cooperation",
+    "Ice and Snow Tourism"
+  ],
+  "entities": {
+    "politicians": [
+      "lian-maojun",
+      "gu-gang-hainan",
+      {
+        "id": null,
+        "name_zh": "石岱"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JL-CC"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261128-gov_chang_chun-5099a3",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

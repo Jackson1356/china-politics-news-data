@@ -1,0 +1,120 @@
+{
+  "id": "20261209-cpcnews-4351d4",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://cpc.people.com.cn/n1/2026/1209/c435113-40848093.html",
+  "title_zh": "习近平出席中国文联第十二次全国代表大会、中国作协第十一次全国代表大会开幕式并发表重要讲话",
+  "title_en": "Xi Jinping Attends Opening Ceremony of 12th National Congress of China Federation of Literary and Art Circles and 11th National Congress of Chinese Writers Association, Delivers Important Speech",
+  "summary_zh": "12月8日，中国文联第十二次全国代表大会、中国作协第十一次全国代表大会在北京人民大会堂开幕，习近平出席开幕式并发表重要讲话。",
+  "summary_en": "On December 8, the 12th National Congress of the China Federation of Literary and Art Circles and the 11th National Congress of the Chinese Writers Association opened at the Great Hall of the People in Beijing, where Xi Jinping attended and delivered an important speech.",
+  "body_zh": "登录人民网通行证 立即注册\n忘记密码？\n12月8日，中国文学艺术界联合会第十二次全国代表大会、中国作家协会第十一次全国代表大会在北京人民大会堂开幕。中共中央总书记、国家主席、中央军委主席习近平出席大会并发表重要讲话。\n学习路上\n时习之\n习近平 系列重要讲话数据库\n中央文件\n学习宣传贯彻 党的二十大精神\n跟着总书记学党史 数据库\n中央和国家机关 建设模范机关\n言之有理\n学习文选",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "party",
+  "keywords": [
+    "文艺事业",
+    "文化建设"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文艺事业",
+      "name_en": "Literature and Art"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文化建设",
+      "name_en": "Cultural Development"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "北京",
+    "文艺事业",
+    "文化建设"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Beijing",
+    "Literature and Art",
+    "Cultural Development"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261209-cpcnews-4351d4",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_xi_an",
+      "source_tier": 4,
+      "url": "http://www.xa.gov.cn/xw/jrgz/2130473402407919617.html",
+      "title_zh": "习近平出席中国文联第十二次全国代表大会、中国作协第 十一次全国代表大会开幕式并发表重要讲话",
+      "published_at": "2026-12-08T12:00:00+00:00"
+    },
+    {
+      "source": "gmw",
+      "source_tier": 5,
+      "url": "https://politics.gmw.cn/2026-12/08/content_39144712.htm",
+      "title_zh": "习近平出席中国文联第十二次全国代表大会、中国作协第十一次全国代表大会开幕式并发表重要讲话",
+      "published_at": "2026-12-08T12:00:00+00:00"
+    },
+    {
+      "source": "gov_shi_zui_shan",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/home/toutu/202612/content_7088193.htm",
+      "title_zh": "习近平出席中国文联第十二次全国代表大会、中国作协第十一次全国代表大会开幕式并发表重要讲话_头条图片",
+      "published_at": "2026-12-08T12:00:00+00:00"
+    },
+    {
+      "source": "gov_xi_an",
+      "source_tier": 4,
+      "url": "https://www.xa.gov.cn/xw/jrgz/2130473402407919617.html",
+      "title_zh": "习近平出席中国文联第十二次全国代表大会、中国作协第 十一次全国代表大会开幕式并发表重要讲话",
+      "published_at": "2026-12-08T12:00:00+00:00"
+    },
+    {
+      "source": "peoples_politics",
+      "source_tier": null,
+      "url": "http://politics.people.com.cn/n1/2026/1209/c1024-40847931.html",
+      "title_zh": "习近平出席中国文联第十二次全国代表大会、中国作协第十一次全国代表大会开幕式并发表重要讲话",
+      "published_at": "2026-12-09T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

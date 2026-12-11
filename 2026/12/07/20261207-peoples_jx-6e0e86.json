@@ -1,0 +1,92 @@
+{
+  "id": "20261207-peoples_jx-6e0e86",
+  "source": "peoples_jx",
+  "source_name_zh": "人民网 江西",
+  "source_name_en": "People's Daily Jiangxi",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://jx.people.com.cn/n2/2026/1207/c190260-41772587.html",
+  "title_zh": "江西建成人工智能计算中心 赋能产业升级",
+  "title_en": "Jiangxi Completes AI Computing Center to Boost Industrial Upgrade",
+  "summary_zh": "近日，江西人工智能计算中心一期50P算力在南昌红谷滩区九龙湖部署完成，将为政府、企业、科研机构提供普惠人工智能算力服务。",
+  "summary_en": "The first phase of the Jiangxi AI Computing Center, with 50 petaflops of computing power, has been deployed in Nanchang's Honggutan district to provide affordable AI computing services to government, enterprises and research institutes.",
+  "body_zh": "江西建成人工智能计算中心 赋能产业升级\n人民网南昌12月7日电 （记者时雨）日前，坐落在江西南昌红谷滩区九龙湖的江西人工智能计算中心一期50P算力部署完成。该中心投用后将为政府、企业、科研机构提供高效、稳定、普惠的人工智能算力服务。\n据介绍，江西人工智能计算中心以高性能算力底座为支撑，构建“一中心四平台”运营体系，汇聚政、产、学、研、用多方资源，协同打造公共算力服务平台、应用创新孵化平台、产业聚合发展平台和科研创新人才培养平台，持续完善新一代人工智能创新发展生态。\n在算力服务方面，该中心提供算力租赁、AI训练推理集群部署、算力托管等多元化服务，配套AI开发平台、高速存储网络，为相关群体提供模型迁移和场景测试验证等技术支撑，满足不同场景下的算力使用与开发需求。",
+  "image_url": null,
+  "published_at": "2026-12-07T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "industry",
+  "keywords": [
+    "人工智能",
+    "算力基础设施",
+    "产业升级"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-JX-NC",
+      "name_zh": "南昌",
+      "name_en": "Nanchang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JX",
+      "name_zh": "江西",
+      "name_en": "Jiangxi"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能",
+      "name_en": "Artificial Intelligence"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "算力基础设施",
+      "name_en": "Computing Infrastructure"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业升级",
+      "name_en": "Industrial Upgrade"
+    }
+  ],
+  "tags_zh": [
+    "南昌",
+    "江西",
+    "人工智能",
+    "算力基础设施",
+    "产业升级"
+  ],
+  "tags_en": [
+    "Nanchang",
+    "Jiangxi",
+    "Artificial Intelligence",
+    "Computing Infrastructure",
+    "Industrial Upgrade"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-JX-NC",
+      "CN-JX"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261207-peoples_jx-6e0e86",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

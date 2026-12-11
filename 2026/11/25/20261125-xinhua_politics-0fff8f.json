@@ -1,0 +1,83 @@
+{
+  "id": "20261125-xinhua_politics-0fff8f",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261125/43f27523435848c0930c693e85926801/c.html",
+  "title_zh": "神舟二十四号载人飞船发射圆满成功",
+  "title_en": "Shenzhou-24 Crewed Spacecraft Launches Successfully",
+  "summary_zh": "11月25日，神舟二十四号载人飞船在酒泉卫星发射中心点火升空并进入预定轨道，汤洪波、武毅、穆罕默德·齐尚·阿里3名航天员领命出征。",
+  "summary_en": "On Nov 25, Shenzhou-24 lifted off from the Jiuquan Satellite Launch Center and entered its planned orbit, with astronauts Tang Hongbo, Wu Yi and Muhammad Zeeshan Ali on board.",
+  "body_zh": "11月25日凌晨，神舟二十四号载人飞行任务航天员乘组出征仪式，在酒泉卫星发射中心问天阁圆梦园广场举行。\n5时28分，汤洪波、武毅、穆罕默德·齐尚·阿里3名航天员领命出征。\n8时18分，搭载神舟二十四号载人飞船的长征二号F遥二十四运载火箭在酒泉卫星发射中心点火发射，约10分钟后，神舟二十四号载人飞船与火箭成功分离，进入预定轨道，发射取得圆满成功。\n记者：新华社前方报道组\n编导：龙泠宇\n新华社音视频部\n新华社解放军分社\n新华社内蒙古分社\n联合制作",
+  "image_url": null,
+  "published_at": "2026-11-25T12:00:00+00:00",
+  "event_date": "2026-11-25",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "industry",
+  "keywords": [
+    "载人航天",
+    "航天国际合作",
+    "科技创新"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-GS-JQ",
+      "name_zh": "酒泉",
+      "name_en": "Jiuquan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "载人航天",
+      "name_en": "Crewed Spaceflight"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "航天国际合作",
+      "name_en": "International Space Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技创新",
+      "name_en": "Scientific Innovation"
+    }
+  ],
+  "tags_zh": [
+    "酒泉",
+    "载人航天",
+    "航天国际合作",
+    "科技创新"
+  ],
+  "tags_en": [
+    "Jiuquan",
+    "Crewed Spaceflight",
+    "International Space Cooperation",
+    "Scientific Innovation"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-GS-JQ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261125-xinhua_politics-0fff8f",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

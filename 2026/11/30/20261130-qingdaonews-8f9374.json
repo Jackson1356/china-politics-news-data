@@ -1,0 +1,108 @@
+{
+  "id": "20261130-qingdaonews-8f9374",
+  "source": "qingdaonews",
+  "source_name_zh": "青岛新闻网",
+  "source_name_en": "Qingdao News",
+  "source_media_id": "qingdaonews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "qingdao_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://news.qingdaonews.com/zonghe/2026-11/30/content_23769422.htm",
+  "title_zh": "2027年度“国考”开考 270.4万人参加考试",
+  "title_en": "2027 National Civil Service Exam Kicks Off with 2.704 Million Candidates",
+  "summary_zh": "11月29日，2027年度国家公务员考试公共科目笔试在全国31个省区市248个城市同时举行，270.4万人参考，考录比约为76:1。",
+  "summary_en": "On Nov 29, the written public-subject test for China's 2027 national civil service exam was held simultaneously in 248 cities across 31 provincial-level regions, with 2.704 million candidates sitting the exam, about 76 applicants per planned vacancy.",
+  "body_zh": "新华社图表，北京，2026年11月29日\n记者11月29日从国家公务员局获悉，中央机关及其直属机构2027年度考试录用公务员公共科目笔试29日在全国31个省（自治区、直辖市）的248个城市、103494个考场同时举行，270.4万人参加考试，参考率约为88.6%，参加考试人数与录用计划数之比约为76:1，有29万名监考、巡考和考务工作人员提供服务保障。\n公安部备案号：37020202000008\n邮编：266071\n邮箱：editor@qingdaonews.com\n增值电信许可证：鲁B2-20040044\n鲁B2-20051014-1",
+  "image_url": null,
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "personnel",
+  "keywords": [
+    "公务员考试",
+    "国家公务员招录",
+    "就业"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "国家公务员局",
+      "name_en": "National Civil Service Administration"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "公务员考试",
+      "name_en": "Civil Service Examination"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国家公务员招录",
+      "name_en": "Civil Service Recruitment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "就业",
+      "name_en": "Employment"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "万人",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "国家公务员局",
+    "北京",
+    "公务员考试",
+    "国家公务员招录",
+    "就业",
+    "万人"
+  ],
+  "tags_en": [
+    "National Civil Service Administration",
+    "Beijing",
+    "Civil Service Examination",
+    "Civil Service Recruitment",
+    "Employment"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "万人"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "国家公务员局",
+        "name_en": "National Civil Service Administration"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261129-paper_zhengjing-67aa50",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

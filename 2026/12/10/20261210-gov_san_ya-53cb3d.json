@@ -1,0 +1,102 @@
+{
+  "id": "20261210-gov_san_ya-53cb3d",
+  "source": "gov_san_ya",
+  "source_name_zh": "三亚市政府网",
+  "source_name_en": "三亚 Government Portal",
+  "source_media_id": "gov-cn-prefecture-san_ya",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-HI",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.sanya.gov.cn/sanyasite/tpxw/202612/644d454155594252b26871c995fb73cd.shtml",
+  "title_zh": "王祺扬会见中国对外文化集团客人",
+  "title_en": "Wang Qiyang Meets Delegation from China Arts and Entertainment Group",
+  "summary_zh": "12月9日，海南省委常委、三亚市委书记王祺扬在三亚会见中国对外文化集团有限公司董事长郭利群一行，就打造国际演艺高地、发展国际文化贸易、深化文旅融合等深入交流。",
+  "summary_en": "On Dec 9, Sanya Party Secretary Wang Qiyang met China Arts and Entertainment Group Chairman Guo Liqun on building an international performing arts hub and cultural trade in Hainan.",
+  "body_zh": "12月9日，省委常委、市委书记王祺扬在三亚会见中国对外文化集团有限公司党委书记、董事长、总经理郭利群一行。双方围绕用好海南自由贸易港政策，立足三亚资源禀赋和中国对外文化集团优势所长，就打造国际演艺高地、发展国际文化贸易、深化文旅业态融合创新等进行深入交流。市领导范维正、杨希义参加会见。\n（记者 刘少珠/文 陈聪聪/图）",
+  "image_url": null,
+  "published_at": "2026-12-10T12:00:00+00:00",
+  "event_date": "2026-12-09",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "industry",
+  "keywords": [
+    "文旅融合",
+    "国际演艺",
+    "文化贸易",
+    "海南自由贸易港"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-qiyang",
+      "name_zh": "王祺扬",
+      "name_en": "Wang Qiyang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HI-SY",
+      "name_zh": "三亚",
+      "name_en": "Sanya"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文旅融合",
+      "name_en": "Culture-Tourism Integration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国际演艺",
+      "name_en": "International Performing Arts"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文化贸易",
+      "name_en": "Cultural Trade"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "海南自由贸易港",
+      "name_en": "Hainan Free Trade Port"
+    }
+  ],
+  "tags_zh": [
+    "王祺扬",
+    "三亚",
+    "文旅融合",
+    "国际演艺",
+    "文化贸易",
+    "海南自由贸易港"
+  ],
+  "tags_en": [
+    "Wang Qiyang",
+    "Sanya",
+    "Culture-Tourism Integration",
+    "International Performing Arts",
+    "Cultural Trade",
+    "Hainan Free Trade Port"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-qiyang"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HI-SY"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261210-gov_san_ya-53cb3d",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "20261130-beijing_daily-2fa5be",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/11/30/12048989.shtml",
+  "title_zh": "外交部：中国与西班牙友好已经成为两国各界的广泛共识",
+  "title_en": "Foreign Ministry: China-Spain Friendship Has Become a Broad Consensus Across Both Societies",
+  "summary_zh": "11月30日，外交部发言人郭嘉昆在例行记者会上表示，中西友好已成为两国各界广泛共识，中方愿同西班牙共同推动全面战略伙伴关系稳定发展。",
+  "summary_en": "On Nov 30, FM spokesperson Guo Jiakun said China-Spain friendship is now a broad consensus, and Beijing will work with Madrid to steadily advance their comprehensive strategic partnership.",
+  "body_zh": "11月30日，外交部发言人郭嘉昆主持例行记者会。\n郭嘉昆表示，刚才已经回答了相关的问题。近年来，中西关系保持良好的发展势头，中西友好已经成为两国各界的广泛共识，中西之间的经贸合作也符合双方的共同利益。我们愿同西班牙方面共同努力，推动中西全面战略伙伴关系稳定发展，持续惠及两国人民。\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "foreign",
+  "keywords": [
+    "中西关系",
+    "全面战略伙伴关系",
+    "经贸合作"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中西关系",
+      "name_en": "China-Spain Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全面战略伙伴关系",
+      "name_en": "Comprehensive Strategic Partnership"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经贸合作",
+      "name_en": "Economic and Trade Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "中西关系",
+    "全面战略伙伴关系",
+    "经贸合作"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "China-Spain Relations",
+    "Comprehensive Strategic Partnership",
+    "Economic and Trade Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "郭嘉昆"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261130-beijing_daily-2fa5be",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

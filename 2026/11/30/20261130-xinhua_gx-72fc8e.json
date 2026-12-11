@@ -1,0 +1,92 @@
+{
+  "id": "20261130-xinhua_gx-72fc8e",
+  "source": "xinhua_gx",
+  "source_name_zh": "新华网 广西",
+  "source_name_en": "Xinhua Guangxi",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://gx.news.cn/20261130/3d1531c90c8148409fef8d8b778f4c6e/c.html",
+  "title_zh": "广西壮族自治区第十三次党代会举行第三次全体会议",
+  "title_en": "Guangxi Holds Third Plenary Session of 13th Party Congress",
+  "summary_zh": "11月29日上午，中国共产党广西壮族自治区第十三次代表大会第三次全体会议在广西人民会堂举行，选举产生自治区党委委员85名、候补委员15名和自治区纪委委员54名。",
+  "summary_en": "On the morning of Nov 29, the third plenary session of the 13th Guangxi Zhuang Autonomous Region Party Congress was held at the Guangxi People's Hall, electing 85 regional Party committee members, 15 alternate members and 54 discipline inspection commission members.",
+  "body_zh": "11月29日上午，中国共产党广西壮族自治区第十三次代表大会第三次全体会议在广西人民会堂举行。\n当日大会执行主席陈刚、韦韬、王心富、陈奕君、蔡允革、卢新宁、苗庆旺、谭丕创、廖志伟、张冬云、刘艳红、林海波、张惠强、王永超、李国忠、朱会东、方毅、迟威在主席台就座。\n会议由王心富同志主持。\n大会应到代表和特邀代表共668人，实到663人，符合规定人数。\n按照《中国共产党广西壮族自治区第十三次代表大会选举办法》，本次选举采用电子计票系统进行计票。大会以无记名投票方式，选举出中国共产党广西壮族自治区第十三届委员会委员85名、候补委员15名；以无记名投票方式，选举出中国共产党广西壮族自治区第十三届纪律检查委员会委员54名。（记者陈贻泽、罗昌亮、钟小启）",
+  "image_url": null,
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "party",
+  "keywords": [
+    "党代会",
+    "党内选举",
+    "纪律检查"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-GX",
+      "name_zh": "广西",
+      "name_en": "Guangxi"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会",
+      "name_en": "Party Congress"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党内选举",
+      "name_en": "Intra-Party Elections"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪律检查",
+      "name_en": "Discipline Inspection"
+    },
+    {
+      "kind": "person",
+      "id": "wang-xinfu",
+      "name_zh": "王心富",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "广西",
+    "党代会",
+    "党内选举",
+    "纪律检查",
+    "王心富"
+  ],
+  "tags_en": [
+    "Guangxi",
+    "Party Congress",
+    "Intra-Party Elections",
+    "Discipline Inspection"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-xinfu"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GX"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261130-xinhua_gx-72fc8e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

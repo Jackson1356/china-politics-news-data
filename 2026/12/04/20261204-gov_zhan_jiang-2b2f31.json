@@ -1,0 +1,97 @@
+{
+  "id": "20261204-gov_zhan_jiang-2b2f31",
+  "source": "gov_zhan_jiang",
+  "source_name_zh": "湛江市政府网",
+  "source_name_en": "湛江 Government Portal",
+  "source_media_id": "gov-cn-prefecture-zhan_jiang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.zhanjiang.gov.cn/yaowen/content/post_2254089.html",
+  "title_zh": "湛江市十五届人大常委会召开第五十四次会议，任命李文遐、田建华为副市长",
+  "title_en": "Zhanjiang Municipal People's Congress Standing Committee Holds 54th Session, Appoints Li Wenxia and Tian Jianhua as Deputy Mayors",
+  "summary_zh": "12月3日，湛江市十五届人大常委会召开第五十四次会议，接受何嘉旻、孔海文辞去副市长职务，任命李文遐、田建华为副市长。",
+  "summary_en": "On Dec 3, Zhanjiang's 15th Municipal People's Congress Standing Committee held its 54th session, accepting two deputy mayors' resignations and appointing Li Wenxia and Tian Jianhua as deputy mayors.",
+  "body_zh": "12月3日，市十五届人大常委会召开第五十四次会议。市委书记、市人大常委会主任余钢主持会议，市人大常委会副主任刘忠芳、李更盛、聂兵出席会议。市人大常委会副主任候选人刘顺华，市人民政府副市长、市公安局局长朱嘉伟，市纪委副书记、市监察委员会副主任刘勇，市中级人民法院副院长郑江华、市人民检察院检察长曾翀等列席会议。\n会议表决通过《关于接受何嘉旻、孔海文辞去湛江市人民政府副市长职务请求的决定》《关于接受李梅辞去湛江市第十五届人民代表大会常务委员会秘书长职务请求的决定》。\n会议经表决，决定任命李文遐、田建华为湛江市人民政府副市长，任命黄敏波为湛江市监察委员会副主任；决定免去陈再东的湛江市交通运输局局长职务，免去王心北的湛江市监察委员会副主任职务。\n会议还审议通过其他人事任免事项。\n会后，举行了宪法宣誓仪式。\n林宇云 庞春敏",
+  "image_url": null,
+  "published_at": "2026-12-04T12:00:00+00:00",
+  "event_date": "2026-12-03",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "personnel",
+  "keywords": [
+    "人事任免",
+    "地方人大",
+    "宪法宣誓"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "yu-gang-zhanjiang",
+      "name_zh": "余钢",
+      "name_en": "Yu Gang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GD-ZJ",
+      "name_zh": "湛江",
+      "name_en": "Zhanjiang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事任免",
+      "name_en": "Personnel Appointments"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "地方人大",
+      "name_en": "Local People's Congress"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "宪法宣誓",
+      "name_en": "Constitutional Oath"
+    }
+  ],
+  "tags_zh": [
+    "余钢",
+    "湛江",
+    "人事任免",
+    "地方人大",
+    "宪法宣誓"
+  ],
+  "tags_en": [
+    "Yu Gang",
+    "Zhanjiang",
+    "Personnel Appointments",
+    "Local People's Congress",
+    "Constitutional Oath"
+  ],
+  "entities": {
+    "politicians": [
+      "yu-gang-zhanjiang",
+      {
+        "id": null,
+        "name_zh": "任余钢"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-ZJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261204-gov_zhan_jiang-2b2f31",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

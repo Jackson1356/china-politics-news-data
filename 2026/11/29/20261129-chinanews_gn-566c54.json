@@ -1,0 +1,96 @@
+{
+  "id": "20261129-chinanews_gn-566c54",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/11-29/10739657.shtml",
+  "title_zh": "中国海警位黄岩岛领海及周边区域开展执法巡查",
+  "title_en": "China Coast Guard Conducts Law Enforcement Patrols in Territorial Waters Around Huangyan Dao",
+  "summary_zh": "11月29日，中国海警在黄岩岛领海及周边区域开展执法巡查，依法处置非法侵权船只，强化海域管控，维护国家领土主权和海洋权益。",
+  "summary_en": "On November 29, the China Coast Guard conducted law enforcement patrols in the territorial waters and surrounding areas of Huangyan Dao, handling illegally intruding vessels in accordance with the law to safeguard national territorial sovereignty and maritime rights.",
+  "body_zh": "中国海警位中国黄岩岛领海及周边区域执法巡查\n11月29日，中国海警位中国黄岩岛领海及周边区域开展执法巡查。11月份以来，中国海警持续加强黄岩岛领海及周边区域执法巡查，依法依规处置非法侵权船只，进一步强化有关海域管控，坚决维护国家领土主权和海洋权益。\n国内新闻精选：\n- 2026年11月29日 13:23:34\n- 2026年11月29日 11:22:31\n- 2026年11月29日 10:53:48\n- 2026年11月28日 10:51:13\n- 2026年11月27日 21:54:55\n- 2026年11月27日 21:29:11\n- 2026年11月27日 19:09:56\n- 2026年11月27日 18:21:01\n- 2026年11月27日 15:32:10\n- 2026年11月27日 14:14:22",
+  "image_url": null,
+  "published_at": "2026-11-29T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "foreign",
+  "keywords": [
+    "海上执法",
+    "领土主权",
+    "海洋权益"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "黄岩岛",
+      "name_en": "Huangyan Dao"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "海上执法",
+      "name_en": "Maritime Law Enforcement"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "领土主权",
+      "name_en": "Territorial Sovereignty"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "海洋权益",
+      "name_en": "Maritime Rights and Interests"
+    }
+  ],
+  "tags_zh": [
+    "黄岩岛",
+    "海上执法",
+    "领土主权",
+    "海洋权益"
+  ],
+  "tags_en": [
+    "Huangyan Dao",
+    "Maritime Law Enforcement",
+    "Territorial Sovereignty",
+    "Maritime Rights and Interests"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261129-chinanews_gn-566c54",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "chinanews_gn",
+      "source_tier": 1,
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739699.shtml",
+      "title_zh": "中国海警位中国黄岩岛领海及周边区域执法巡查",
+      "published_at": "2026-11-29T12:00:00+00:00"
+    },
+    {
+      "source": "chinanews_gn",
+      "source_tier": 1,
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739682.shtml",
+      "title_zh": "解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
+      "published_at": "2026-11-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "20261201-cpcnews-bf5dc9",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://cpc.people.com.cn/n1/2026/1201/c435113-40843935.html",
+  "title_zh": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
+  "title_en": "Xi Jinping Meets Representatives of the 11th Council Meeting of the All-China Journalists Association and the China News Award and Changjiang Taofen Award Ceremony",
+  "summary_zh": "12月1日，习近平、李强、蔡奇等党和国家领导人在北京人民大会堂接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖、长江韬奋奖颁奖会代表。",
+  "summary_en": "On December 1, Xi Jinping, Li Qiang, Cai Qi and other Party and state leaders met in Beijing's Great Hall of the People with representatives attending the 11th Council Meeting of the All-China Journalists Association and the China News Award and Changjiang Taofen Award ceremony.",
+  "body_zh": "登录人民网通行证 立即注册\n忘记密码？\n12月1日，党和国家领导人习近平、李强、蔡奇等在北京人民大会堂接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖、长江韬奋奖颁奖会代表。\n学习路上\n时习之\n习近平 系列重要讲话数据库\n中央文件\n学习宣传贯彻 党的二十大精神\n跟着总书记学党史 数据库\n中央和国家机关 建设模范机关\n言之有理\n学习文选",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": "2026-12-01",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "party",
+  "keywords": [
+    "新闻舆论工作",
+    "中国新闻奖"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "person",
+      "id": "li-qiang",
+      "name_zh": "李强",
+      "name_en": "Li Qiang"
+    },
+    {
+      "kind": "person",
+      "id": "cai-qi",
+      "name_zh": "蔡奇",
+      "name_en": "Cai Qi"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新闻舆论工作",
+      "name_en": "News and Public Opinion Work"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中国新闻奖",
+      "name_en": "China News Award"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "李强",
+    "蔡奇",
+    "北京",
+    "新闻舆论工作",
+    "中国新闻奖"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Li Qiang",
+    "Cai Qi",
+    "Beijing",
+    "News and Public Opinion Work",
+    "China News Award"
+  ],
+  "entities": {
+    "politicians": [
+      "li-qiang",
+      "xi-jinping",
+      "cai-qi"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261201-cpcnews-bf5dc9",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "legaldaily",
+      "source_tier": 5,
+      "url": "http://www.legaldaily.com.cn/index/content/2026-12/01/content_9501089.html",
+      "title_zh": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
+      "published_at": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "source": "gmw",
+      "source_tier": 5,
+      "url": "https://politics.gmw.cn/2026-12/01/content_39134436.htm",
+      "title_zh": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
+      "published_at": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "source": "cpcnews",
+      "source_tier": null,
+      "url": "http://cpc.people.com.cn/n1/2026/1201/c64094-40843902.html",
+      "title_zh": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
+      "published_at": "2026-12-01T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

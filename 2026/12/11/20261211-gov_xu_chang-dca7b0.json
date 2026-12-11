@@ -1,0 +1,98 @@
+{
+  "id": "20261211-gov_xu_chang-dca7b0",
+  "source": "gov_xu_chang",
+  "source_name_zh": "许昌市政府网",
+  "source_name_en": "许昌 Government Portal",
+  "source_media_id": "gov-cn-prefecture-xu_chang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-HA",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.xuchang.gov.cn/ywdt/001004/001004002/20261211/3c494e0c-67f9-421e-b616-311b417a57a3.html",
+  "title_zh": "建安区：区领导参加建安区人大代表换届选举投票",
+  "title_en": "Jian'an District Leaders Vote in People's Congress Deputy Election",
+  "summary_zh": "12月10日是许昌市建安区第三届人大代表换届选举投票日，区委书记高雁、区长刘建伟等区领导分别到各自选区投票站投票。",
+  "summary_en": "On Dec 10, Xuchang's Jian'an District held voting for its third People's Congress deputy election, with District Party Secretary Gao Yan, District Chief Liu Jianwei and other officials casting ballots at their polling stations.",
+  "body_zh": "12月10日是建安区第三届人大代表换届选举投票日。区委书记高雁，区长刘建伟，区委副书记、政法委书记连良，区人大常委会主任朱键，区政协主席李静等，分别到各自选区投票站投票，依法行使民主权利，选举建安区新一届区人大代表。\n在区直第一选区区委办公室投票站内，五星红旗鲜艳夺目，镶嵌着国徽的红色投票箱端放正中，现场气氛庄重热烈。上午11时，高雁来到投票站，仔细听取有关选举事项说明，拿出选民证交给工作人员核验，领取选票，在写票处认真填写选票后走到投票箱前，郑重投下自己的一票。她指出，人大代表换届选举是全区人民政治生活中的一件大事，也是广大选民依法参与民主实践的重要渠道。要深入学习贯彻习近平总书记关于坚持和完善人民代表大会制度的重要思想，认真落实习近平总书记参加北京市区人大代表换届选举投票时的重要指示精神，始终把党的领导贯穿换届选举全过程、各环节，严格依法按程序办事，依法保障选民知情权、参与权、表达权、监督权，结合基层实际把全过程人民民主要求体现到选举工作全过程。要周密做好组织服务，严明换届纪律，加强全过程监督，确保选举风清气正，选出群众满意的新一届区人大代表。\n其他县级领导同志在各自选区现场投票或按规定委托投票。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-10",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "party",
+  "keywords": [
+    "人大代表换届选举",
+    "全过程人民民主",
+    "基层民主"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "建安区",
+      "name_en": "Jian'an District"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人大代表换届选举",
+      "name_en": "People's Congress Deputy Election"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全过程人民民主",
+      "name_en": "Whole-Process People's Democracy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "基层民主",
+      "name_en": "Grassroots Democracy"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "建安区",
+    "人大代表换届选举",
+    "全过程人民民主",
+    "基层民主",
+    "习近平"
+  ],
+  "tags_en": [
+    "Jian'an District",
+    "People's Congress Deputy Election",
+    "Whole-Process People's Democracy",
+    "Grassroots Democracy"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261211-gov_xu_chang-dca7b0",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_xu_chang",
+      "source_tier": 4,
+      "url": "https://www.xuchang.gov.cn/ywdt/001004/001004005/20261211/e0d1ce9d-a66b-42b4-9711-2e94e68e60a3.html",
+      "title_zh": "县领导参加所在选区人大代表换届选举投票",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

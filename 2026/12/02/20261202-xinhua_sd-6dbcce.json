@@ -1,0 +1,114 @@
+{
+  "id": "20261202-xinhua_sd-6dbcce",
+  "source": "xinhua_sd",
+  "source_name_zh": "新华网 山东",
+  "source_name_en": "Xinhua Shandong",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://sd.news.cn/20261202/003540c8195b4789b3c1867cca7ed086/c.html",
+  "title_zh": "山东省人民政府举行宪法宣誓仪式 周乃翔监誓",
+  "title_en": "Shandong Provincial Government Holds Constitutional Oath Ceremony, Zhou Naixiang Administers Oath",
+  "summary_zh": "12月1日，山东省人民政府任命的国家工作人员宪法宣誓仪式在济南举行，33名国家工作人员宣誓，省长周乃翔监誓并讲话。",
+  "summary_en": "On Dec 1, Shandong's provincial government held a constitutional oath ceremony in Jinan for 33 appointed officials, with Governor Zhou Naixiang administering the oath and delivering remarks.",
+  "body_zh": "今天（12月1日），山东省人民政府任命的国家工作人员宪法宣誓仪式在济南举行，33名国家工作人员依法进行宪法宣誓。省委副书记、省长周乃翔监誓。\n仪式开始后，全体起立唱中华人民共和国国歌。随后，领誓人手抚宪法、领诵誓词，其他宣誓人列队站立、跟诵誓词。\n宣誓后，周乃翔作了讲话，强调要深入学习贯彻党的二十届五中全会精神，坚定践行习近平法治思想，弘扬宪法精神，铭记誓言、笃行践诺，牢固树立和践行正确政绩观，在新的岗位上展现新作为、作出新业绩，为现代化强省建设贡献更大力量。要坚定铸牢政治忠诚，深学细悟党的创新理论，坚决贯彻习近平总书记重要指示批示精神，以实际行动坚定拥护“两个确立”、坚决做到“两个维护”。要坚定扛起担当之责，求真务实、真抓实干，着力推动高质量发展，促进全省经济持续稳健向好、进中提质。要坚定践行为民初心，自觉站稳群众立场，扎实保障和改善民生，实实在在增强老百姓的获得感幸福感安全感。要坚定恪守法治精神，做尊法学法守法用法的模范，深入推进依法行政，把政府工作全面纳入法治轨道。要坚定做到清正廉洁，在遵规守纪前提下勤奋工作、放手干事，推动营造风清气正的政治生态。\n省领导张海波、王桂英、李晓龙、孙喜民、夏凤俭参加活动。",
+  "image_url": null,
+  "published_at": "2026-12-02T12:00:00+00:00",
+  "event_date": "2026-12-01",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "party",
+  "keywords": [
+    "宪法宣誓",
+    "法治政府",
+    "依法行政"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhou-naixiang",
+      "name_zh": "周乃翔",
+      "name_en": "Zhou Naixiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-JN",
+      "name_zh": "济南",
+      "name_en": "Jinan"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD",
+      "name_zh": "山东",
+      "name_en": "Shandong"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "宪法宣誓",
+      "name_en": "Constitutional Oath"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "法治政府",
+      "name_en": "Law-based Government"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "依法行政",
+      "name_en": "Law-based Administration"
+    },
+    {
+      "kind": "person",
+      "id": "zhang-haibo",
+      "name_zh": "张海波",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "周乃翔",
+    "济南",
+    "山东",
+    "宪法宣誓",
+    "法治政府",
+    "依法行政",
+    "张海波"
+  ],
+  "tags_en": [
+    "Zhou Naixiang",
+    "Jinan",
+    "Shandong",
+    "Constitutional Oath",
+    "Law-based Government",
+    "Law-based Administration"
+  ],
+  "entities": {
+    "politicians": [
+      "zhang-haibo",
+      "zhou-naixiang",
+      {
+        "id": null,
+        "name_zh": "夏凤俭"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-JN",
+      "CN-SD"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261202-xinhua_sd-6dbcce",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

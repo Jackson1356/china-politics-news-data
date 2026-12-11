@@ -1,0 +1,110 @@
+{
+  "id": "20261210-xinhua_politics-17c6b8",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261210/effd95f8c0b04e789d2130ac6fb58551/c.html",
+  "title_zh": "两部门联合发布饮用水水源地水环境质量标准",
+  "title_en": "Two Ministries Jointly Release Water Quality Standard for Drinking Water Sources",
+  "summary_zh": "生态环境部与国家市场监督管理总局近日联合发布《饮用水水源地水环境质量标准》，这是我国首个针对饮用水水源功能单独制定的水环境质量标准。",
+  "summary_en": "China's Ministry of Ecology and Environment and the State Administration for Market Regulation jointly released a water quality standard for drinking water sources, the country's first standard set specifically for drinking water source functions.",
+  "body_zh": "新华社北京12月10日电（记者高敬）生态环境部与国家市场监督管理总局近日联合发布《饮用水水源地水环境质量标准》（GB 3838.1—2026），以加强饮用水水源地环境保护，从源头保障饮水安全，保障公众健康。\n生态环境部水生态环境司有关负责人10日介绍，这是我国第一个针对饮用水水源功能单独制定的水环境质量标准。目前，我国饮用水安全保障体系日趋完善，饮用水水源地监管力度持续加强，2025年地级及以上城市集中式饮用水水源地水质达到或优于Ⅲ类的比例为96.5%，较2016年提高了6.1个百分点。尽管成绩显著，但现行标准难以适应当前水环境治理的新形势、新要求。\n这一标准坚持“健康优先、科学合理、统筹兼顾、务实可行”原则，充分吸纳国内外水质基准和最新研究成果，科学确定水质项目和标准限值，为从源头防控水质风险、守护群众身体健康提供了科学依据。\n这位负责人说，标准的制定实施将统筹“地表”和“地下”，衔接“源头”到“龙头”，筑牢饮用水水源地水质安全底线，让人民群众喝上更安全、更放心的水，不断增强人民群众的获得感、幸福感、安全感。",
+  "image_url": null,
+  "published_at": "2026-12-10T12:00:00+00:00",
+  "event_date": "2026-12-10",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "welfare",
+  "keywords": [
+    "饮水安全",
+    "水环境保护",
+    "水质标准"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MEE",
+      "name_zh": "生态环境部",
+      "name_en": "Ministry of Ecology and Environment"
+    },
+    {
+      "kind": "institution",
+      "id": "SAMR",
+      "name_zh": "国家市场监督管理总局",
+      "name_en": "State Administration for Market Regulation"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "饮水安全",
+      "name_en": "Drinking Water Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "水环境保护",
+      "name_en": "Water Environment Protection"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "水质标准",
+      "name_en": "Water Quality Standards"
+    }
+  ],
+  "tags_zh": [
+    "生态环境部",
+    "国家市场监督管理总局",
+    "北京",
+    "饮水安全",
+    "水环境保护",
+    "水质标准"
+  ],
+  "tags_en": [
+    "Ministry of Ecology and Environment",
+    "State Administration for Market Regulation",
+    "Beijing",
+    "Drinking Water Safety",
+    "Water Environment Protection",
+    "Water Quality Standards"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MEE",
+      "SAMR"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261210-xinhua_politics-17c6b8",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_yn",
+      "source_tier": 3,
+      "url": "http://yn.people.com.cn/n2/2026/1211/c378440-41775981.html",
+      "title_zh": "两部门发布标准，从源头保障饮水安全",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

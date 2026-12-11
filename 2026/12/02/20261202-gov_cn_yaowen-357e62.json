@@ -1,0 +1,119 @@
+{
+  "id": "20261202-gov_cn_yaowen-357e62",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087843.htm",
+  "title_zh": "李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人",
+  "title_en": "Li Qiang Meets Heads of World Bank, IMF and WTO",
+  "summary_zh": "12月2日，国务院总理李强在厦门分别会见来华出席“1+10”对话会的世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃和世贸组织总干事伊维拉。",
+  "summary_en": "On December 2, Premier Li Qiang met separately in Xiamen with World Bank President Ajay Banga, IMF Managing Director Kristalina Georgieva and WTO Director-General Ngozi Okonjo-Iweala, who were in China for the '1+10' Dialogue.",
+  "body_zh": "新华社厦门12月2日电（记者伍岳、邰晓安）12月2日，国务院总理李强在厦门分别会见来华出席“1+10”对话会的世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃和世界贸易组织总干事伊维拉。\n彭安杰、格奥尔基耶娃、伊维拉祝贺“1+10”对话会成功举行，表示中国为推动世界经济增长作出重大贡献，提供了宝贵稳定性和可预见性，为世界树立了典范。各组织期待同中方加强政策沟通，深化在贸易、投资、就业、人工智能等领域合作，完善全球经济治理，共同构建开放型世界经济。\n吴政隆参加上述会见。",
+  "image_url": null,
+  "published_at": "2026-12-02T12:00:00+00:00",
+  "event_date": "2026-12-02",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "foreign",
+  "keywords": [
+    "全球经济治理",
+    "对外开放",
+    "国际合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "li-qiang",
+      "name_zh": "李强",
+      "name_en": "Li Qiang"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ-XM",
+      "name_zh": "厦门",
+      "name_en": "Xiamen"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全球经济治理",
+      "name_en": "Global Economic Governance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "对外开放",
+      "name_en": "Opening Up"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国际合作",
+      "name_en": "International Cooperation"
+    },
+    {
+      "kind": "person",
+      "id": "wu-zhenglong",
+      "name_zh": "吴政隆",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "李强",
+    "国务院",
+    "厦门",
+    "全球经济治理",
+    "对外开放",
+    "国际合作",
+    "吴政隆"
+  ],
+  "tags_en": [
+    "Li Qiang",
+    "State Council",
+    "Xiamen",
+    "Global Economic Governance",
+    "Opening Up",
+    "International Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "wu-zhenglong",
+      "li-qiang"
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-FJ-XM"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261202-gov_cn_yaowen-357e62",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_le_shan",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087843.htm",
+      "title_zh": "李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人",
+      "published_at": "2026-12-02T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}
