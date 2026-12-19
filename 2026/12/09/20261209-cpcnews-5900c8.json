@@ -1,0 +1,100 @@
+{
+  "id": "20261209-cpcnews-5900c8",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1209/c64094-40848047.html",
+  "title_zh": "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
+  "title_en": "Xi Jinping and Icelandic President Thomasdóttir Exchange Congratulatory Messages on 55th Anniversary of China-Iceland Diplomatic Relations",
+  "summary_zh": "12月8日，国家主席习近平同冰岛总统托马斯多蒂尔互致贺电，庆祝两国建交55周年，双方表示愿深化经贸、绿色、人文等领域合作。",
+  "summary_en": "On December 8, President Xi Jinping and Icelandic President Halla Tómasdóttir exchanged congratulatory messages marking the 55th anniversary of diplomatic ties, voicing willingness to deepen cooperation in trade, green development and culture.",
+  "body_zh": "新华社北京12月8日电 12月8日，国家主席习近平同冰岛总统托马斯多蒂尔互致贺电，庆祝两国建交55周年。\n习近平指出，建交55年来，中国和冰岛始终坚持相互尊重、平等相待，树立了不同大小国家互利合作、共同发展的典范。去年10月，托马斯多蒂尔总统应邀来华出席全球妇女峰会，我们一致同意加强两国交往，深化经贸、绿色、人文等合作，携手应对全球性挑战，为双边关系发展作出战略引领。我高度重视中冰关系发展，愿同托马斯多蒂尔总统一道努力，以两国建交55周年为契机，引领中冰友好关系不断迈上新台阶。\n托马斯多蒂尔表示，冰方高度重视冰中友谊与合作。2025年我赴华访问留下美好印象。当前两国高层交往密切，经贸、地热、旅游等合作蓬勃发展。冰方愿同中方持续深化友谊，加强清洁能源、可持续发展、人工智能等领域交流合作，携手造福当代，惠及子孙。\n《 人民日报 》（ 2026年12月09日 01 版）",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "foreign",
+  "keywords": [
+    "中冰关系",
+    "建交55周年",
+    "经贸合作",
+    "清洁能源"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "冰岛",
+      "name_en": "Iceland"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中冰关系",
+      "name_en": "China-Iceland Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "建交55周年",
+      "name_en": "55th Anniversary of Diplomatic Ties"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经贸合作",
+      "name_en": "Trade and Economic Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "清洁能源",
+      "name_en": "Clean Energy"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "冰岛",
+    "中冰关系",
+    "建交55周年",
+    "经贸合作",
+    "清洁能源"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Iceland",
+    "China-Iceland Relations",
+    "55th Anniversary of Diplomatic Ties",
+    "Trade and Economic Cooperation",
+    "Clean Energy"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261208-qiushi-cc7c35",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "20261205-cpcnews-3f1eaa",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1205/c64387-40846130.html",
+  "title_zh": "2026中国正能量网络精品征集展播活动启动",
+  "title_en": "2026 China Positive Energy Online Works Collection and Exhibition Campaign Launched",
+  "summary_zh": "12月4日，由中央网信办主办的2026中国正能量网络精品征集展播活动启动，将评选文字、图片、音视频等六大类共610件网络精品。",
+  "summary_en": "On Dec 4, the Cyberspace Administration of China launched the 2026 China Positive Energy Online Works campaign, which will select 610 works across six categories including text, photos, audio-video and AI creation.",
+  "body_zh": "新华社北京12月4日电 由中央网信办主办的2026中国正能量网络精品征集展播活动12月4日启动。活动将征集、遴选、展播一批2026年1月1日至12月31日期间涌现的主题鲜明、创意新颖、网民喜爱、产生广泛影响的正能量网络精品，充分发挥正能量激励人、鼓舞人、引领人的重要作用。\n据悉，今年的活动着眼丰富网络优质内容供给，做强主流思想舆论，进一步优化组织方式，调动多元主体广泛参与，最终将选出文字、图片、音视频、专题专栏、主题活动、AI创作六大类共计610件网络精品，并在此基础上进一步选出各类别中国正能量十佳网络精品。\n中央网信办网络传播局负责人表示，活动将持续发挥网络内容建设领域示范引领作用，引导广大创作者深耕内容、锻造精品，为奋进新征程、建功新时代凝聚强大精神动能。\n《 人民日报 》（ 2026年12月05日 05 版）",
+  "image_url": null,
+  "published_at": "2026-12-05T12:00:00+00:00",
+  "event_date": "2026-12-04",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "party",
+  "keywords": [
+    "网络内容建设",
+    "主流思想舆论",
+    "正能量传播"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "CAC",
+      "name_zh": "中央网信办",
+      "name_en": "Cyberspace Administration of China"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "网络内容建设",
+      "name_en": "Online Content Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "主流思想舆论",
+      "name_en": "Mainstream Public Opinion"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "正能量传播",
+      "name_en": "Positive Energy Promotion"
+    }
+  ],
+  "tags_zh": [
+    "中央网信办",
+    "北京",
+    "网络内容建设",
+    "主流思想舆论",
+    "正能量传播"
+  ],
+  "tags_en": [
+    "Cyberspace Administration of China",
+    "Beijing",
+    "Online Content Development",
+    "Mainstream Public Opinion",
+    "Positive Energy Promotion"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CAC"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261204-chinanews_gn-877947",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "peoples_politics",
+      "source_tier": 1,
+      "url": "http://politics.people.com.cn/n1/2026/1205/c461001-40846084.html",
+      "title_zh": "2026中国正能量网络精品征集展播活动启动 --时政--人民网",
+      "published_at": "2026-12-05T12:00:00+00:00"
+    },
+    {
+      "source": "peoples_sh",
+      "source_tier": 3,
+      "url": "http://sh.people.com.cn/n2/2026/1205/c134768-41770543.html",
+      "title_zh": "2026中国正能量网络精品征集展播活动启动",
+      "published_at": "2026-12-05T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

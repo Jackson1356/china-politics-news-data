@@ -1,0 +1,97 @@
+{
+  "id": "20261209-gov_wu_xi-33605a",
+  "source": "gov_wu_xi",
+  "source_name_zh": "无锡市政府网",
+  "source_name_en": "无锡 Government Portal",
+  "source_media_id": "gov-cn-prefecture-wu_xi",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.wuxi.gov.cn/doc/2026/12/09/4868577.shtml",
+  "title_zh": "中国一汽来锡深化对接合作",
+  "title_en": "FAW Visits Wuxi to Deepen Cooperation",
+  "summary_zh": "12月8日，无锡市委书记蒋锋与中国一汽副总经理张小帆一行会谈，双方商定深化“十五五”时期战略合作，聚焦人工智能、动力电池、新能源等产业。",
+  "summary_en": "On Dec 8, Wuxi Party Secretary Jiang Feng met a FAW delegation led by Vice General Manager Zhang Xiaofan, agreeing to deepen strategic cooperation in the 15th Five-Year Plan period in AI, batteries and new energy.",
+  "body_zh": "发布时间：2026-12-09 07:47 文字大小： [ 大 中 小 ] 浏览次数：\n12月8日，中国一汽来锡深化对接合作。市委书记蒋锋与中国一汽党委常委、副总经理张小帆一行会谈。一汽解放集团股份有限公司董事长、党委书记李胜，一汽铸造有限公司董事长、党委书记杨泽坤，市领导刘建东、马良参加会见。\n蒋锋对张小帆一行的到来表示欢迎，对中国一汽长期以来给予无锡发展的支持表示感谢，并简要介绍无锡经济社会发展情况。他说，无锡与中国一汽历史渊源和感情交往十分深厚，尤其是“十四五”以来，双方交流对接不断走深走实，形成一系列务实合作成果。希望双方以此次会谈为契机，全面深化“十五五”时期战略合作，充分依托无锡产业配套完善、区位条件独特、营商环境优越等优势，聚焦人工智能、动力电池、循环经济、新能源等重点产业赛道，合作布局更多优质增量项目，共同开拓更大海外市场，进一步做大做强中国一汽在锡企业，推动双方合作关系再上新台阶。无锡将一如既往为企业在锡发展创造一流环境、提供优质服务，携手实现更高水平互利共赢。\n张小帆感谢无锡给予中国一汽的关心支持，并介绍了企业主营业务、在锡投资等情况。他表示，无锡产业基础扎实、营商环境优质，是中国一汽的重要区域市场，也是未来投资发展的重要目的地。中国一汽将坚定不移支持解放深化与无锡多领域合作，紧扣自身转型发展方向，抢抓产业迭代升级风口，加快导入新业务、落地新项目，带动更多优质产业链、供应链企业集聚，为地方高质量发展作出更大贡献。",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "economy",
+  "keywords": [
+    "战略合作",
+    "新能源汽车",
+    "人工智能"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "jiang-feng-wuxi",
+      "name_zh": "蒋锋",
+      "name_en": "Jiang Feng"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-WX",
+      "name_zh": "无锡",
+      "name_en": "Wuxi"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略合作",
+      "name_en": "Strategic Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源汽车",
+      "name_en": "New Energy Vehicles"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能",
+      "name_en": "Artificial Intelligence"
+    }
+  ],
+  "tags_zh": [
+    "蒋锋",
+    "无锡",
+    "战略合作",
+    "新能源汽车",
+    "人工智能"
+  ],
+  "tags_en": [
+    "Jiang Feng",
+    "Wuxi",
+    "Strategic Cooperation",
+    "New Energy Vehicles",
+    "Artificial Intelligence"
+  ],
+  "entities": {
+    "politicians": [
+      "jiang-feng-wuxi",
+      {
+        "id": null,
+        "name_zh": "马良"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-WX"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261209-gov_wu_xi-33605a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

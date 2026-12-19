@@ -1,0 +1,122 @@
+{
+  "id": "20261203-paper_zhengjing-b686c1",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34617267",
+  "title_zh": "邯郸多地警方公告：严禁通过微信、熟人搭桥等方式撮合送养、抱养",
+  "title_en": "Handan Police Announcements Ban Matchmaking of Informal Adoptions via WeChat, Acquaintances",
+  "summary_zh": "近期河北邯郸十余个县市区密集发布公告，严厉遏制非法抱养、送养行为，要求群众发现弃婴、弃童立即报警，严禁私自收留、转送他人。",
+  "summary_en": "Over a dozen districts and counties in Handan, Hebei, have issued notices cracking down on illegal adoption, requiring residents to report abandoned or unaccompanied children to police instead of taking them in privately.",
+  "body_zh": "近期，河北邯郸十余个县市区密集发布《关于严厉遏制非法抱养行为的公告》。\n邯郸市公安局丛台分局强调，群众如发现弃婴、弃童、无监护人未成年人，严禁私自抱回家抚养、私自安置、私自转送他人。正确处置流程：应当立即向当地公安机关报案，由公安机关开展身份核查，排查父母及监护人信息，对查实无监护人的，统一移交民政部门指定的未成年人救助保护机构或儿童（社会）福利机构妥善安置，任何个人不得擅自收留处置。\n广平县公安局指出，私下非法抱养、长期隐瞒不报、拒不配合排查登记的，依法依规严肃处理。以送养、抱养为名收取费用、变相交易儿童的，涉嫌拐卖儿童、收买拐卖儿童刑事犯罪，公安机关依法严厉打击，追究刑事责任。中介介绍、撮合非法送养、抱养、从中牟利的，一律依法从严查处。非法抱养造成监护缺失、未成年人权益受损的，依法追责问责。",
+  "image_url": null,
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "welfare",
+  "keywords": [
+    "非法抱养",
+    "未成年人保护",
+    "拐卖儿童"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "邯郸市公安局",
+      "name_en": "Handan Public Security Bureau"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "广平县公安局",
+      "name_en": "Guangping County Public Security Bureau"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HE-HD",
+      "name_zh": "邯郸",
+      "name_en": "Handan"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HE",
+      "name_zh": "河北",
+      "name_en": "Hebei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "非法抱养",
+      "name_en": "Illegal Adoption"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "未成年人保护",
+      "name_en": "Protection of Minors"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "拐卖儿童",
+      "name_en": "Child Trafficking"
+    }
+  ],
+  "tags_zh": [
+    "邯郸市公安局",
+    "广平县公安局",
+    "邯郸",
+    "河北",
+    "非法抱养",
+    "未成年人保护",
+    "拐卖儿童"
+  ],
+  "tags_en": [
+    "Handan Public Security Bureau",
+    "Guangping County Public Security Bureau",
+    "Handan",
+    "Hebei",
+    "Illegal Adoption",
+    "Protection of Minors",
+    "Child Trafficking"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "任中介"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HE-HD",
+      "CN-HE"
+    ],
+    "companies": [
+      {
+        "name_zh": "邯郸市公安局",
+        "name_en": "Handan Public Security Bureau"
+      },
+      {
+        "name_zh": "广平县公安局",
+        "name_en": "Guangping County Public Security Bureau"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261203-paper_zhengjing-b686c1",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

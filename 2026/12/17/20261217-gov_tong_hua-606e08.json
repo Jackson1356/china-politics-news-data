@@ -1,0 +1,112 @@
+{
+  "id": "20261217-gov_tong_hua-606e08",
+  "source": "gov_tong_hua",
+  "source_name_zh": "通化市政府网",
+  "source_name_en": "通化 Government Portal",
+  "source_media_id": "gov-cn-prefecture-tong_hua",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.tonghua.gov.cn/zwgk/ldhd/sj/202612/t20261217_792314.html",
+  "title_zh": "通化市召开域外企业家座谈会 推动葡萄酒产业高质量发展",
+  "title_en": "Tonghua Holds Symposium with Non-local Entrepreneurs to Advance High-Quality Development of Wine Industry",
+  "summary_zh": "12月16日，通化市委书记李岩出席市域外企业家座谈会，强调落实中央经济工作会议精神，推动葡萄酒产业高质量发展。",
+  "summary_en": "On Dec 16, Tonghua Party Secretary Li Yan attended a symposium with non-local entrepreneurs, stressing implementation of the Central Economic Work Conference and high-quality growth of the wine industry.",
+  "body_zh": "12月16日，通化市域外企业家座谈会召开。市委书记李岩出席会议并讲话。他强调，要深入贯彻习近平总书记在听取吉林省委和省政府工作汇报时的重要讲话精神，认真落实中央经济工作会议精神和省委、省政府部署要求，凝心聚力推动葡萄酒产业高质量发展，持续擦亮“中国葡萄酒城”这块金字招牌，为通化高质量发展明显进位提供坚实支撑。\n会上，大家共同观看市情宣传片，深入了解通化的资源禀赋、产业基础和发展潜力。吉林省江苏商会张诗照、吉林省陕西商会李耀权、吉林省酒业商会徐景鑫、吉林省农特产品企业商会刘乃正、吉林省湖北商会金瑞、吉林省山东商会于杰、上海市吉林商会于海涛等代表先后发言，一致表示通化葡萄酒产业基础扎实、品质特色鲜明、发展空间广阔，将以此次座谈会为契机，进一步加强沟通对接，积极寻找合作切入点，推动更多务实合作成果落地，助力通化葡萄酒产业高质量发展。\n会后，李岩与企业家一同来到通化老城·龙兴里，实地察看“通化市冰葡萄酒活动周”开展情况，并走进二道江区特色商品专卖店、通化葡萄酒旗舰店，详细了解通化葡萄酒产品研发、酿造工艺和品牌营销等情况。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "economy",
+  "keywords": [
+    "葡萄酒产业",
+    "高质量发展",
+    "招商引资"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "李岩",
+      "name_en": "Li Yan"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL-TH",
+      "name_zh": "通化",
+      "name_en": "Tonghua"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "葡萄酒产业",
+      "name_en": "Wine Industry"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高质量发展",
+      "name_en": "High-Quality Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "招商引资",
+      "name_en": "Investment Attraction"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "李岩",
+    "通化",
+    "葡萄酒产业",
+    "高质量发展",
+    "招商引资",
+    "习近平"
+  ],
+  "tags_en": [
+    "Li Yan",
+    "Tonghua",
+    "Wine Industry",
+    "High-Quality Development",
+    "Investment Attraction"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "李岩"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JL-TH"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261217-gov_tong_hua-606e08",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_tong_hua",
+      "source_tier": 4,
+      "url": "http://www.tonghua.gov.cn/zwgk/tpxw/zw/202612/t20261217_792316.html",
+      "title_zh": "通化市人民政府",
+      "published_at": "2026-12-17T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

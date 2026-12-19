@@ -1,0 +1,128 @@
+{
+  "id": "20261214-gov_chi_feng-3feedd",
+  "source": "gov_chi_feng",
+  "source_name_zh": "赤峰市政府网",
+  "source_name_en": "赤峰 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chi_feng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.chifeng.gov.cn/ywdt/jrtt/202612/t20261214_2860530.html",
+  "title_zh": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+  "title_en": "Xi Jinping Arrives in Miami to Attend the 21st G20 Leaders' Summit",
+  "summary_zh": "当地时间12月13日上午，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请出席二十国集团领导人第二十一次峰会。",
+  "summary_en": "On the morning of December 13 local time, President Xi Jinping arrived in Miami to attend the 21st G20 Leaders' Summit at the invitation of US President Donald Trump.",
+  "body_zh": "当地时间12月13日上午，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第二十一次峰会。\n习近平抵达迈阿密国际机场时，礼兵分列红毯两侧，美国政府高级官员热情迎接。\n蔡奇、王毅、何立峰等陪同人员同机抵达。\n中国驻美国大使谢锋也到机场迎接。",
+  "image_url": null,
+  "published_at": "2026-12-14T12:00:00+00:00",
+  "event_date": "2026-12-13",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "foreign",
+  "keywords": [
+    "二十国集团",
+    "大国外交"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "迈阿密",
+      "name_en": "Miami"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "二十国集团",
+      "name_en": "G20"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "大国外交",
+      "name_en": "Major-country diplomacy"
+    },
+    {
+      "kind": "person",
+      "id": "cai-qi",
+      "name_zh": "蔡奇",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": "he-lifeng",
+      "name_zh": "何立峰",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "迈阿密",
+    "二十国集团",
+    "大国外交",
+    "蔡奇",
+    "何立峰",
+    "王毅"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Miami",
+    "G20",
+    "Major-country diplomacy"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "wang-yi",
+      "cai-qi",
+      "he-lifeng"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261211-gov_cn_yaowen-26a0ed",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_fu_shun",
+      "source_tier": 4,
+      "url": "https://www.fushun.gov.cn/ywdt/001005/20261214/569cc4ce-4407-454a-b4d0-7e3ecc8b1b1c.html",
+      "title_zh": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会_抚顺市人民政府",
+      "published_at": "2026-12-14T12:00:00+00:00"
+    },
+    {
+      "source": "gov_yan_cheng",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088640.htm",
+      "title_zh": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+      "published_at": "2026-12-14T12:00:00+00:00"
+    },
+    {
+      "source": "gov_yan_tai",
+      "source_tier": 4,
+      "url": "https://www.yantai.gov.cn/col/col11797/art/2026/art_ebfa3470f14046ed99d7a6068165efb8.html",
+      "title_zh": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+      "published_at": "2026-12-14T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

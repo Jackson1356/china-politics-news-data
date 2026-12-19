@@ -1,0 +1,106 @@
+{
+  "id": "20261212-gov_huai_bei-9dbb57",
+  "source": "gov_huai_bei",
+  "source_name_zh": "淮北市政府网",
+  "source_name_en": "淮北 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_bei",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-AH",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaibei.gov.cn/xwzx/tpxw/65253672.html",
+  "title_zh": "黄韡调研全市卫生健康工作",
+  "title_en": "Huaibei Mayor Huang Wei Inspects Municipal Health Work",
+  "summary_zh": "12月12日上午，淮北市市长黄韡走访部分医疗机构并主持召开座谈会，研究提升全市医疗卫生服务水平、推动卫生健康事业高质量发展。",
+  "summary_en": "On the morning of Dec 12, Huaibei Mayor Huang Wei visited medical institutions and chaired a symposium on raising the city's healthcare service standards and advancing high-quality development of health services.",
+  "body_zh": "12月12日上午，市委副书记、市长黄韡走访部分医疗机构，并主持召开座谈会，探讨全市卫生与健康事业高质量发展路径。他强调，要深入学习贯彻党的二十届五中全会精神和习近平总书记在全国卫生与健康大会上的重要讲话精神，认真贯彻新时代卫生与健康工作方针，坚持健康优先、预防为主，提升医疗卫生服务水平，努力满足人民群众日益增长健康需求。副市长杨春杰，市政府秘书长郭海磊参加。",
+  "image_url": null,
+  "published_at": "2026-12-12T12:00:00+00:00",
+  "event_date": "2026-12-12",
+  "ingested_at": "2026-12-13T18:01:34Z",
+  "topic": "welfare",
+  "keywords": [
+    "卫生健康",
+    "医疗卫生服务",
+    "预防为主"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "黄韡",
+      "name_en": "Huang Wei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "卫生健康",
+      "name_en": "Health and Wellness"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "医疗卫生服务",
+      "name_en": "Medical and Health Services"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "预防为主",
+      "name_en": "Prevention First"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "黄韡",
+    "卫生健康",
+    "医疗卫生服务",
+    "预防为主",
+    "习近平"
+  ],
+  "tags_en": [
+    "Huang Wei",
+    "Health and Wellness",
+    "Medical and Health Services",
+    "Prevention First"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "黄韡"
+      },
+      {
+        "id": null,
+        "name_zh": "郭海磊"
+      }
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261212-gov_huai_bei-558ea5",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_huai_bei",
+      "source_tier": 4,
+      "url": "https://www.huaibei.gov.cn/xwzx/zwyw/65253669.html",
+      "title_zh": "黄韡在调研全市卫生健康工作时强调 发挥优势 错位发展 努力满足群众日益增长健康需求",
+      "published_at": "2026-12-12T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

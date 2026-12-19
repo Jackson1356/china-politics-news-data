@@ -1,0 +1,102 @@
+{
+  "id": "20261217-xinhua_politics-e7742b",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261217/ccf71b9ea925417ba30242795e4a42a9/c.html",
+  "title_zh": "年报显示移动源大气污染物排放总量有所下降",
+  "title_en": "Annual Report Shows Decline in Total Mobile-Source Air Pollutant Emissions",
+  "summary_zh": "生态环境部日前发布《中国移动源环境管理年报（2026年）》，2025年全国移动源污染物排放总量为1770.1万吨，较上年下降。",
+  "summary_en": "The Ministry of Ecology and Environment released the 2026 annual report on mobile-source environmental management, showing China's mobile-source pollutant emissions fell to 17.701 million tonnes in 2025 from 18.582 million tonnes a year earlier.",
+  "body_zh": "新华社北京12月17日电（记者高敬）记者17日从生态环境部获悉，日前发布的《中国移动源环境管理年报（2026年）》显示，2025年，全国移动源污染物排放总量为1770.1万吨，比上一年的1858.2万吨有所下降。\n年报显示，2025年，全国机动车保有量达4.69亿辆，其中汽车保有量达3.66亿辆，同比增长3.7%，有103个城市的汽车保有量超过百万辆，但全国机动车污染物排放总量为1192.3万吨，比上一年的1285.6万吨有所下降。\n汽车是机动车污染物排放总量的主要来源，其排放的一氧化碳、碳氢化合物、氮氧化物和颗粒物排放量达到或超过机动车排放总量的90%。其中，汽油车一氧化碳、碳氢化合物排放量分别占汽车排放量的86.7%、85.3%；柴油车氮氧化物、颗粒物排放量分别占汽车排放量的85.8%、99%以上。\n近年来，全国生态环境部门不断加强非道路移动源环境管理。2025年，全国非道路移动源污染物排放总量为577.8万吨。\n年报指出，各地按照党中央、国务院决策部署，统筹开展“车—油—路—企”行动，在提升新生产机动车污染防治水平、规范在用机动车排放检验、开展车用油品质量检查、强化非道路移动机械和船舶环保监管、推进运输结构调整、完善用车大户制度、建立健全移动源污染治理体系等方面取得了积极成效。\n据了解，生态环境部将进一步加大工作力度，深入推进运输结构调整和柴油货车污染治理，督促指导各地提升移动源环境管理水平，有效降低污染物排放，持续改善空气质量。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "welfare",
+  "keywords": [
+    "移动源污染治理",
+    "空气质量改善",
+    "运输结构调整",
+    "柴油货车污染治理"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MEE",
+      "name_zh": "生态环境部",
+      "name_en": "Ministry of Ecology and Environment"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "移动源污染治理",
+      "name_en": "Mobile-Source Pollution Control"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "空气质量改善",
+      "name_en": "Air Quality Improvement"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "运输结构调整",
+      "name_en": "Transport Structure Adjustment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "柴油货车污染治理",
+      "name_en": "Diesel Truck Pollution Control"
+    }
+  ],
+  "tags_zh": [
+    "生态环境部",
+    "北京",
+    "移动源污染治理",
+    "空气质量改善",
+    "运输结构调整",
+    "柴油货车污染治理"
+  ],
+  "tags_en": [
+    "Ministry of Ecology and Environment",
+    "Beijing",
+    "Mobile-Source Pollution Control",
+    "Air Quality Improvement",
+    "Transport Structure Adjustment",
+    "Diesel Truck Pollution Control"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MEE"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261217-xinhua_politics-e7742b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "20261209-cpcnews-9e1afe",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1209/c64094-40848072.html",
+  "title_zh": "中俄蒙举行安全事务高级代表会晤",
+  "title_en": "China, Russia and Mongolia Hold Senior Security Representative Meeting",
+  "summary_zh": "12月8日，中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤，王毅、绍伊古、宾巴扎尔格勒出席，就深化三方合作及地区安全交换意见。",
+  "summary_en": "On December 8, China, Russia and Mongolia held a trilateral meeting of senior security representatives in Beijing, with Wang Yi, Sergei Shoigu and Bimbazargal attending to discuss deeper cooperation and regional security.",
+  "body_zh": "新华社北京12月8日电 （记者董雪）中国、俄罗斯、蒙古国8日在北京举行三国安全事务高级代表会晤。中共中央政治局委员、中央外办主任王毅，俄罗斯联邦安全会议秘书绍伊古，蒙古国家安全委员会秘书宾巴扎尔格勒出席。\n王毅表示，近年来，三方合作总体保持稳健发展势头，彼此互信不断深化，务实合作持续拓展，人文交流日趋紧密。三国元首共同绘就的蓝图正不断转化为生动实践和具体成果。中国愿同俄、蒙一道，持续夯实互信根基，全面深化利益融合，在各自发展振兴道路上彼此支持。三国要加强发展战略对接，加快推进中蒙俄经济走廊建设。要密切在上合组织等多边框架下协作，共同维护二战胜利成果和战后国际秩序，警惕日本开历史倒车，促进地区和平稳定和繁荣发展。\n绍伊古表示，面对国际信任赤字，强化三方合作非常及时必要。俄方愿同中蒙密切协调配合，防止外部势力军事渗透和安全威胁，共同维护地区稳定发展。\n宾巴扎尔格勒表示，蒙方愿同中俄深化传统兄弟情谊，继续奉行“两邻优先”外交政策，不参与针对中俄的各种图谋和行动，深化各领域务实合作。\n三方将共同落实三国元首重要共识，加强共建“一带一路”倡议同欧亚经济联盟和“草原之路”倡议对接，深化互利合作，不断丰富三方合作内涵。\n三方还就共同关心的国际和地区问题交换意见，表示要共同应对风险挑战。\n《 人民日报 》（ 2026年12月09日 03 版）",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "foreign",
+  "keywords": [
+    "三方安全合作",
+    "中蒙俄经济走廊",
+    "上海合作组织"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "蒙古国家安全委员会",
+      "name_en": "Mongolian National Security Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "三方安全合作",
+      "name_en": "Trilateral Security Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中蒙俄经济走廊",
+      "name_en": "China-Mongolia-Russia Economic Corridor"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "上海合作组织",
+      "name_en": "Shanghai Cooperation Organisation"
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "蒙古国家安全委员会",
+    "北京",
+    "三方安全合作",
+    "中蒙俄经济走廊",
+    "上海合作组织"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Mongolian National Security Council",
+    "Beijing",
+    "Trilateral Security Cooperation",
+    "China-Mongolia-Russia Economic Corridor",
+    "Shanghai Cooperation Organisation"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-yi"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "蒙古国家安全委员会",
+        "name_en": "Mongolian National Security Council"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261209-cpcnews-9e1afe",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

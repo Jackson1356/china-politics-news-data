@@ -1,0 +1,101 @@
+{
+  "id": "20261217-beijing_daily-5d1287",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/17/12070737.shtml",
+  "title_zh": "商务部公布36个绿色消费试点单位名单，北京通州区入选",
+  "title_en": "Ministry of Commerce Announces 36 Pilot Units for Green Consumption, Including Tongzhou District of Beijing",
+  "summary_zh": "商务部办公厅于12月17日公布绿色消费试点单位名单，共确定36个试点单位，北京市通州区入选，试点建设周期为两年。",
+  "summary_en": "The Ministry of Commerce's General Office on December 17 published a list of 36 green consumption pilot units, including Tongzhou District in Beijing, with a two-year pilot period.",
+  "body_zh": "商务部办公厅关于公布绿色消费试点单位名单的通知\n各省、自治区、直辖市及计划单列市、新疆生产建设兵团商务主管部门：\n为深入贯彻党的二十大和二十届历次全会精神，落实《商务部等9部门关于实施绿色消费推进行动的通知》（商流通函〔2026〕1号）和《商务部办公厅关于开展绿色消费试点工作的通知》（商办流通函〔2026〕368号），在各地推荐的基础上，经专家评审并向社会公示，确定绿色消费试点单位36个。现予公布并将有关事项通知如下：\n一、开展绿色消费试点是推动发展方式和消费模式绿色转型、促进绿色消费的重要举措。各试点单位要紧扣绿色消费推进行动部署，聚焦丰富绿色产品供给、提升绿色服务消费、创新绿色消费模式、推动绿色循环回收、优化绿色消费环境、夯实绿色消费基础等重点任务，因地制宜探索政策创新、制度创新和模式创新，形成一批小切口、易操作、可复制、可推广的实践经验，健全绿色消费激励机制，促进绿色消费。\n二、各省级商务主管部门要加强对本地区试点工作的指导、督促和统筹，跟进掌握试点进展，及时协调解决试点建设中的困难问题。要加强政策集成和部门协同，为试点工作创造良好环境。要及时总结提炼本地区试点经验做法，做好宣传推广。\n三、各试点单位要对照绿色消费推进行动部署和本单位的试点建设侧重方向，进一步完善试点方案和项目清单，细化目标任务、重点举措和责任分工，明确时间表、路线图，确保各项任务落地见效。涉及“绿色消费激励探索”的试点单位，要稳妥、规范推进绿色消费激励体系建设。\n四、试点建设周期为两年，自试点确定之日起计算。各试点单位请于每年6月底、12月底前，将阶段性工作进展、工作成效和典型经验做法逐级报商务部（流通发展司）。\n商务部办公厅\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "economy",
+  "keywords": [
+    "绿色消费",
+    "试点建设",
+    "消费转型"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MOFCOM",
+      "name_zh": "商务部",
+      "name_en": "Ministry of Commerce"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "通州区",
+      "name_en": "Tongzhou District"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "绿色消费",
+      "name_en": "Green Consumption"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "试点建设",
+      "name_en": "Pilot Program"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "消费转型",
+      "name_en": "Consumption Transformation"
+    }
+  ],
+  "tags_zh": [
+    "商务部",
+    "北京",
+    "通州区",
+    "绿色消费",
+    "试点建设",
+    "消费转型"
+  ],
+  "tags_en": [
+    "Ministry of Commerce",
+    "Beijing",
+    "Tongzhou District",
+    "Green Consumption",
+    "Pilot Program",
+    "Consumption Transformation"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MOFCOM"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261217-beijing_daily-5d1287",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

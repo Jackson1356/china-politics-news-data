@@ -1,0 +1,105 @@
+{
+  "id": "20261209-cpcnews-b78b05",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1209/c64094-40848567.html",
+  "title_zh": "韩正会见英国伦敦金融城市长马博睿",
+  "title_en": "Han Zheng Meets with Lord Mayor of London Nicholas Lyons",
+  "summary_zh": "12月9日，国家副主席韩正在北京会见英国伦敦金融城市长马博睿，双方就深化中英经贸金融合作交换意见。",
+  "summary_en": "On December 9, Vice President Han Zheng met in Beijing with Lord Mayor of London Nicholas Lyons to discuss deepening China-UK trade and financial cooperation.",
+  "body_zh": "新华社北京12月9日电 12月9日，国家副主席韩正在北京会见英国伦敦金融城市长马博睿。\n韩正表示，中英同为世界主要经济体、互为重要经贸伙伴，双方加强合作不仅互利共赢，也惠及世界。今年9月，习近平主席同伯纳姆首相通电话，为进一步发展两国关系指明了方向。伦敦金融城是世界著名金融中心，长期致力于促进中英关系发展，为推动两国经贸金融合作作出积极贡献。中方愿同英方加强对话交流，推动中英长期稳定的全面战略伙伴关系不断向前发展。\n马博睿表示，伦敦金融城重视对华合作机遇，愿积极对接中国“十五五”规划，加强与中方沟通对话，助力人民币国际化，以更高水平绿色金融、保险、服务贸易合作促进贸易、实体经济更好发展，为发展英中关系贡献力量。",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-09",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "foreign",
+  "keywords": [
+    "中英关系",
+    "经贸金融合作",
+    "人民币国际化"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "han-zheng",
+      "name_zh": "韩正",
+      "name_en": "Han Zheng"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "马博睿",
+      "name_en": "Nicholas Lyons"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中英关系",
+      "name_en": "China-UK Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经贸金融合作",
+      "name_en": "Trade and Financial Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人民币国际化",
+      "name_en": "RMB Internationalization"
+    }
+  ],
+  "tags_zh": [
+    "韩正",
+    "马博睿",
+    "北京",
+    "中英关系",
+    "经贸金融合作",
+    "人民币国际化"
+  ],
+  "tags_en": [
+    "Han Zheng",
+    "Nicholas Lyons",
+    "Beijing",
+    "China-UK Relations",
+    "Trade and Financial Cooperation",
+    "RMB Internationalization"
+  ],
+  "entities": {
+    "politicians": [
+      "han-zheng",
+      {
+        "id": null,
+        "name_zh": "马博睿"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261209-cpcnews-b78b05",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

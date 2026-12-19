@@ -1,0 +1,73 @@
+{
+  "id": "20261204-gov_cn_yaowen-fb0b3d",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088017.htm",
+  "title_zh": "11月份中国物流业景气指数继续保持扩张",
+  "title_en": "China's Logistics Industry Prosperity Index Continues to Expand in November",
+  "summary_zh": "12月4日，中国物流与采购联合会发布，11月份中国物流业景气指数为50.9%，连续7个月保持在扩张区间，邮政快递业业务总量指数连续5个月保持在65%以上。",
+  "summary_en": "On December 4, the China Federation of Logistics and Purchasing reported that the China Logistics Industry Prosperity Index stood at 50.9% in November, remaining in expansion territory for seven consecutive months, with the postal and express delivery sector's volume index above 65% for five straight months.",
+  "body_zh": "中国物流与采购联合会今天（12月4日）发布，11月份中国物流业景气指数为50.9%，连续7个月保持在扩张区间。业务总量保持扩张，专业物流领域继续分化，其中，居民消费物流保持高位运行，统仓共配、客货邮融合等新模式在县域乡村持续落地。从行业看，邮政快递业迎来业务旺季，业务总量指数连续5个月保持在65%以上。电子设备、应季生鲜、精密仪器等高价值货源增长较快。",
+  "image_url": null,
+  "published_at": "2026-12-04T12:00:00+00:00",
+  "event_date": "2026-12-04",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "economy",
+  "keywords": [
+    "物流业景气指数",
+    "邮政快递",
+    "居民消费物流"
+  ],
+  "tags": [
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "物流业景气指数",
+      "name_en": "Logistics Industry Prosperity Index"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "邮政快递",
+      "name_en": "Postal and Express Delivery"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "居民消费物流",
+      "name_en": "Consumer Logistics"
+    }
+  ],
+  "tags_zh": [
+    "物流业景气指数",
+    "邮政快递",
+    "居民消费物流"
+  ],
+  "tags_en": [
+    "Logistics Industry Prosperity Index",
+    "Postal and Express Delivery",
+    "Consumer Logistics"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261204-gov_cn_yaowen-fb0b3d",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

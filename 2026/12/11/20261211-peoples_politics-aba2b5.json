@@ -1,0 +1,82 @@
+{
+  "id": "20261211-peoples_politics-aba2b5",
+  "source": "peoples_politics",
+  "source_name_zh": "人民网 政治",
+  "source_name_en": "People's Daily Politics",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://politics.people.com.cn/n1/2026/1211/c461001-40849832.html",
+  "title_zh": "中国文联第十二次全国代表大会闭幕",
+  "title_en": "China Federation of Literary and Art Circles Concludes 12th National Congress, Tie Ning Reelected Chair",
+  "summary_zh": "12月11日，中国文联第十二次全国代表大会在北京闭幕，铁凝连任中国文联主席，会议修订章程并选举产生新一届领导机构。",
+  "summary_en": "The 12th National Congress of the China Federation of Literary and Art Circles closed in Beijing on Dec 11, with Tie Ning reelected as chair and a new leadership body elected after the charter was revised.",
+  "body_zh": "中国文联第十二次全国代表大会闭幕\n新华社北京12月11日电 中国文学艺术界联合会第十二次全国代表大会11日在京闭幕，铁凝连任中国文联主席。\n会议审议并通过了中国文联第十一届全国委员会工作报告，修订了中国文联章程，选举产生了中国文联新一届领导机构。\n铁凝在致闭幕词时表示，习近平总书记的重要讲话充分肯定了中国文联十一大以来我国文艺事业取得的新成就，深刻阐明了文艺工作者肩负的使命任务，为新征程上文艺事业繁荣发展指明前进方向、提供根本遵循。\n铁凝说，未来五年，新一届主席团将以习近平文化思想为指引，以高度的历史使命感认真履职尽责，竭诚服务奉献，携手推动文艺文联事业高质量发展。广大文艺工作者要振奋精神、潜心创作，礼赞伟大时代，回应人民期盼，勇攀文艺高峰，以更加强烈的历史主动精神和昂扬向上的蓬勃气象，奋力抒写新时代文艺事业繁荣发展的崭新篇章。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-11",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "personnel",
+  "keywords": [
+    "文艺事业",
+    "文联换届"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文艺事业",
+      "name_en": "Literary and Art Endeavors"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文联换届",
+      "name_en": "Leadership Transition"
+    }
+  ],
+  "tags_zh": [
+    "北京",
+    "文艺事业",
+    "文联换届"
+  ],
+  "tags_en": [
+    "Beijing",
+    "Literary and Art Endeavors",
+    "Leadership Transition"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261211-peoples_politics-aba2b5",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "paper_zhengjing",
+      "source_tier": 1,
+      "url": "https://www.thepaper.cn/newsDetail_forward_34677399",
+      "title_zh": "中国文联第十二次全国代表大会闭幕",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

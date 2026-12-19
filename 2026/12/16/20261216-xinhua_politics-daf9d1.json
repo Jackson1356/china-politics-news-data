@@ -1,0 +1,101 @@
+{
+  "id": "20261216-xinhua_politics-daf9d1",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261216/bbbf3d5d62724aaca7ec92cd6ada8fc0/c.html",
+  "title_zh": "2030年我国基层医疗卫生服务网络将进一步健全",
+  "title_en": "China's Primary Healthcare Service Network to Be Further Improved by 2030",
+  "summary_zh": "国家卫生健康委等7部门12月16日在北京发布《基层卫生健康发展“十五五”规划》，明确到2030年覆盖城乡的基层医疗卫生服务网络进一步健全。",
+  "summary_en": "China's National Health Commission and seven other departments released on December 16 the 15th Five-Year Plan for primary healthcare development, aiming for a further improved urban-rural primary healthcare service network by 2030.",
+  "body_zh": "新华社北京12月16日电（记者彭韵佳）每个乡镇办好一所卫生院、一个行政村设置一所村卫生室……国家卫生健康委等7部门12月16日发布的《基层卫生健康发展“十五五”规划》明确，到2030年，覆盖城乡、布局合理、均衡普惠、优质高效的基层医疗卫生服务网络进一步健全。\n规划共分为8个部分，对健全基层医疗卫生服务体系、发展壮大基层医疗卫生队伍、提升基层日常疾病诊疗能力等重点任务作出明确要求。\n在健全基层医疗卫生服务体系方面，规划明确到2030年县域医共体紧密性、协同性进一步提升，并推动人员、技术、服务、管理下沉基层，基本实现服务人口超过5千人的乡镇卫生院和社区卫生服务中心均有县级及以上医院中高级职称医师长期派驻。\n在发展壮大基层医疗卫生队伍方面，规划明确到2030年乡村医生队伍中执业（助理）医师占比达到53%左右，村卫生室人员大专以上学历占比稳步提升。稳定农村订单定向免费医学生招生规模，加强基层全科、老年、儿科、口腔、中医、康复、护理、精神心理、药学等紧缺人才招聘。\n在提升基层日常疾病诊疗能力方面，根据规划，到2030年，乡镇卫生院、社区卫生服务中心提供儿科诊疗服务的比例提高至98%以上；加强中医适宜技术培训和推广，力争80%以上的乡镇卫生院和社区卫生服务中心能够开展6类15项以上中医适宜技术；推动基层医疗卫生机构优先配备使用国家基本药物、集采中选药品和医保药品。\n在提高基层医疗卫生服务质效方面，规划明确强化孕产妇、0至6岁儿童、65岁以上老年人以及高血压、2型糖尿病、慢阻肺病、严重精神障碍、肺结核患者等重点人群系统连续服务。\n下一步，国家卫生健康委将会同相关部门，推进任务落实，强化评估指导，保障规划顺利实施。",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "welfare",
+  "keywords": [
+    "基层医疗卫生",
+    "十五五规划",
+    "县域医共体"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "NHC",
+      "name_zh": "国家卫生健康委",
+      "name_en": "National Health Commission"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "基层医疗卫生",
+      "name_en": "Primary Healthcare"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "十五五规划",
+      "name_en": "15th Five-Year Plan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "县域医共体",
+      "name_en": "County Medical Communities"
+    }
+  ],
+  "tags_zh": [
+    "国家卫生健康委",
+    "北京",
+    "基层医疗卫生",
+    "十五五规划",
+    "县域医共体"
+  ],
+  "tags_en": [
+    "National Health Commission",
+    "Beijing",
+    "Primary Healthcare",
+    "15th Five-Year Plan",
+    "County Medical Communities"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "NHC"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261216-xinhua_politics-daf9d1",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "qiushi",
+      "source_tier": 1,
+      "url": "http://www.qstheory.cn/20261217/9ac98a07793a4b18a9334260df5637de/c.html",
+      "title_zh": "2030年我国基层医疗卫生服务网络将进一步健全",
+      "published_at": "2026-12-17T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

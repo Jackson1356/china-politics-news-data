@@ -1,0 +1,132 @@
+{
+  "id": "20261209-cpcnews-0c1fb6",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1209/c64387-40848076.html",
+  "title_zh": "首届中非政党对话会举行",
+  "title_en": "First China-Africa Political Parties Dialogue Held in Guiyang",
+  "summary_zh": "12月8日，首届中非政党对话会在贵州贵阳举行，45个非洲国家的48个政党和政治组织代表参会，中联部部长刘海星出席并致辞。",
+  "summary_en": "The first China-Africa Political Parties Dialogue was held in Guiyang, Guizhou on Dec 8, with representatives of 48 parties and political organizations from 45 African countries. Liu Haixing, head of the CPC International Department, addressed the meeting.",
+  "body_zh": "本报贵阳12月8日电 （记者陈隽逸）12月8日，首届中非政党对话会在贵州贵阳举行，对话会的主题为“习近平党建思想的中国实践与非洲启示”。来自45个非洲国家的48个政党和政治组织100余位代表参会。\n中共中央对外联络部部长刘海星表示，今年是中非开启外交关系70周年。在习近平总书记和非洲国家领导人的战略引领下，中非关系进入历史最好时期。习近平党建思想为全球政党治理贡献了中共智慧和中国方案。中国共产党愿同非洲国家政党开展机制化、长效化治国理政经验交流，助力非洲经济社会发展，为构建新时代全天候中非命运共同体贡献更多政党力量。\n非方祝贺中共二十届五中全会胜利召开，高度评价习近平党建思想，表示愿学习借鉴中国共产党强党兴国经验做法，推进非洲现代化进程。\n《 人民日报 》（ 2026年12月09日 03 版）",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "party",
+  "keywords": [
+    "中非政党交流",
+    "治国理政经验",
+    "习近平党建思想",
+    "中非命运共同体"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "liu-haixing",
+      "name_zh": "刘海星",
+      "name_en": "Liu Haixing"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中共中央对外联络部",
+      "name_en": "International Department of the CPC Central Committee"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GZ",
+      "name_zh": "贵州",
+      "name_en": "Guizhou"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GZ-GY",
+      "name_zh": "贵阳",
+      "name_en": "Guiyang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中非政党交流",
+      "name_en": "China-Africa Party Exchanges"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "治国理政经验",
+      "name_en": "Governance Experience"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "习近平党建思想",
+      "name_en": "Xi Jinping Thought on Party Building"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中非命运共同体",
+      "name_en": "China-Africa Community with a Shared Future"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "刘海星",
+    "中共中央对外联络部",
+    "贵州",
+    "贵阳",
+    "中非政党交流",
+    "治国理政经验",
+    "习近平党建思想",
+    "中非命运共同体",
+    "习近平"
+  ],
+  "tags_en": [
+    "Liu Haixing",
+    "International Department of the CPC Central Committee",
+    "Guizhou",
+    "Guiyang",
+    "China-Africa Party Exchanges",
+    "Governance Experience",
+    "Xi Jinping Thought on Party Building",
+    "China-Africa Community with a Shared Future"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "liu-haixing"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GZ",
+      "CN-GZ-GY"
+    ],
+    "companies": [
+      {
+        "name_zh": "中共中央对外联络部",
+        "name_en": "International Department of the CPC Central Committee"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261209-cpcnews-0c1fb6",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "20261217-paper_zhengjing-1f3fb2",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34719413",
+  "title_zh": "云南省代省长刘奇凡调研12345热线：全力打造“永不下班的政府”",
+  "title_en": "Yunnan Acting Governor Liu Qifan Inspects 12345 Hotline, Pledges a 'Government That Never Clocks Out'",
+  "summary_zh": "云南省代省长刘奇凡到12345热线平台调研，要求规范并提升热线服务，健全“省统筹、市受理、县跟办”流程，着力解决群众急难愁盼问题。",
+  "summary_en": "Yunnan Acting Governor Liu Qifan inspected the 12345 hotline platform on Tuesday, calling for improved service standards, a provincial-to-community handling workflow, and faster resolution of public complaints.",
+  "body_zh": "云南省代省长刘奇凡调研12345热线：全力打造“永不下班的政府”\n消息称，刘奇凡强调，要进一步规范和提升热线服务，全力打造“永不下班的政府”、时刻可信任的渠道。\n他指出，12345是服务群众的热线、排忧解难的快线，也是观察效能的窗口、发现问题的宝库、提升能力的助手。各级政府要高度重视、建好用好热线平台，健全“省统筹、市受理、县跟办、街道社区落地”的工作流程，完善“12345+网格”民生诉求快办机制，全面提升接通率、办结率和满意度，为群众提供可感可知、可及可信的政府服务。\n刘奇凡与有关部门单位负责同志座谈。\n刘奇凡强调，要准确把握时代趋势，有力回应群众期盼，持续推动12345热线迭代升级。要完善制度、细化标准，学习先进经验，立足云南实际，健全热线运行管理制度体系，明确各环节具体规范，确保工作上下贯通、左右协同。要创新引领、数智赋能，引入推理模型，嵌入人工智能体，强化知识库建设和维护更新，提升热线服务智能化、便捷化水平。要厘清责任、闭环问效，做好诉求精准分办，压实办理单位主体责任，加强跟踪回访和督查督办，定期通报办理情况，着力解决群众急难愁盼问题。要强化功能、服务治理，优化拓展平台模块，提升专业化服务能力，加强数据挖掘和穿透式分析，针对重复出现、高频反映的诉求问题，既“办好一件事”、更“解决一类事”，实现“接诉即办”“未诉先办”，助力提升政府治理水平。\n刘奇凡指出，要扎实开展12345热线平台建设攻坚，加强部署调度，推进整体改造，围绕场景需求优化解决方案，不断改进政务服务、提升行政效能。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "party",
+  "keywords": [
+    "政务服务",
+    "12345热线",
+    "数字治理"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "liu-qifan",
+      "name_zh": "刘奇凡",
+      "name_en": "Liu Qifan"
+    },
+    {
+      "kind": "location",
+      "id": "CN-YN",
+      "name_zh": "云南",
+      "name_en": "Yunnan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "政务服务",
+      "name_en": "Government Services"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "12345热线",
+      "name_en": "12345 Hotline"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数字治理",
+      "name_en": "Digital Governance"
+    }
+  ],
+  "tags_zh": [
+    "刘奇凡",
+    "云南",
+    "政务服务",
+    "12345热线",
+    "数字治理"
+  ],
+  "tags_en": [
+    "Liu Qifan",
+    "Yunnan",
+    "Government Services",
+    "12345 Hotline",
+    "Digital Governance"
+  ],
+  "entities": {
+    "politicians": [
+      "liu-qifan"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-YN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261217-paper_zhengjing-1f3fb2",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "xinhua_yn",
+      "source_tier": 2,
+      "url": "http://yn.news.cn/20261217/518e951b83ee471db906a8b01616d734/c.html",
+      "title_zh": "刘奇凡调研12345热线工作",
+      "published_at": "2026-12-17T12:00:00+00:00"
+    },
+    {
+      "source": "peoples_yn",
+      "source_tier": 3,
+      "url": "http://yn.people.com.cn/n2/2026/1217/c378439-41781428.html",
+      "title_zh": "全力把热线打造成“永不下班的政府”",
+      "published_at": "2026-12-17T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

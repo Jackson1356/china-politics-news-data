@@ -1,0 +1,93 @@
+{
+  "id": "20261208-gov_cn_yaowen-4d58a6",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088119.htm",
+  "title_zh": "中德举行第九轮外交与安全战略对话",
+  "title_en": "China and Germany Hold Ninth Foreign and Security Strategy Dialogue",
+  "summary_zh": "12月7日，王毅在北京同德国外长瓦德富尔举行第九轮中德外交与安全战略对话，双方就双边关系、经贸合作及乌克兰危机等交换意见。",
+  "summary_en": "On Dec 7, Wang Yi held the ninth China-Germany Foreign and Security Strategy Dialogue with German Foreign Minister Wadephul in Beijing, covering bilateral ties, trade and the Ukraine crisis.",
+  "body_zh": "新华社北京12月7日电 中共中央政治局委员、外交部长王毅7日在北京同德国外长瓦德富尔举行第九轮中德外交与安全战略对话。\n王毅表示，今年，默茨总理和施泰因迈尔总统相继访华，体现出德国对双边关系的重视和中德合作的高水平。希望并相信德方将继续不折不扣奉行一个中国政策，以实际行动维护中德关系政治基础。明年是中德建交55周年。中方愿同德方密切高层交往，发挥政府磋商机制作用，办好高级别对话，扩大人文、地方交流。双方应抓住机遇，推动合作模式从“德国技术+中国市场”向“德国品质+中国创新”转变，相互赋能，实现双赢。\n王毅表示，中德应共同做支持多边主义、维护自由贸易、推动历史进步的重要力量。中方始终视德方、欧方为共同发展的伙伴，愿同德方、欧方保持双向开放，共享增长机遇，通过对话妥处分歧，推动中欧关系稳定健康发展。\n瓦德富尔表示，德方坚定不移奉行一个中国政策，这一立场不会改变。愿同中方隆重庆祝明年建交55周年，进一步密切高层交往，深化经贸、投资等各领域合作，将继续为中国企业提供稳定、可预期的营商环境。德方不支持“脱钩断链”，希望欧中通过对话协商解决贸易摩擦，推动双方关系可持续稳定发展。\n双方还就乌克兰危机、中东局势等深入交换意见，一致同意加强沟通协调，积极劝和促谈。",
+  "image_url": null,
+  "published_at": "2026-12-08T12:00:00+00:00",
+  "event_date": "2026-12-07",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "foreign",
+  "keywords": [
+    "中德关系",
+    "外交与安全战略对话",
+    "多边主义与自由贸易"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中德关系",
+      "name_en": "China-Germany Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "外交与安全战略对话",
+      "name_en": "Foreign and Security Strategy Dialogue"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "多边主义与自由贸易",
+      "name_en": "Multilateralism and Free Trade"
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "北京",
+    "中德关系",
+    "外交与安全战略对话",
+    "多边主义与自由贸易"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Beijing",
+    "China-Germany Relations",
+    "Foreign and Security Strategy Dialogue",
+    "Multilateralism and Free Trade"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-yi"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261208-gov_cn_yaowen-4d58a6",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

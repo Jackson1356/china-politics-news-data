@@ -1,0 +1,94 @@
+{
+  "id": "20261205-chinanews_gn-444334",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-05/10743341.shtml",
+  "title_zh": "天问二号探测器首次成功开展小行星采样",
+  "title_en": "Tianwen-2 Probe Successfully Completes First Asteroid Sampling",
+  "summary_zh": "2026年12月5日，天问二号探测器在距小行星2016HO3表面30米处自主下降触地，成功获取小行星样品并顺利复飞。",
+  "summary_en": "On December 5, 2026, China's Tianwen-2 probe descended autonomously to 30 meters above asteroid 2016HO3, touched down and successfully collected samples before lifting off again.",
+  "body_zh": "天问二号探测器首次成功开展小行星采样\n记者从国家航天局获悉，天问二号探测器于2026年12月5日对小行星2016HO3实施首次采样，成功获取到小行星样品。当天，探测器在距离小行星30米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降，于11时59分触地，高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。\n天问二号探测器于2026年7月1日与小行星交会之后，在距离其不同高度开展科学探测，获取了高分辨率影像、光谱、热辐射等科学数据。任务团队通过分析研究获取的数据，得到了小行星的轨道、转动特性、形状大小、形貌特征和表面特性。天问二号探测器在国际上首次抵近小行星2016HO3开展探测，所获结果弥补了之前地基、空间望远镜观测精度不高的局限，深化了人类对近地小行星的科学认知。\n小行星2016HO3转动特性复杂，是国际上开展采样的最小天体，难度和风险极大。为此，任务团队坚持“边飞边探边设计边决策”，持续开展小行星转动特性监测与规律分析、采样策略优化设计、地面仿真验证试验，分别实施了探测器下降至不同高度的飞行控制和采样策略验证，为成功实施首次采样奠定技术基础。\n后续，天问二号任务将在2027年4月启程返回地球前，在确保探测器安全前提下，继续实施采样和科学探测。\n(总台央视记者 崔霞 李宁)\n国内新闻精选：\n- 2026年12月04日 16:34:17\n- 2026年12月04日 12:31:34\n- 2026年12月04日 09:57:48\n- 2026年12月04日 09:31:20\n- 2026年12月04日 06:40:39\n- 2026年12月03日 14:24:53\n- 2026年12月03日 14:23:07\n- 2026年12月03日 13:00:59\n- 2026年12月03日 11:29:16\n- 2026年12月03日 11:26:34",
+  "image_url": null,
+  "published_at": "2026-12-05T12:00:00+00:00",
+  "event_date": "2026-12-05",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "industry",
+  "keywords": [
+    "航天探测",
+    "小行星采样",
+    "深空探测"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "国家航天局",
+      "name_en": "China National Space Administration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "航天探测",
+      "name_en": "Space Exploration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "小行星采样",
+      "name_en": "Asteroid Sampling"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "深空探测",
+      "name_en": "Deep Space Exploration"
+    }
+  ],
+  "tags_zh": [
+    "国家航天局",
+    "航天探测",
+    "小行星采样",
+    "深空探测"
+  ],
+  "tags_en": [
+    "China National Space Administration",
+    "Space Exploration",
+    "Asteroid Sampling",
+    "Deep Space Exploration"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [],
+    "companies": [
+      {
+        "name_zh": "国家航天局",
+        "name_en": "China National Space Administration"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261205-chinanews_gn-444334",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "chinanews_gn",
+      "source_tier": 1,
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743343.shtml",
+      "title_zh": "天问二号探测器首次成功开展小行星采样",
+      "published_at": "2026-12-05T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "20261216-gov_xi_an-16992c",
+  "source": "gov_xi_an",
+  "source_name_zh": "西安市政府网",
+  "source_name_en": "西安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-xi_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.xa.gov.cn/xw/jrgz/2133143621363314690.html",
+  "title_zh": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+  "title_en": "Xi Jinping Sends Condolence Message to Serbian Acting President Čupić Over Military Factory Explosion",
+  "summary_zh": "12月14日，国家主席习近平就塞尔维亚奥布雷诺瓦茨市国防军工厂爆炸事故造成重大伤亡，向塞尔维亚代总统丘皮奇致慰问电，表示哀悼并慰问遇难者家属。",
+  "summary_en": "On December 14, President Xi Jinping sent a condolence message to Serbian Acting President Čupić over the deadly explosion at a defense factory in Obrenovac, Serbia, expressing condolences to the victims' families.",
+  "body_zh": "新华社北京12月16日电 12月14日，国家主席习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电。\n习近平表示，惊悉塞尔维亚奥布雷诺瓦茨市不幸发生国防军工厂爆炸事故，造成重大人员伤亡。我谨代表中国政府和中国人民，对遇难者表示深切哀悼，向遇难者家属致以诚挚慰问。祝愿伤者早日康复。\n发布时间：2026-12-16 17:55",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-14",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "foreign",
+  "keywords": [
+    "慰问电",
+    "中塞关系",
+    "事故哀悼"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "丘皮奇",
+      "name_en": "Čupić"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "塞尔维亚",
+      "name_en": "Serbia"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "奥布雷诺瓦茨",
+      "name_en": "Obrenovac"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "慰问电",
+      "name_en": "Condolence Message"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中塞关系",
+      "name_en": "China-Serbia Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "事故哀悼",
+      "name_en": "Mourning for Accident Victims"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "丘皮奇",
+    "塞尔维亚",
+    "奥布雷诺瓦茨",
+    "慰问电",
+    "中塞关系",
+    "事故哀悼"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Čupić",
+    "Serbia",
+    "Obrenovac",
+    "Condolence Message",
+    "China-Serbia Relations",
+    "Mourning for Accident Victims"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "丘皮奇"
+      }
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261216-gov_xi_an-16992c",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

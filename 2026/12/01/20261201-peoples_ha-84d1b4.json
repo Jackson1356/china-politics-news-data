@@ -1,0 +1,115 @@
+{
+  "id": "20261201-peoples_ha-84d1b4",
+  "source": "peoples_ha",
+  "source_name_zh": "人民网 河南",
+  "source_name_en": "People's Daily Henan",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://ha.people.com.cn/n2/2026/1201/c351638-41765713.html",
+  "title_zh": "中小学生人工智能素养框架发布",
+  "title_en": "China Releases AI Literacy Framework for Primary and Secondary Students",
+  "summary_zh": "教育部办公厅近日印发《中小学生人工智能素养框架（2026年版）》，构建价值观、知识、技能、思维四维度12项指标，并分学段提出培养要求。",
+  "summary_en": "China's Ministry of Education issued the 2026 AI Literacy Framework for primary and secondary students, setting 12 indicators across values, knowledge, skills and thinking, with stage-specific requirements.",
+  "body_zh": "中小学生人工智能素养框架发布\n本报北京11月30日电 （记者丁雅诵）近日，教育部办公厅印发《中小学生人工智能素养框架（2026年版）》。素养框架坚持育人为本、安全向善，以“人机协同中的人类主导”为核心理念，构建了包含价值观、知识、技能、思维4个维度、共12项指标的素养体系，旨在引导学生正确认识、合理使用人工智能，在学习和实践中培养独立思考、解决问题和创新创造能力，形成适应智能时代发展的必备品格和关键能力。\n素养框架遵循学生成长规律，针对小学、初中、高中3个不同学段，提出具体培养要求，小学阶段注重感知体验、初中阶段注重理解应用、高中阶段注重综合创新，是中小学推进人工智能教育课程建设、教学实施、资源开发、评价改革的重要依据，为各地各校科学规范开展人工智能教育提供指引。\n素养框架要求，各地要依据各学段指标要求，系统设计人工智能素养培育路径，将学生人工智能素养纳入教育质量评估体系和学生综合素质评价体系，建立分学段、分层级的常态化监测机制，避免人工智能技术的误用、滥用。要强化资源建设，构建线上线下融合、校内校外联动的学习支持体系，加强师资队伍建设，提升教师在人机协同环境下的教学指导能力。\n《 人民日报 》（ 2026年12月01日 04 版）",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "welfare",
+  "keywords": [
+    "人工智能教育",
+    "中小学教育",
+    "素养框架",
+    "教育评价改革"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MOE",
+      "name_zh": "教育部",
+      "name_en": "Ministry of Education"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能教育",
+      "name_en": "AI Education"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中小学教育",
+      "name_en": "Primary and Secondary Education"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "素养框架",
+      "name_en": "Literacy Framework"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "教育评价改革",
+      "name_en": "Education Evaluation Reform"
+    }
+  ],
+  "tags_zh": [
+    "教育部",
+    "北京",
+    "人工智能教育",
+    "中小学教育",
+    "素养框架",
+    "教育评价改革"
+  ],
+  "tags_en": [
+    "Ministry of Education",
+    "Beijing",
+    "AI Education",
+    "Primary and Secondary Education",
+    "Literacy Framework",
+    "Education Evaluation Reform"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "段指标"
+      }
+    ],
+    "institutions": [
+      "MOE"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261201-peoples_ha-84d1b4",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_sx",
+      "source_tier": 3,
+      "url": "http://sx.people.com.cn/n2/2026/1201/c352664-41766007.html",
+      "title_zh": "中小学生人工智能素养框架发布",
+      "published_at": "2026-12-01T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

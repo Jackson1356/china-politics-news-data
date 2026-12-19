@@ -1,0 +1,100 @@
+{
+  "id": "20261211-peoples_politics-f4d11f",
+  "source": "peoples_politics",
+  "source_name_zh": "人民网 政治",
+  "source_name_en": "People's Daily Politics",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://politics.people.com.cn/n1/2026/1211/c461001-40849842.html",
+  "title_zh": "中国作协第十一次全国代表大会闭幕",
+  "title_en": "11th National Congress of the China Writers Association Concludes",
+  "summary_zh": "12月11日，中国作家协会第十一次全国代表大会在北京闭幕，张宏森连任中国作协主席，会议审议通过工作报告并修订章程。",
+  "summary_en": "The 11th National Congress of the China Writers Association closed in Beijing on Dec 11, with Zhang Hongsen re-elected as its chairman; the congress approved a work report and revised the association's charter.",
+  "body_zh": "中国作协第十一次全国代表大会闭幕\n新华社北京12月11日电 中国作家协会第十一次全国代表大会11日在京闭幕，张宏森连任中国作协主席。\n会议审议并通过了中国作协第十届全国委员会工作报告，修订了中国作协章程，选举产生了中国作协新一届领导机构。\n张宏森在致闭幕词时表示，开幕式上，习近平总书记发表重要讲话，立足强国建设、民族复兴的战略高度，贯通中华文明根脉与人类文明长河，为新时代文艺事业指明了前行方向、提供了根本遵循。\n张宏森说，五年来，在以习近平同志为核心的党中央坚强领导下，全国文学界笃行不怠，新时代文学高质量发展迈出坚实步伐。面向未来，要以习近平文化思想为指引，团结带领广大作家和文学工作者奋力投身中国式现代化伟大实践，以文心映照时代，以精品奉献人民，为强国建设、民族复兴伟业贡献文学力量。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-11",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "party",
+  "keywords": [
+    "新时代文学",
+    "习近平文化思想",
+    "领导机构选举"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新时代文学",
+      "name_en": "Literature in the New Era"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "习近平文化思想",
+      "name_en": "Xi Jinping Thought on Culture"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "领导机构选举",
+      "name_en": "Leadership Election"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "北京",
+    "新时代文学",
+    "习近平文化思想",
+    "领导机构选举",
+    "习近平"
+  ],
+  "tags_en": [
+    "Beijing",
+    "Literature in the New Era",
+    "Xi Jinping Thought on Culture",
+    "Leadership Election"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261211-peoples_politics-f4d11f",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "paper_zhengjing",
+      "source_tier": 1,
+      "url": "https://www.thepaper.cn/newsDetail_forward_34677467",
+      "title_zh": "中国作协第十一次全国代表大会闭幕",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

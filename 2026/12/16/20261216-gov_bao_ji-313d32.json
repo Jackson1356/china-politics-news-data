@@ -1,0 +1,116 @@
+{
+  "id": "20261216-gov_bao_ji-313d32",
+  "source": "gov_bao_ji",
+  "source_name_zh": "宝鸡市政府网",
+  "source_name_en": "宝鸡 Government Portal",
+  "source_media_id": "gov-cn-prefecture-bao_ji",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089193.htm",
+  "title_zh": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+  "title_en": "Xi Jinping Concludes Attendance at 21st G20 Leaders' Summit",
+  "summary_zh": "当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开美国迈阿密返回北京。",
+  "summary_en": "On the morning of December 16 local time, President Xi Jinping wrapped up his attendance at the 21st G20 Leaders' Summit and left Miami, the United States, to return to Beijing.",
+  "body_zh": "新华社美国迈阿密12月16日电（记者 宿亮）当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。\n前往机场途中，华侨华人和留学生代表挥舞中美两国国旗，热烈祝贺习近平主席出席二十国集团领导人第二十一次峰会圆满成功。",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "foreign",
+  "keywords": [
+    "二十国集团峰会",
+    "多边外交",
+    "中美关系"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "迈阿密",
+      "name_en": "Miami"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "二十国集团峰会",
+      "name_en": "G20 Summit"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "多边外交",
+      "name_en": "Multilateral Diplomacy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中美关系",
+      "name_en": "China-U.S. Relations"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "迈阿密",
+    "北京",
+    "二十国集团峰会",
+    "多边外交",
+    "中美关系"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Miami",
+    "Beijing",
+    "G20 Summit",
+    "Multilateral Diplomacy",
+    "China-U.S. Relations"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261216-gov_bao_ji-313d32",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_dan_dong",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089193.htm",
+      "title_zh": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "published_at": "2026-12-16T12:00:00+00:00"
+    },
+    {
+      "source": "gov_xi_an",
+      "source_tier": 4,
+      "url": "https://www.xa.gov.cn/xw/jrgz/2133369873710039042.html",
+      "title_zh": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "published_at": "2026-12-16T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

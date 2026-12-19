@@ -1,0 +1,121 @@
+{
+  "id": "20261217-gov_huai_bei-55bb0b",
+  "source": "gov_huai_bei",
+  "source_name_zh": "淮北市政府网",
+  "source_name_en": "淮北 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_bei",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-AH",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaibei.gov.cn/xwzx/zwyw/65258457.html",
+  "title_zh": "黄韡会见重庆大学潘复生院士一行",
+  "title_en": "Huang Wei Meets with Academician Pan Fusheng and Delegation from Chongqing University",
+  "summary_zh": "12月17日下午，淮北市委副书记、市长黄韡会见重庆大学潘复生院士一行，双方就镁基新材料、汽车轻量化零部件制造等产业合作进行交流。",
+  "summary_en": "On the afternoon of December 17, Huang Wei, mayor of Huaibei, met with Academician Pan Fusheng of Chongqing University to discuss cooperation in magnesium-based new materials and lightweight auto parts.",
+  "body_zh": "黄韡会见重庆大学潘复生院士一行\n12月17日下午，市委副书记、市长黄韡会见重庆大学潘复生院士一行。市委常委、常务副市长张卫国，市政府秘书长郭海磊参加会见。\n黄韡对潘复生院士一行来淮表示欢迎。他说，近年来，淮北锚定“绿色转型发展示范城市、国家重要新型综合能源基地”发展定位，大力发展铝基高端金属材料及汽车零部件等四大优势产业，高质量转型发展迈出坚实步伐。院士团队对镁合金材料的研究与淮北产业发展方向契合度高，合作空间广阔。希望双方在汽车轻量化零部件制造、成果转化落地等方面开展务实合作，推动院士团队的科研优势与淮北的产业场景深度融合。淮北将全力在平台搭建、项目落地、人才引进等方面做好服务保障，携手抢占镁基新材料产业赛道。\n潘复生表示，淮北产业基础扎实，转型方向清晰，期待今后加强沟通交流，共同推动科研成果在淮北落地转化。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "industry",
+  "keywords": [
+    "镁基新材料",
+    "产业转型",
+    "科技成果转化"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "黄韡",
+      "name_en": "Huang Wei"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "潘复生",
+      "name_en": "Pan Fusheng"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "重庆大学",
+      "name_en": "Chongqing University"
+    },
+    {
+      "kind": "location",
+      "id": "CN-AH-HB",
+      "name_zh": "淮北",
+      "name_en": "Huaibei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "镁基新材料",
+      "name_en": "Magnesium-based New Materials"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业转型",
+      "name_en": "Industrial Transformation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技成果转化",
+      "name_en": "Commercialization of Research Outcomes"
+    }
+  ],
+  "tags_zh": [
+    "黄韡",
+    "潘复生",
+    "重庆大学",
+    "淮北",
+    "镁基新材料",
+    "产业转型",
+    "科技成果转化"
+  ],
+  "tags_en": [
+    "Huang Wei",
+    "Pan Fusheng",
+    "Chongqing University",
+    "Huaibei",
+    "Magnesium-based New Materials",
+    "Industrial Transformation",
+    "Commercialization of Research Outcomes"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "黄韡"
+      },
+      {
+        "id": null,
+        "name_zh": "潘复生"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-AH-HB"
+    ],
+    "companies": [
+      {
+        "name_zh": "重庆大学",
+        "name_en": "Chongqing University"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261217-gov_huai_bei-55bb0b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

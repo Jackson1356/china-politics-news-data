@@ -1,0 +1,88 @@
+{
+  "id": "20261217-beijing_daily-5b7d97",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/17/12071197.shtml",
+  "title_zh": "外交部：中国不是欧洲问题的根源，而是欧方解决问题的伙伴",
+  "title_en": "Foreign Ministry: China Is Not the Root of Europe's Problems but a Partner in Solving Them",
+  "summary_zh": "12月17日，外交部发言人郭嘉昆在例行记者会上回应欧盟报告，表示中国不是欧洲问题的根源，希望欧方为中国企业提供公平、非歧视的市场环境。",
+  "summary_en": "On Dec 17, Foreign Ministry spokesperson Guo Jiakun responded to an EU report, saying China is not the root of Europe's problems and urging a fair, non-discriminatory market for Chinese firms.",
+  "body_zh": "12月17日，外交部发言人郭嘉昆主持例行记者会。\n郭嘉昆表示，我们注意到这份报告，希望欧盟机构重视在欧中国企业的合理关切和意见建议。\n中方认为，各国都有维护经济安全的需要，但不应将经贸问题政治化、泛安全化，“去风险”不应该以牺牲开放贸易、损害公平竞争、减少正常合作为代价。多元化不应成为保护主义的外衣，也不应作为破坏国际经贸规则、搞选择性开放的借口。增强经济韧性和扩大开放合作不是对立的，不合作才是最大的风险，不发展才是最大的不安全。\n郭嘉昆指出，中国不是欧洲问题的根源，而是欧方解决问题的伙伴。中欧经贸合作的本质是优势互补、互利共赢，是相互赋能的彼此成就。中国企业多年来持续深耕欧洲市场，遵守欧盟法律规则，积极承担社会责任，为欧盟经济社会发展、促进就业、推动创新、提升经济竞争力作出积极贡献。希望欧方恪守市场开放承诺和公平竞争原则，为中国企业赴欧投资兴业提供公平、非歧视、可预期的市场环境。中方愿同欧方加强对话、深化合作，通过平等磋商化解摩擦分歧，推动中欧经贸关系向上平衡，实现更高水平、更可持续的互利共赢。\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "foreign",
+  "keywords": [
+    "中欧经贸关系",
+    "去风险",
+    "公平竞争"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中欧经贸关系",
+      "name_en": "China-EU Economic and Trade Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "去风险",
+      "name_en": "De-risking"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "公平竞争",
+      "name_en": "Fair Competition"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "中欧经贸关系",
+    "去风险",
+    "公平竞争"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "China-EU Economic and Trade Relations",
+    "De-risking",
+    "Fair Competition"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "郭嘉昆"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261217-beijing_daily-5b7d97",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

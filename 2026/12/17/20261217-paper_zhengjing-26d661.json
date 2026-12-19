@@ -1,0 +1,122 @@
+{
+  "id": "20261217-paper_zhengjing-26d661",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34718769",
+  "title_zh": "江西省代省长陈永奇察看萍乡爆燃事故现场：深挖事故背后利益勾连，严肃追责问责",
+  "title_en": "Jiangxi Acting Governor Chen Yongqi Inspects Pingxiang Explosion Site, Vows Accountability and Probe Into Behind-the-Scenes Collusion",
+  "summary_zh": "12月15日，江西省委副书记、代省长陈永奇在萍乡调研烟花爆竹安全生产，察看芦溪县爆燃事故现场并主持专题调度会，要求深挖事故背后利益勾连、严肃追责问责。",
+  "summary_en": "On Dec 15, Jiangxi Acting Governor Chen Yongqi inspected the site of an explosion at a fireworks fuse factory in Luxi County, Pingxiang, and chaired a meeting urging full-chain safety supervision and strict accountability.",
+  "body_zh": "江西省代省长察看爆燃事故现场：深挖事故背后利益勾连，严肃追责问责\n江西日报12月17日消息，12月15日，江西省委副书记、代省长陈永奇在萍乡调研烟花爆竹安全生产工作并主持召开专题调度会。他强调，要深入学习贯彻习近平总书记关于安全生产的重要论述和中央经济工作会议精神，认真贯彻落实党中央、国务院决策部署，按照省委、省政府工作要求，更好统筹发展和安全，坚持人民至上、生命至上，全力以赴加强烟花爆竹全链条安全监管，切实维护人民群众生命财产安全。省领导黄喜忠、袁勤华出席专题调度会。\n在芦溪县银河镇国辉引线厂，陈永奇察看爆燃事故现场，详细了解事故经过和处置情况。他指出，要举一反三全面排查整治烟花爆竹等重点行业领域风险隐患，深挖事故背后的利益勾连，依法依规严肃追责问责，坚决防范遏制重特大事故发生，减少一般性事故。来到芦溪县出口花炮厂，陈永奇与专家一道调研核实有关问题并现场提出整改要求，叮嘱企业负责人不仅要算经济收支账，更要算安全得失账，严格遵守安全规定，强化员工安全教育培训，坚决杜绝超量储存、违规经营等行为，守牢安全生产底线。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-15",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "discipline",
+  "keywords": [
+    "安全生产",
+    "烟花爆竹监管",
+    "追责问责"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "chen-yongqi",
+      "name_zh": "陈永奇",
+      "name_en": "Chen Yongqi"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JX-PX",
+      "name_zh": "萍乡",
+      "name_en": "Pingxiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JX",
+      "name_zh": "江西",
+      "name_en": "Jiangxi"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "安全生产",
+      "name_en": "Workplace Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "烟花爆竹监管",
+      "name_en": "Fireworks Supervision"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "追责问责",
+      "name_en": "Accountability"
+    },
+    {
+      "kind": "person",
+      "id": "huang-xizhong",
+      "name_zh": "黄喜忠",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "陈永奇",
+    "萍乡",
+    "江西",
+    "安全生产",
+    "烟花爆竹监管",
+    "追责问责",
+    "黄喜忠"
+  ],
+  "tags_en": [
+    "Chen Yongqi",
+    "Pingxiang",
+    "Jiangxi",
+    "Workplace Safety",
+    "Fireworks Supervision",
+    "Accountability"
+  ],
+  "entities": {
+    "politicians": [
+      "chen-yongqi",
+      "huang-xizhong",
+      {
+        "id": null,
+        "name_zh": "袁勤华"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JX-PX",
+      "CN-JX"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261217-paper_zhengjing-26d661",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_jx",
+      "source_tier": 3,
+      "url": "http://jx.people.com.cn/n2/2026/1217/c186330-41781448.html",
+      "title_zh": "全力以赴加强烟花爆竹全链条安全监管 切实维护人民群众生命财产安全",
+      "published_at": "2026-12-17T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "20261216-gov_le_shan-57e0cf",
+  "source": "gov_le_shan",
+  "source_name_zh": "乐山市政府网",
+  "source_name_en": "乐山 Government Portal",
+  "source_media_id": "gov-cn-prefecture-le_shan",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SC",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089196.htm",
+  "title_zh": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
+  "title_en": "Xi Jinping's Special Envoy and State Councilor Shen Yiqin Attends Funeral Ceremony of Thailand's Queen Mother Sirikit",
+  "summary_zh": "12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式，转达习近平主席的哀悼，并会见泰国政府代表。",
+  "summary_en": "On Dec 16, Shen Yiqin, Xi Jinping's special envoy and state councilor, attended the funeral of Thailand's Queen Mother Sirikit in Bangkok, conveying condolences and meeting a Thai government representative.",
+  "body_zh": "新华社曼谷12月16日电（记者常天童 刘杨）12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式。\n仪式期间，谌贻琴代表习近平主席、中国政府和中国人民，向哇集拉隆功国王、素提达王后表达对诗丽吉王太后逝世的沉痛哀悼，积极评价泰国王室对推动中泰友好作出的重要贡献。国王和王后请谌贻琴转达对习近平主席夫妇的诚挚问候，感谢习近平主席派特使专程来泰出席诗丽吉王太后葬礼。\n15日，谌贻琴在会见泰国政府代表、数字经济与社会部部长猜查诺时表示，中泰是亲密友好邻邦。今年，习近平主席两次同阿努廷总理会晤，就深化中泰命运共同体建设达成重要共识。中方愿同泰方一道，落实好两国领导人重要共识，推动中泰命运共同体建设不断走深走实。猜查诺表示，习近平主席派特使来泰出席诗丽吉王太后葬礼，体现了中方对泰中关系的高度重视和对泰国人民的深厚情谊，泰方将继续同中方深化全面战略合作，不断推进“泰中一家亲”友好关系深入发展。\n在泰期间，谌贻琴调研了曼谷中国文化中心。",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "foreign",
+  "keywords": [
+    "中泰关系",
+    "中泰命运共同体",
+    "战略合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "shen-yiqin",
+      "name_zh": "谌贻琴",
+      "name_en": "Shen Yiqin"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "曼谷",
+      "name_en": "Bangkok"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "泰国",
+      "name_en": "Thailand"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中泰关系",
+      "name_en": "China-Thailand Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中泰命运共同体",
+      "name_en": "China-Thailand Community with a Shared Future"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略合作",
+      "name_en": "Strategic Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "谌贻琴",
+    "习近平",
+    "曼谷",
+    "泰国",
+    "中泰关系",
+    "中泰命运共同体",
+    "战略合作"
+  ],
+  "tags_en": [
+    "Shen Yiqin",
+    "Xi Jinping",
+    "Bangkok",
+    "Thailand",
+    "China-Thailand Relations",
+    "China-Thailand Community with a Shared Future",
+    "Strategic Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "shen-yiqin",
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261216-gov_cn_yaowen-57e0cf",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

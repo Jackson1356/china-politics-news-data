@@ -1,0 +1,101 @@
+{
+  "id": "20261128-peoples_nm-3e5799",
+  "source": "peoples_nm",
+  "source_name_zh": "人民网 内蒙古",
+  "source_name_en": "People's Daily Inner Mongolia",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://nm.people.com.cn/n2/2026/1128/c192247-41763509.html",
+  "title_zh": "内蒙古首座4F级国际机场投运",
+  "title_en": "Inner Mongolia's First 4F-Class International Airport Begins Operations",
+  "summary_zh": "11月26日，内蒙古首座4F级国际机场呼和浩特盛乐国际机场正式投运，白塔国际机场同步关闭，民航业务整体转场。",
+  "summary_en": "On November 26, Hohhot Shengle International Airport, Inner Mongolia's first 4F-class international airport, officially began operations, with all civil aviation traffic transferred from the closed Baita airport.",
+  "body_zh": "内蒙古首座4F级国际机场投运\n本报呼和浩特11月27日电（记者赵景锋、李祉瑶）26日，内蒙古自治区首座4F级国际机场——呼和浩特盛乐国际机场正式投运，原呼和浩特白塔国际机场同步关闭，所有民航运输业务整体转场至呼和浩特盛乐国际机场。\n呼和浩特盛乐国际机场坐落于和林格尔县巧什营镇，定位为区域枢纽机场、京津冀机场群主要备降机场之一、一类航空口岸机场、共建“一带一路”倡议的重要交通节点，也是内蒙古打造向北开放重要桥头堡的关键交通载体。\n机场建有32万平方米航站楼、两条间距2000米可独立运行的远距平行跑道，南北跑道长度分别为3800米、3400米，共设130个停机位，可满足年旅客吞吐量2800万人次、货邮吞吐量32万吨、飞机起降24.4万架次以及全球最大机型起降保障需求。",
+  "image_url": null,
+  "published_at": "2026-11-28T12:00:00+00:00",
+  "event_date": "2026-11-26",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "economy",
+  "keywords": [
+    "基础设施建设",
+    "向北开放",
+    "一带一路",
+    "民航枢纽"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-NM",
+      "name_zh": "内蒙古",
+      "name_en": "Inner Mongolia"
+    },
+    {
+      "kind": "location",
+      "id": "CN-NM-HHT",
+      "name_zh": "呼和浩特",
+      "name_en": "Hohhot"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "基础设施建设",
+      "name_en": "Infrastructure Construction"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "向北开放",
+      "name_en": "Opening to the North"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "一带一路",
+      "name_en": "Belt and Road"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民航枢纽",
+      "name_en": "Aviation Hub"
+    }
+  ],
+  "tags_zh": [
+    "内蒙古",
+    "呼和浩特",
+    "基础设施建设",
+    "向北开放",
+    "一带一路",
+    "民航枢纽"
+  ],
+  "tags_en": [
+    "Inner Mongolia",
+    "Hohhot",
+    "Infrastructure Construction",
+    "Opening to the North",
+    "Belt and Road",
+    "Aviation Hub"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-NM",
+      "CN-NM-HHT"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261128-peoples_nm-3e5799",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

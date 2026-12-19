@@ -1,0 +1,87 @@
+{
+  "id": "20261217-beijing_daily-537eb0",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/17/90096548.shtml",
+  "title_zh": "商务部：中美经贸团队将加强沟通，为双方企业提供稳定预期和良好环境",
+  "title_en": "Commerce Ministry: China-U.S. Trade Teams to Strengthen Communication, Offering Stable Expectations for Businesses",
+  "summary_zh": "12月17日商务部例行新闻发布会上，发言人黄玲介绍，习近平与特朗普在迈阿密会谈达成共识，中美经贸团队将加强沟通，并落实吉隆坡经贸磋商联合安排的进一步延期。",
+  "summary_en": "At a Dec 17 Commerce Ministry briefing, spokesperson Huang Ling said China-U.S. trade teams will strengthen communication and extend the Kuala Lumpur trade arrangement, following consensus reached by Xi Jinping and Donald Trump in Miami.",
+  "body_zh": "12月17日，在商务部举行的例行新闻发布会上，商务部新闻发言人黄玲介绍，当地时间12月15日，习近平主席在迈阿密与美国总统特朗普就中美关系及共同关心的问题深入交换意见，达成重要共识。双方经贸团队将以两国元首重要共识为引领，继续加强沟通，尊重彼此核心利益和重大关切，落实吉隆坡经贸磋商联合安排进一步延期，为中美双方企业提供稳定预期和良好环境。（北京日报社原创新闻作品）\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "foreign",
+  "keywords": [
+    "中美经贸关系",
+    "经贸磋商"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MOFCOM",
+      "name_zh": "商务部",
+      "name_en": "Ministry of Commerce"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "迈阿密",
+      "name_en": "Miami"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中美经贸关系",
+      "name_en": "China-U.S. Economic and Trade Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经贸磋商",
+      "name_en": "Trade Consultations"
+    }
+  ],
+  "tags_zh": [
+    "商务部",
+    "迈阿密",
+    "中美经贸关系",
+    "经贸磋商"
+  ],
+  "tags_en": [
+    "Ministry of Commerce",
+    "Miami",
+    "China-U.S. Economic and Trade Relations",
+    "Trade Consultations"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "黄玲"
+      }
+    ],
+    "institutions": [
+      "MOFCOM"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261217-beijing_daily-537eb0",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

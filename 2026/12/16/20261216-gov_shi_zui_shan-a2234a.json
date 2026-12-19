@@ -1,0 +1,109 @@
+{
+  "id": "20261216-gov_shi_zui_shan-a2234a",
+  "source": "gov_shi_zui_shan",
+  "source_name_zh": "石嘴山市政府网",
+  "source_name_en": "石嘴山 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shi_zui_shan",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-NX",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shizuishan.gov.cn/xwzx/zwxx/szfxx/202612/t20261216_5436559.html",
+  "title_zh": "石嘴山市人民政府召开常务会议",
+  "title_en": "Shizuishan Municipal Government Holds Executive Meeting",
+  "summary_zh": "12月15日，石嘴山市市长徐龙主持召开市政府2026年第31次常务会议，传达学习中央经济工作会议精神并部署相关工作。",
+  "summary_en": "On Dec 15, Shizuishan Mayor Xu Long chaired the city government's 31st executive meeting of 2026, conveying the Central Economic Work Conference spirit and arranging related work.",
+  "body_zh": "12月15日，市委副书记、市长徐龙主持召开市人民政府2026年第31次常务会议，传达学习习近平总书记在中央经济工作会议上的重要讲话精神，安排部署相关工作。\n会议强调，习近平总书记在中央经济工作会议上的重要讲话，全面总结今年以来经济工作，科学研判当前经济形势，系统部署2027年经济工作，为做好明年经济工作指明了方向、提供了遵循。要把思想认识统一到党中央对经济发展形势的科学判断上，坚定发展信心、鼓足发展干劲、强化发展担当，以实干实绩推动全市经济实现质的有效提升和量的合理增长。要把目标和要求对标到党中央对经济发展的总体要求上，坚持目标导向抓发展、政策导向抓争取、民生导向抓落实，不折不扣把各项部署落到实处、见到实效。要把重点和任务落实到党中央对经济发展的具体部署上，抓好产业促发展，落实“优化存量提质量、稳住总量促增量、落地新量作贡献、防范风险保稳定”；抓好投资稳增长，坚持项目为王，保持固定资产投资合理稳定增长，为产业发展、民生和基础设施改善筑牢支撑；抓好消费增活力，推动文旅商体健多领域深度融合，培育文旅经济、赛事经济新业态，拓展消费新场景；抓好科技强动力，大力培育高新技术企业和专精特新企业，推动规上企业研发活动扩面提质；抓好安全环保夯基石，持续夯基础、补短板、强弱项，守牢安全生产和生态环保底线；抓好民生增福祉，统筹教育、医疗、养老、托育、城市更新、乡村振兴等民生工作，奋力推动全市经济高质量发展。要把责任和担当展现到党中央对经济发展的具体保障上，坚持党对经济工作的全面领导，牢固树立和践行正确政绩观，持续转变工作作风、优化服务效能、提升工作效率，以过硬担当交出一份经得起检验的发展合格答卷。",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-15",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "economy",
+  "keywords": [
+    "中央经济工作会议精神",
+    "经济高质量发展",
+    "产业与投资",
+    "民生保障"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-NX-SZ",
+      "name_zh": "石嘴山",
+      "name_en": "Shizuishan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中央经济工作会议精神",
+      "name_en": "Central Economic Work Conference Spirit"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经济高质量发展",
+      "name_en": "High-Quality Economic Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业与投资",
+      "name_en": "Industry and Investment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民生保障",
+      "name_en": "People's Livelihood"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "石嘴山",
+    "中央经济工作会议精神",
+    "经济高质量发展",
+    "产业与投资",
+    "民生保障",
+    "习近平"
+  ],
+  "tags_en": [
+    "Shizuishan",
+    "Central Economic Work Conference Spirit",
+    "High-Quality Economic Development",
+    "Industry and Investment",
+    "People's Livelihood"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "龙主持"
+      },
+      {
+        "id": null,
+        "name_zh": "徐龙"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-NX-SZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261216-gov_shi_zui_shan-a2234a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "20261129-local_hai_xia_wang_cn_fj-32df8e",
+  "source": "local_hai_xia_wang_cn_fj",
+  "source_name_zh": "海峡网",
+  "source_name_en": "海峡网",
+  "source_media_id": "cac-cn-fj-148595a132",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-FJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://www.hxnews.com/news/fj/fj/202611/29/2280489.shtml",
+  "title_zh": "省第十二次党代会主席团举行第五次会议",
+  "title_en": "Presidium of 12th Fujian Provincial Party Congress Holds Fifth Meeting",
+  "summary_zh": "11月28日下午，中共福建省第十二次代表大会主席团举行第五次会议，赵龙主持，通过省委候补委员候选人名单，并原则通过关于省委报告和省纪委工作报告的两份决议草案。",
+  "summary_en": "On the afternoon of Nov 28, the presidium of the 12th Fujian Provincial Party Congress held its fifth meeting, chaired by Zhao Long, approving the candidate list for provincial Party committee alternate members and two draft resolutions.",
+  "body_zh": "11月28日下午，中国共产党福建省第十二次代表大会主席团举行第五次会议。赵龙主持会议。\n会议听取了十二届省委候补委员候选人预选情况的报告，并通过了省委候补委员候选人名单，决定提交大会正式选举。\n会议听取了各代表团关于代表讨论十一届省委报告的决议（草案）和十一届省纪委工作报告的决议（草案）情况的汇报，原则通过上述两个决议（草案），决定提请代表大会通过。\n（记者 刘必然）",
+  "image_url": null,
+  "published_at": "2026-11-29T12:00:00+00:00",
+  "event_date": "2026-11-28",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "party",
+  "keywords": [
+    "党代会",
+    "人事选举",
+    "省委工作报告",
+    "纪律检查"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhao-long-fujian",
+      "name_zh": "赵龙",
+      "name_en": "Zhao Long"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": "Fujian"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会",
+      "name_en": "Party Congress"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事选举",
+      "name_en": "Personnel Election"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "省委工作报告",
+      "name_en": "Provincial Party Committee Work Report"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪律检查",
+      "name_en": "Discipline Inspection"
+    }
+  ],
+  "tags_zh": [
+    "赵龙",
+    "福建",
+    "党代会",
+    "人事选举",
+    "省委工作报告",
+    "纪律检查"
+  ],
+  "tags_en": [
+    "Zhao Long",
+    "Fujian",
+    "Party Congress",
+    "Personnel Election",
+    "Provincial Party Committee Work Report",
+    "Discipline Inspection"
+  ],
+  "entities": {
+    "politicians": [
+      "zhao-long-fujian"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-FJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261129-local_hai_xia_wang_cn_fj-32df8e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

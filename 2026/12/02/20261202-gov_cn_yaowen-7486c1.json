@@ -1,0 +1,107 @@
+{
+  "id": "20261202-gov_cn_yaowen-7486c1",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/lianbo/202612/content_7087797.htm",
+  "title_zh": "国务院新闻办公室发布《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书",
+  "title_en": "State Council Information Office Releases White Paper on China's Disability Rights Protection Over 20 Years Since CRPD Adoption",
+  "summary_zh": "12月2日，国务院新闻办公室在北京发布《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书，介绍中国残疾人权益保障进展。",
+  "summary_en": "On December 2, the State Council Information Office released a white paper in Beijing on China's disability rights protection over the 20 years since the CRPD was adopted.",
+  "body_zh": "新华社北京12月2日电（记者魏冠宇、王鹏）国务院新闻办公室12月2日发布《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书。\n白皮书介绍，中国有8500万残疾人。中国始终坚持以人民为中心，立足基本国情，将生存权和发展权作为首要基本人权，坚持以平等、融合、共享为价值导向，以发展促进残疾人权益，以法治保障残疾人权利，走出了一条具有中国特色的残疾人事业发展道路。\n白皮书指出，在以习近平同志为核心的中共中央坚强领导下，新时代中国残疾人事业开创了蓬勃发展的新局面，广大残疾人生活全面改善，获得感、幸福感、安全感显著增强。\n白皮书介绍，中国尊重残疾人主体地位，保障残疾人在政治、经济、文化、社会和家庭生活等方面享有同其他公民平等的权利；激发残疾人发展潜能，让残疾人同样成为重要的社会劳动者、消费者和创新创造者，共享经济社会发展成果；依法保障残疾人权益，坚持事业发展和权益保障相结合，不断健全保障残疾人权益的法律法规体系；构建平等包容的社会文化，鼓励开展形式多样的志愿助残服务活动，积极营造全社会理解、尊重、关心、帮助残疾人的浓厚氛围；以科技创新赋能残疾人全面发展，促进前沿科技转化为残疾人可感可及的生活能力；促进国际残疾人事业发展进步，加强国际交流与合作，积极参与残疾人领域全球人权治理。\n白皮书除前言、结束语外分为八个部分，分别是权益保障体系、基本生活保障、健康与康复、教育、就业、文化体育、无障碍与平等参与、积极参与残疾人领域全球人权治理。",
+  "image_url": null,
+  "published_at": "2026-12-02T12:00:00+00:00",
+  "event_date": "2026-12-02",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "welfare",
+  "keywords": [
+    "残疾人权利保障",
+    "残疾人事业",
+    "人权保障",
+    "白皮书"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "SCIO",
+      "name_zh": "国务院新闻办公室",
+      "name_en": "State Council Information Office"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "残疾人权利保障",
+      "name_en": "Disability Rights Protection"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "残疾人事业",
+      "name_en": "Disability Causes"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人权保障",
+      "name_en": "Human Rights Protection"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "白皮书",
+      "name_en": "White Paper"
+    }
+  ],
+  "tags_zh": [
+    "国务院新闻办公室",
+    "北京",
+    "残疾人权利保障",
+    "残疾人事业",
+    "人权保障",
+    "白皮书"
+  ],
+  "tags_en": [
+    "State Council Information Office",
+    "Beijing",
+    "Disability Rights Protection",
+    "Disability Causes",
+    "Human Rights Protection",
+    "White Paper"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "白皮书"
+      }
+    ],
+    "institutions": [
+      "SCIO"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261202-gov_cn_yaowen-7486c1",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

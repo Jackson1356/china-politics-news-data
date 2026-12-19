@@ -1,0 +1,106 @@
+{
+  "id": "20261128-gov_yan_cheng-321fd0",
+  "source": "gov_yan_cheng",
+  "source_name_zh": "盐城市政府网",
+  "source_name_en": "盐城 Government Portal",
+  "source_media_id": "gov-cn-prefecture-yan_cheng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.yancheng.gov.cn/art/2026/11/28/art_49_4471684.html",
+  "title_zh": "盐城出席江苏省第十五次党代会代表返回工作岗位",
+  "title_en": "Yancheng Delegates Return to Work After 15th Jiangsu Provincial Party Congress",
+  "summary_zh": "11月27日，出席江苏省第十五次党代会的盐城代表返回工作岗位，表示将迅速传达贯彻大会精神，聚焦绿色低碳与高质量发展。",
+  "summary_en": "On Nov 27, Yancheng delegates to Jiangsu's 15th Provincial Party Congress returned to work, pledging to implement the congress's decisions with a focus on green, low-carbon and high-quality development.",
+  "body_zh": "蓝图绘就千般景，砥砺奋进正当时。在认真履职尽责、完成既定议程后，出席省第十五次党代会的我市代表于11月27日返回工作岗位。\n省第十五次党代会是在基本实现社会主义现代化夯实基础、全面发力的关键时期召开的一次重要会议。省委书记信长星参加盐城代表团审议，进一步明确学习好贯彻好大会部署的目标、重点和路径。会议期间，我市代表以高度的政治责任感和饱满昂扬的精神状态，认真履行职责，严守会风会纪，与其他代表一起审议各项报告，选举产生新一届省委和省纪委，为大会圆满召开贡献力量，充分展现了盐城党员干部群众忠诚担当、奋发有为的良好风貌。\n会场内外，代表们认真学习省党代会精神，着眼全省大局、结合盐城实际积极建言献策。部分代表接受省级主流媒体采访，围绕绿色低碳发展、现代农业提质、文旅深度融合、海洋经济壮大等工作畅谈学习体会、回应社会关切。代表们一致认为，大会全面总结过去五年全省发展成就，科学谋划未来五年发展路径，必将激励全省上下紧扣大会确定的目标任务，忠诚尽职、奋勇争先，奋力创造无愧于党、无愧于历史、无愧于人民的新业绩。\n当前正值全年工作冲刺收官的关键阶段，我市代表纷纷表示，要迅速传达学习、全面贯彻落实省党代会精神，按照市第九次党代会部署，抓牢高质量发展首要任务，发挥绿色低碳最大优势，强化全面从严治党有力保障，坚定不移向海图强、向绿而兴、向新转型，加快建设国际湿地、沿海绿城、江淮门户，以实干实绩为全省大局作出盐城贡献，在“强富美高”新江苏现代化建设中展现更大盐城担当。",
+  "image_url": null,
+  "published_at": "2026-11-28T12:00:00+00:00",
+  "event_date": "2026-11-27",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "party",
+  "keywords": [
+    "省党代会精神",
+    "绿色低碳发展",
+    "高质量发展",
+    "向海图强"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xin-changxing",
+      "name_zh": "信长星",
+      "name_en": "Xin Changxing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-YC",
+      "name_zh": "盐城",
+      "name_en": "Yancheng"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "省党代会精神",
+      "name_en": "Provincial Party Congress"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "绿色低碳发展",
+      "name_en": "Green and Low-Carbon Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高质量发展",
+      "name_en": "High-Quality Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "向海图强",
+      "name_en": "Marine Economy"
+    }
+  ],
+  "tags_zh": [
+    "信长星",
+    "盐城",
+    "省党代会精神",
+    "绿色低碳发展",
+    "高质量发展",
+    "向海图强"
+  ],
+  "tags_en": [
+    "Xin Changxing",
+    "Yancheng",
+    "Provincial Party Congress",
+    "Green and Low-Carbon Development",
+    "High-Quality Development",
+    "Marine Economy"
+  ],
+  "entities": {
+    "politicians": [
+      "xin-changxing",
+      {
+        "id": null,
+        "name_zh": "程后"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-YC"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261128-gov_yan_cheng-321fd0",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

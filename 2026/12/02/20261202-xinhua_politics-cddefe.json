@@ -1,0 +1,105 @@
+{
+  "id": "20261202-xinhua_politics-cddefe",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://www.news.cn/politics/20261202/cc5f9ec173ab448da044ce3e841e4422/c.html",
+  "title_zh": "我国公斤级高丰度镱-176同位素生产基地建成",
+  "title_en": "China Completes Kilogram-Scale High-Abundance Ytterbium-176 Isotope Production Base",
+  "summary_zh": "12月2日，中核集团核工业理化工程研究院宣布，我国公斤级高丰度镱-176同位素生产基地在天津建成，产品丰度稳定达到99%以上，满足医用级核素生产要求。",
+  "summary_en": "On Dec 2, the Nuclear Industry Institute of Physical and Chemical Engineering under CNNC announced that China's kilogram-scale high-abundance ytterbium-176 isotope production base has been completed in Tianjin, with product abundance above 99%, meeting medical-grade isotope requirements.",
+  "body_zh": "新华社广州12月2日电（记者孟盈如）12月2日，在广州举行的第三届核技术应用产业链共链行动大会上，中核集团旗下的核工业理化工程研究院宣布我国公斤级高丰度镱-176同位素生产基地在天津正式建成，产品丰度稳定达到99%以上，最高可达99.7%，核心技术指标满足医用级核素生产要求，投产后可实现公斤级规模化生产。\n镱-176同位素产品。\n医用同位素是支撑生物医药与精准医疗发展的核心战略物资，其自主可控水平直接关系我国核医疗产业链供应链安全。此次基地建成标志着我国高端稳定同位素产品自主供应能力取得关键性突破。\n镱-176是生产医用核素镥-177的关键前置靶材，经反应堆辐照及衰变生成镥-177；镥-177再与靶向分子结合制成放射性药物，应用于临床诊疗。\n镥-177兼具β射线治疗与γ射线显像双重功能，可实现肿瘤等疾病的诊疗一体化与精准靶向治疗，在神经内分泌肿瘤、前列腺癌等重大疾病诊疗领域拥有广阔的临床应用前景。\n在国家原子能机构等部门指导支持下，核工业理化工程研究院充分发挥技术优势，建立自主可控的研发生产体系，实现镱-176、硅-28、钼-100、锌-68、氙-124、锗-76、镍-64等多个稳定同位素的研发及量产突破。目前，核工业理化工程研究院已与国内外多家医药企业和科研院所达成合作意向，共同开展国产镱-176辐照生产镥-177核素产业化工作。\n此次高丰度镱-176产业化基地建成，是核技术应用产业链共链行动的又一重大突破，填补了我国核医疗产业关键材料的国内空白，为我国核技术应用产业链安全、自主、可控发展提供有力支撑。",
+  "image_url": null,
+  "published_at": "2026-12-02T12:00:00+00:00",
+  "event_date": "2026-12-02",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "industry",
+  "keywords": [
+    "核技术应用",
+    "医用同位素",
+    "产业链自主可控"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "核工业理化工程研究院",
+      "name_en": "Nuclear Industry Institute of Physical and Chemical Engineering"
+    },
+    {
+      "kind": "location",
+      "id": "CN-TJ",
+      "name_zh": "天津",
+      "name_en": "Tianjin"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GD-GZ",
+      "name_zh": "广州",
+      "name_en": "Guangzhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "核技术应用",
+      "name_en": "Nuclear Technology Application"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "医用同位素",
+      "name_en": "Medical Isotopes"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业链自主可控",
+      "name_en": "Self-Reliant Industrial Chain"
+    }
+  ],
+  "tags_zh": [
+    "核工业理化工程研究院",
+    "天津",
+    "广州",
+    "核技术应用",
+    "医用同位素",
+    "产业链自主可控"
+  ],
+  "tags_en": [
+    "Nuclear Industry Institute of Physical and Chemical Engineering",
+    "Tianjin",
+    "Guangzhou",
+    "Nuclear Technology Application",
+    "Medical Isotopes",
+    "Self-Reliant Industrial Chain"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-TJ",
+      "CN-GD-GZ"
+    ],
+    "companies": [
+      {
+        "name_zh": "核工业理化工程研究院",
+        "name_en": "Nuclear Industry Institute of Physical and Chemical Engineering"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261202-xinhua_politics-cddefe",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

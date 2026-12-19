@@ -1,0 +1,101 @@
+{
+  "id": "20261204-gov_huai_an-cf6183",
+  "source": "gov_huai_an",
+  "source_name_zh": "淮安市政府网",
+  "source_name_en": "淮安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaian.gov.cn/col/16655_185673/art/17960544/1796346033223n5qpMXib.html",
+  "title_zh": "淮安市领导参加所在选区人大代表换届选举投票",
+  "title_en": "Huai'an City Leaders Vote in Local People's Congress Election in Their Constituencies",
+  "summary_zh": "12月3日，淮安市县（区）、镇两级人大代表换届选举投票日，市委书记顾坤、市长杨新忠、市政协主席赵正兰等分别在各自选区投票。",
+  "summary_en": "On Dec 3, the voting day for Huai'an's county- and township-level people's congress deputy elections, Party Secretary Gu Kun, Mayor Yang Xinzhong and CPPCC Chairman Zhao Zhenglan cast ballots in their respective constituencies.",
+  "body_zh": "市领导参加所在选区人大代表换届选举投票\n12月3日是我市县（区）、镇两级人大代表换届选举投票日。市委书记、市人大常委会主任顾坤，市长杨新忠，市政协主席赵正兰等在各自选区投票。\n在生态文旅区福地路办事处第一选区市直机关投票站，顾坤仔细听取有关选举事项的说明，将选民证交给工作人员核验，领取选票并认真填写后，走到票箱前郑重投下自己的一票。\n顾坤指出，选举人大代表是坚持好、完善好、运行好人民代表大会制度的基础，是全市人民政治生活中的一件大事。要深入学习贯彻习近平总书记关于坚持和完善人民代表大会制度的重要思想，认真落实习近平总书记参加北京市区人大代表换届选举投票时的重要指示精神，深入践行全过程人民民主，坚持党的领导、充分发扬民主、严格依法办事，扎实做好各环节工作，严明换届选举纪律，确保选出人民满意的代表。\n市委、市人大常委会、市政府、市政协和市法院、市检察院有关领导同志，部分老领导老同志在各自选区投票或委托他人投票。",
+  "image_url": null,
+  "published_at": "2026-12-04T12:00:00+00:00",
+  "event_date": "2026-12-03",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "party",
+  "keywords": [
+    "人大代表换届选举",
+    "全过程人民民主",
+    "人民代表大会制度"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "gu-kun-huaian",
+      "name_zh": "顾坤",
+      "name_en": "Gu Kun"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-HA",
+      "name_zh": "淮安",
+      "name_en": "Huai'an"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人大代表换届选举",
+      "name_en": "People's Congress Deputy Elections"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全过程人民民主",
+      "name_en": "Whole-Process People's Democracy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人民代表大会制度",
+      "name_en": "People's Congress System"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "顾坤",
+    "淮安",
+    "人大代表换届选举",
+    "全过程人民民主",
+    "人民代表大会制度",
+    "习近平"
+  ],
+  "tags_en": [
+    "Gu Kun",
+    "Huai'an",
+    "People's Congress Deputy Elections",
+    "Whole-Process People's Democracy",
+    "People's Congress System"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "gu-kun-huaian"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-HA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261204-gov_huai_an-cf6183",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}
