@@ -1,0 +1,96 @@
+{
+  "id": "20261221-xinhua_politics-e3c816",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261221/9ce7c62640ed4432914151f432468997/c.html",
+  "title_zh": "我国首批34个智能气象站投入业务运行",
+  "title_en": "China's First Batch of 34 Smart Weather Stations Begins Operational Service",
+  "summary_zh": "中国气象局12月21日宣布，首批34个智能气象站已完成业务切换，覆盖全国各省（区、市），正式投入业务运行。",
+  "summary_en": "The China Meteorological Administration said on Dec 21 that the first 34 smart weather stations have completed operational switching and officially begun service, covering all provinces and regions nationwide.",
+  "body_zh": "新华社北京12月21日电 记者21日从中国气象局了解到，我国首批34个智能气象站已完成业务切换，正式投入业务运行。这批智能气象站覆盖全国各省（区、市），观测要素和观测手段进一步丰富，探测精度与观测广度进一步提升。\n智能气象站依托物联网、大数据、人工智能、边缘计算等技术，对传统观测站点进行系统性升级，构建集数据采集、智能处理、实时传输、业务应用于一体的现代化观测体系。\n中国气象局相关负责人介绍，34个智能气象站切换过程平稳有序，地面观测、辐射、气溶胶、雨滴谱、天气现象视频图像、台站状态及元数据等观测资料正常传输，各环节衔接顺畅，运行平稳。\n今年3月，中国气象局出台《地面气象观测业务智能化升级工作方案（2026—2027年）》，明确智能气象站建设路线；5月，首批智能气象站启动业务试运行。\n目前，智能气象站“站—省—国家”数据传输及服务流程已建立、业务试运行评估等工作已完成，其余智能气象站的建设与切换工作正在加快推进。",
+  "image_url": null,
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "industry",
+  "keywords": [
+    "气象观测",
+    "人工智能",
+    "数字化转型"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中国气象局",
+      "name_en": "China Meteorological Administration"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "气象观测",
+      "name_en": "Meteorological Observation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能",
+      "name_en": "Artificial Intelligence"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数字化转型",
+      "name_en": "Digital Transformation"
+    }
+  ],
+  "tags_zh": [
+    "中国气象局",
+    "北京",
+    "气象观测",
+    "人工智能",
+    "数字化转型"
+  ],
+  "tags_en": [
+    "China Meteorological Administration",
+    "Beijing",
+    "Meteorological Observation",
+    "Artificial Intelligence",
+    "Digital Transformation"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中国气象局",
+        "name_en": "China Meteorological Administration"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261221-xinhua_politics-e3c816",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

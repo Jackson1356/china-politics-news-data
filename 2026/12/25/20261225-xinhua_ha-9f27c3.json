@@ -1,0 +1,109 @@
+{
+  "id": "20261225-xinhua_ha-9f27c3",
+  "source": "xinhua_ha",
+  "source_name_zh": "新华网 河南",
+  "source_name_en": "Xinhua Henan",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://ha.news.cn/20261225/49418f5e4b2a40428f39739c9099f926/c.html",
+  "title_zh": "河南省政府举行宪法宣誓仪式 王陆进监誓",
+  "title_en": "Henan Provincial Government Holds Constitutional Oath Ceremony, Acting Governor Wang Lujin Administers Oath",
+  "summary_zh": "12月24日，河南省政府举行宪法宣誓仪式，省委副书记、代省长王陆进监誓，37名国家工作人员依法进行宪法宣誓。",
+  "summary_en": "On Dec 24, the Henan provincial government held a constitutional oath ceremony, where acting governor Wang Lujin administered the oath to 37 state functionaries.",
+  "body_zh": "12月24日，省政府举行宪法宣誓仪式。省委副书记、代省长王陆进监誓。\n根据《中华人民共和国宪法》规定，按照《河南省国家工作人员宪法宣誓办法》，省政府任命的有关部门和单位的37名国家工作人员依法进行宪法宣誓。\n上午11时30分，宪法宣誓仪式开始。全体起立，唱中华人民共和国国歌。随后，领誓人面向国徽，手抚宪法，领诵誓词，其他宣誓人跟诵誓词。\n宣誓后，王陆进作了讲话，勉励大家把誓言牢记在心、以行践诺，在新的岗位上展现新作为，为奋力谱写中原大地推进中国式现代化新篇章作出更大贡献。他强调，要坚决铸牢对党忠诚，坚持不懈用习近平新时代中国特色社会主义思想凝心铸魂，以实际行动坚定拥护“两个确立”、坚决做到“两个维护”。要坚决树牢正确政绩观，一切从实际出发，多做打基础、利长远的事，创造经得起实践、人民、历史检验的实绩。要坚决做到实干担当，努力提升干事创业能力本领，把促发展、惠民生、保稳定各项工作抓紧抓实抓细抓出成效。要坚决依法履职用权，带头尊法学法守法用法，确保政府工作始终在法治轨道上运行。要坚决守牢廉洁底线，认真履行管党治党政治责任，做到严于律己、严负其责、严管所辖，营造风清气正的良好政治生态。\n张敏、李酌参加仪式。（全媒体记者 归欣）",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "personnel",
+  "keywords": [
+    "宪法宣誓",
+    "依法履职",
+    "法治政府建设"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-lujin",
+      "name_zh": "王陆进",
+      "name_en": "Wang Lujin"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HA",
+      "name_zh": "河南",
+      "name_en": "Henan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "宪法宣誓",
+      "name_en": "Constitutional Oath"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "依法履职",
+      "name_en": "Law-based Governance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "法治政府建设",
+      "name_en": "Law-based Government Building"
+    },
+    {
+      "kind": "person",
+      "id": "zhang-min-henan",
+      "name_zh": "张敏",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "王陆进",
+    "河南",
+    "宪法宣誓",
+    "依法履职",
+    "法治政府建设",
+    "张敏"
+  ],
+  "tags_en": [
+    "Wang Lujin",
+    "Henan",
+    "Constitutional Oath",
+    "Law-based Governance",
+    "Law-based Government Building"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-lujin",
+      "zhang-min-henan"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261225-xinhua_ha-9f27c3",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_ha",
+      "source_tier": 3,
+      "url": "http://ha.people.com.cn/n2/2026/1225/c351638-41789253.html",
+      "title_zh": "河南省政府举行宪法宣誓仪式",
+      "published_at": "2026-12-25T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

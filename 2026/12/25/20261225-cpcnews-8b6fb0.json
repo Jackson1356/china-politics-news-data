@@ -1,0 +1,93 @@
+{
+  "id": "20261225-cpcnews-8b6fb0",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1225/c64387-40857693.html",
+  "title_zh": "全国累计发电装机容量同比增10.8%",
+  "title_en": "China's Total Installed Power Capacity Rises 10.8% Year on Year",
+  "summary_zh": "国家能源局12月24日发布数据：截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%；电动汽车充电基础设施总数达2606.6万个，同比增长34.9%。",
+  "summary_en": "As of end-November, China's installed power capacity reached 4.2 billion kW, up 10.8% y/y, and EV charging points hit 26.07 million, up 34.9%, per National Energy Administration data.",
+  "body_zh": "截至11月底\n电动汽车充电基础设施总数达2606.6万个\n本报北京12月24日电 （记者王云杉）记者从国家能源局获悉：截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%。其中，太阳能发电装机容量13.4亿千瓦，同比增长15.7%；风电装机容量7.2亿千瓦，同比增长20.0%。\n又电 根据国家充电设施监测服务平台数据，截至11月底，我国电动汽车充电基础设施（枪）总数达到2606.6万个，同比增长34.9%。其中，公共充电设施（枪）534.1万个，同比增长15.5%；私人充电设施（枪）2072.5万个，同比增长41.0%。\n《 人民日报 》（ 2026年12月25日 01 版）",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "economy",
+  "keywords": [
+    "电力装机",
+    "新能源",
+    "充电基础设施"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "NEA",
+      "name_zh": "国家能源局",
+      "name_en": "National Energy Administration"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "电力装机",
+      "name_en": "Power Generation Capacity"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源",
+      "name_en": "New Energy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "充电基础设施",
+      "name_en": "Charging Infrastructure"
+    }
+  ],
+  "tags_zh": [
+    "国家能源局",
+    "北京",
+    "电力装机",
+    "新能源",
+    "充电基础设施"
+  ],
+  "tags_en": [
+    "National Energy Administration",
+    "Beijing",
+    "Power Generation Capacity",
+    "New Energy",
+    "Charging Infrastructure"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "NEA"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261225-cpcnews-8b6fb0",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

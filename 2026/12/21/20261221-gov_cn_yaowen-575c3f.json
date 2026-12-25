@@ -1,0 +1,111 @@
+{
+  "id": "20261221-gov_cn_yaowen-575c3f",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089463.htm",
+  "title_zh": "何立峰会见日本关西经济界访华团",
+  "title_en": "He Lifeng Meets Japanese Kansai Economic Delegation",
+  "summary_zh": "12月21日下午，中共中央政治局委员、国务院副总理何立峰在北京人民大会堂会见日本关西经济界访华团，就中日经贸合作交换意见。",
+  "summary_en": "On the afternoon of Dec 21, Vice Premier He Lifeng met with a Japanese Kansai business delegation at the Great Hall of the People in Beijing to discuss China-Japan economic and trade cooperation.",
+  "body_zh": "新华社北京12月21日电 中共中央政治局委员、国务院副总理何立峰21日下午在人民大会堂会见日本关西经济界访华团。\n何立峰表示，中日两国互为重要近邻，加强经贸合作符合双方共同利益但需良好政治基础。希望日本关西经济界继续发扬以民促官、以经促政传统，推动日方遵守正确立场，为中日经贸合作创造良好条件。\n访华团团长松本正义表示，日本关西经济界高度重视对华经贸合作，愿秉持对华友好合作传统，继续同中方扩大交流，推动经贸合作深化发展。",
+  "image_url": null,
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "foreign",
+  "keywords": [
+    "中日经贸合作",
+    "以经促政",
+    "中日关系"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "he-lifeng",
+      "name_zh": "何立峰",
+      "name_en": "He Lifeng"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中日经贸合作",
+      "name_en": "China-Japan Economic and Trade Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "以经促政",
+      "name_en": "Economics Promoting Politics"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中日关系",
+      "name_en": "China-Japan Relations"
+    }
+  ],
+  "tags_zh": [
+    "何立峰",
+    "国务院",
+    "北京",
+    "中日经贸合作",
+    "以经促政",
+    "中日关系"
+  ],
+  "tags_en": [
+    "He Lifeng",
+    "State Council",
+    "Beijing",
+    "China-Japan Economic and Trade Cooperation",
+    "Economics Promoting Politics",
+    "China-Japan Relations"
+  ],
+  "entities": {
+    "politicians": [
+      "he-lifeng"
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261221-gov_cn_yaowen-575c3f",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_le_shan",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089463.htm",
+      "title_zh": "何立峰会见日本关西经济界访华团",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

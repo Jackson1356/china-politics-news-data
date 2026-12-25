@@ -1,0 +1,101 @@
+{
+  "id": "20261225-gov_ying_kou-a5e291",
+  "source": "gov_ying_kou",
+  "source_name_zh": "营口市政府网",
+  "source_name_en": "营口 Government Portal",
+  "source_media_id": "gov-cn-prefecture-ying_kou",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.yingkou.gov.cn/001/001001/20261225/8318ce2c-4f4e-477a-a643-08e474a581b0.html",
+  "title_zh": "营口市政协党组（扩大）会议暨市政协十四届三十二次主席会议召开",
+  "title_en": "Yingkou CPPCC Party Group Holds Expanded Meeting and 32nd Chairman's Meeting of the 14th Session",
+  "summary_zh": "12月24日，营口市政协召开党组（扩大）会议暨十四届三十二次主席会议，传达学习习近平总书记重要讲话精神及省第十四次党代会精神，并研究落实工作。",
+  "summary_en": "On Dec 24, the Yingkou CPPCC held an expanded Party group meeting and its 32nd chairman's meeting of the 14th session, conveying Xi Jinping's speeches and the provincial 14th Party Congress spirit and studying implementation.",
+  "body_zh": "12月24日，市政协党组（扩大）会议暨市政协十四届三十二次主席会议召开，传达学习习近平总书记在纪念孙中山先生诞辰160周年大会上和在纪念朱德同志诞辰140周年座谈会上的重要讲话精神及省第十四次党代会精神，研究市政协贯彻落实工作。市政协主席、党组书记李红莉主持会议并讲话。\n会议强调，要坚持党的全面领导和党中央集中统一领导，认真学习孙中山先生一生爱国救国、矢志振兴中华的坚定信念，学习朱德同志追求真理、终身向党的政治品格，自觉把党的领导贯穿政协履职全过程，始终做到与党和政府同心同向、步调一致。要充分发挥政协爱国统一战线组织作用，多做协调关系、理顺情绪、增进共识的工作，践行履职为民工作理念，坚持常态化联系群众，持续加强机关干部和政协委员两支队伍建设，以过硬作风树立政协良好形象。\n会议强调，要把学习贯彻省第十四次党代会精神与学习贯彻习近平总书记对辽宁振兴发展的重要讲话和重要指示精神贯通起来，组织政协委员和机关干部原原本本学、联系实际学，不断夯实团结奋斗的共同思想政治基础。要聚焦中心工作，找准履职切入点和着力点，做到党委政府工作推进到哪里，政协工作就跟进到哪里。要加强与各民主党派、工商联、无党派人士和各界别群众的联系沟通，用好委员联系界别群众机制，在团结联合中凝聚共促振兴合力。要认真总结十四届市政协履职经验，科学谋划未来五年工作，严格执行换届纪律，营造风清气正的换届环境，平稳有序做好市政协十五届一次会议各项筹备工作。\n会议还研究了其他事项。",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "party",
+  "keywords": [
+    "政协工作",
+    "学习贯彻",
+    "统一战线",
+    "换届纪律"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-LN",
+      "name_zh": "辽宁",
+      "name_en": "Liaoning"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "政协工作",
+      "name_en": "CPPCC Work"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "学习贯彻",
+      "name_en": "Studying and Implementing Guiding Principles"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "统一战线",
+      "name_en": "Patriotic United Front"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "换届纪律",
+      "name_en": "Discipline for Leadership Transition"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "辽宁",
+    "政协工作",
+    "学习贯彻",
+    "统一战线",
+    "换届纪律",
+    "习近平"
+  ],
+  "tags_en": [
+    "Liaoning",
+    "CPPCC Work",
+    "Studying and Implementing Guiding Principles",
+    "Patriotic United Front",
+    "Discipline for Leadership Transition"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-LN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261225-gov_ying_kou-a5e291",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

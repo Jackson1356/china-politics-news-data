@@ -1,0 +1,91 @@
+{
+  "id": "20261201-cpcnews-87f966",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1201/c64387-40843576.html",
+  "title_zh": "神舟二十三号载人飞船返回舱成功着陆",
+  "title_en": "Shenzhou-23 Return Capsule Lands Safely, Completing First Joint China-Foreign Crewed Flight",
+  "summary_zh": "2026年11月30日，神舟二十三号返回舱在东风着陆场成功着陆，3名航天员身体状态良好，首次中外航天员联合飞行顺利完成。",
+  "summary_en": "On Nov 30, 2026, the Shenzhou-23 return capsule landed safely at the Dongfeng landing site, with all three astronauts in good health, completing the first joint China-foreign crewed flight.",
+  "body_zh": "首次中外航天员联合飞行顺利完成\n本报酒泉11月30日电 （记者朱田恬、刘羿佟）据中国载人航天工程办公室消息，北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。\n4时30分，北京航天飞行控制中心通过地面测控站发出返回指令，神舟二十三号载人飞船轨道舱与返回舱成功分离。之后，飞船返回制动发动机点火，返回舱与推进舱分离，返回舱成功着陆，担负搜救回收任务的搜救分队及时发现目标并抵达着陆现场。返回舱舱门打开后，医监医保人员确认航天员身体健康。\n神舟二十三号载人飞船于2026年5月24日从酒泉卫星发射中心发射升空，随后成功对接于空间站天和核心舱径向端口形成组合体。航天员张志远、黎家盈在轨驻留189天。神舟二十三号航天员乘组在轨驻留期间进行了1次出舱活动，开展了多次货物进出舱任务，并在地面科研人员密切配合下，完成了涉及微重力基础物理、空间材料科学、空间生命科学、航天医学、航天技术等领域的大量空间科学实（试）验。\n新华社北京11月30日电 （李国利、米思源）据中国载人航天工程办公室消息，搭乘神舟二十三号载人飞船返回的航天员张志远、黎家盈、穆罕默德·齐尚·阿里，已于北京时间2026年11月30日乘坐飞机平安抵达北京。\n3名航天员抵京后将进入隔离恢复期，进行全面的医学检查和健康评估，并安排休养。后续，3名航天员将适时在京与新闻媒体集体见面。\n《 人民日报 》（ 2026年12月01日 04 版）",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "industry",
+  "keywords": [
+    "载人航天",
+    "空间站应用",
+    "中外航天合作"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "东风着陆场",
+      "name_en": "Dongfeng Landing Site"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "载人航天",
+      "name_en": "Crewed Spaceflight"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "空间站应用",
+      "name_en": "Space Station Utilization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中外航天合作",
+      "name_en": "International Space Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "东风着陆场",
+    "北京",
+    "载人航天",
+    "空间站应用",
+    "中外航天合作"
+  ],
+  "tags_en": [
+    "Dongfeng Landing Site",
+    "Beijing",
+    "Crewed Spaceflight",
+    "Space Station Utilization",
+    "International Space Cooperation"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261201-cpcnews-87f966",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

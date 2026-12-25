@@ -1,0 +1,102 @@
+{
+  "id": "20261218-beijing_daily-e71e1d",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/18/12073117.shtml",
+  "title_zh": "吉林省委常委连茂君兼任长春警备区党委第一书记",
+  "title_en": "Jilin Provincial Standing Committee Member Lian Maojun Appointed First Secretary of Changchun Garrison Party Committee",
+  "summary_zh": "经吉林省军区党委研究决定，连茂君被任命为中共长春警备区委员会委员、常委、第一书记，省军区政委王青云宣读任职通知。",
+  "summary_en": "Lian Maojun, a member of the Jilin provincial standing committee and Changchun party secretary, was appointed first secretary of the Changchun Garrison Party committee by the provincial military district's party committee.",
+  "body_zh": "经省军区党委研究决定，任命连茂君同志为中共吉林省长春警备区委员会委员、常委、第一书记。省军区政委王青云宣读第一书记任职通知、颁发第一书记任职证书。\n官方简历显示，连茂君，男，汉族，1970年11月生，研究生，博士学位，中共党员。现任第二十届中央候补委员，中共吉林省委常委、长春市委书记。\n此前报道\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "personnel",
+  "keywords": [
+    "人事任命",
+    "党管武装",
+    "国防动员"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "lian-maojun",
+      "name_zh": "连茂君",
+      "name_en": "Lian Maojun"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL",
+      "name_zh": "吉林",
+      "name_en": "Jilin"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL-CC",
+      "name_zh": "长春",
+      "name_en": "Changchun"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事任命",
+      "name_en": "Personnel Appointment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党管武装",
+      "name_en": "Party Leadership over the Armed Forces"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国防动员",
+      "name_en": "National Defense Mobilization"
+    }
+  ],
+  "tags_zh": [
+    "连茂君",
+    "吉林",
+    "长春",
+    "人事任命",
+    "党管武装",
+    "国防动员"
+  ],
+  "tags_en": [
+    "Lian Maojun",
+    "Jilin",
+    "Changchun",
+    "Personnel Appointment",
+    "Party Leadership over the Armed Forces",
+    "National Defense Mobilization"
+  ],
+  "entities": {
+    "politicians": [
+      "lian-maojun"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JL",
+      "CN-JL-CC"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261218-beijing_daily-e71e1d",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

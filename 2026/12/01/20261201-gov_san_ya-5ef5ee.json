@@ -1,0 +1,106 @@
+{
+  "id": "20261201-gov_san_ya-5ef5ee",
+  "source": "gov_san_ya",
+  "source_name_zh": "三亚市政府网",
+  "source_name_en": "三亚 Government Portal",
+  "source_media_id": "gov-cn-prefecture-san_ya",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-HI",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.sanya.gov.cn/sanyasite/tpxw/202612/9eb4c607be0d4b7c8172fbb02d216814.shtml",
+  "title_zh": "王祺扬在三亚会见海南控股客人",
+  "title_en": "Wang Qiyang Meets Hainan Holdings Delegation in Sanya",
+  "summary_zh": "11月30日，三亚市委书记王祺扬在三亚会见海南省发展控股集团董事长吴海峰一行，双方就产业项目投资、国际贸易结算、机场建设运营等领域深化合作进行交流。",
+  "summary_en": "On November 30, Sanya Party Secretary Wang Qiyang met in Sanya with Wu Haifeng, chairman of Hainan Development Holdings, to discuss deeper cooperation in industrial investment, international trade settlement and airport construction and operation.",
+  "body_zh": "11月30日，省委常委、市委书记王祺扬在三亚会见海南省发展控股集团有限公司党委书记、董事长吴海峰一行。双方围绕发挥海南控股多渠道资本运作与多业务板块协同优势，在产业项目投资、国际贸易结算、机场建设运营等方面深化务实合作，推动实现更高水平、更宽领域、更深层次的共同发展和互利共赢进行交流。市领导王雪皓、杨希义参加会见。\n（记者 刘少珠/文 陈聪聪/图）",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "economy",
+  "keywords": [
+    "产业项目投资",
+    "国际贸易结算",
+    "机场建设运营",
+    "务实合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-qiyang",
+      "name_zh": "王祺扬",
+      "name_en": "Wang Qiyang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HI-SY",
+      "name_zh": "三亚",
+      "name_en": "Sanya"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业项目投资",
+      "name_en": "Industrial Project Investment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国际贸易结算",
+      "name_en": "International Trade Settlement"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "机场建设运营",
+      "name_en": "Airport Construction and Operation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "务实合作",
+      "name_en": "Pragmatic Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "王祺扬",
+    "三亚",
+    "产业项目投资",
+    "国际贸易结算",
+    "机场建设运营",
+    "务实合作"
+  ],
+  "tags_en": [
+    "Wang Qiyang",
+    "Sanya",
+    "Industrial Project Investment",
+    "International Trade Settlement",
+    "Airport Construction and Operation",
+    "Pragmatic Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-qiyang",
+      {
+        "id": null,
+        "name_zh": "杨希义"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HI-SY"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261201-gov_san_ya-5ef5ee",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "20261125-gov_chi_feng-dda3b6",
+  "source": "gov_chi_feng",
+  "source_name_zh": "赤峰市政府网",
+  "source_name_en": "赤峰 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chi_feng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.chifeng.gov.cn/ywdt/jrtt/202611/t20261125_2853340.html",
+  "title_zh": "《习近平关于尊重和保障人权论述摘编》学术研讨会在越南河内举行",
+  "title_en": "Academic Seminar on Xi Jinping's Discourses on Respecting and Protecting Human Rights Held in Hanoi, Vietnam",
+  "summary_zh": "11月24日，《习近平关于尊重和保障人权论述摘编》学术研讨会在越南首都河内举行，中越两国30多位专家学者围绕人权理念与实践经验交流研讨。",
+  "summary_en": "On Nov 24, an academic seminar on Xi Jinping's discourses on respecting and protecting human rights was held in Hanoi, Vietnam, with over 30 Chinese and Vietnamese experts discussing human rights concepts and practice.",
+  "body_zh": "由中国人权研究会、中国驻越南大使馆、中国外文局和越南胡志明国家政治学院人权研究院共同主办的《习近平关于尊重和保障人权论述摘编》学术研讨会24日在越南首都河内举行。中越两国30多位专家学者参加会议，围绕促进和保障人权的理念和实践经验交流研讨。\n中国驻越南大使馆公使衔参赞常久青在致辞中说，中国共产党坚持以人民为中心，在推进经济社会发展和改善人民生活方面取得重要成就，走出一条具有中国特色的人权发展道路。中越开展人权领域学术交流，有助于深化治国理政交流互鉴，推进符合各自国情的人权事业发展。\n越南胡志明国家政治学院人权研究院院长祥维坚表示，此次研讨会本着相互尊重的精神，为越中两国围绕发展、人民福祉与人权保护之间的关系开展深入交流搭建了平台，有助于推动两国研究机构、专家学者在人权领域的合作研究。",
+  "image_url": null,
+  "published_at": "2026-11-25T12:00:00+00:00",
+  "event_date": "2026-11-24",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "foreign",
+  "keywords": [
+    "人权保障",
+    "中越关系",
+    "学术交流"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中国外文局",
+      "name_en": "China International Communications Group"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "越南河内",
+      "name_en": "Hanoi, Vietnam"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人权保障",
+      "name_en": "Human Rights Protection"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中越关系",
+      "name_en": "China-Vietnam Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "学术交流",
+      "name_en": "Academic Exchange"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "中国外文局",
+    "越南河内",
+    "人权保障",
+    "中越关系",
+    "学术交流",
+    "习近平"
+  ],
+  "tags_en": [
+    "China International Communications Group",
+    "Hanoi, Vietnam",
+    "Human Rights Protection",
+    "China-Vietnam Relations",
+    "Academic Exchange"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": [
+      {
+        "name_zh": "中国外文局",
+        "name_en": "China International Communications Group"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261125-gov_chi_feng-dda3b6",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

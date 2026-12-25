@@ -1,0 +1,124 @@
+{
+  "id": "20261205-cpcnews-7e9d22",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1205/c64094-40846163.html",
+  "title_zh": "弘扬宪法精神 全面贯彻实施宪法 第十三个国家宪法日报告会在京举行",
+  "title_en": "Report Meeting for the 13th National Constitution Day Held in Beijing, Stressing Constitution Promotion and Implementation",
+  "summary_zh": "12月4日，全国人大常委会办公厅会同中宣部、司法部在北京举行第十三个国家宪法日报告会，中共中央政治局委员、全国人大常委会副委员长李鸿忠出席并讲话。",
+  "summary_en": "On Dec 4, the NPC Standing Committee General Office, with the Publicity Department and the Ministry of Justice, held a report meeting in Beijing for the 13th National Constitution Day; Politburo member and NPC Standing Committee Vice Chairman Li Hongzhong attended and spoke.",
+  "body_zh": "李鸿忠出席并讲话\n本报北京12月4日电 （记者彭波）今年12月4日是第十三个国家宪法日。全国人大常委会办公厅会同中宣部、司法部在京举行“弘扬宪法精神，全面贯彻实施宪法”报告会。中共中央政治局委员、全国人大常委会副委员长李鸿忠出席并讲话。他强调，要坚持以习近平新时代中国特色社会主义思想为指导，贯彻落实习近平总书记对法治宣传教育工作作出的重要指示精神，加强宪法宣传教育，弘扬宪法精神，共同谱写新征程上宪法实践新篇章。\n李鸿忠指出，要准确把握我国宪法性质和地位，增强宪法自觉，确保宪法发展和宪法实践的正确政治方向。要坚定宪法自信，自觉做宪法的忠实崇尚者、自觉遵守者、坚定捍卫者。要推进宪法宣传教育常态化长效化，推动全社会尊崇宪法、学习宪法、遵守宪法、维护宪法、运用宪法。要坚持党的领导、人民当家作主、依法治国有机统一，确保宪法得到全面贯彻和有效实施，更好发挥宪法在治国理政中的重要作用。\n全国人大常委会副委员长张庆伟出席报告会。全国人大宪法和法律委员会主任委员信春鹰作报告。\n中央和国家机关有关部门负责同志，全国人大常委会机关党组成员、副秘书长，各专门委员会、常委会工作委员会负责同志，全国人大代表，基层立法联系点代表，在京部分大学师生和专家学者约500人参加报告会。\n《 人民日报 》（ 2026年12月05日 04 版）",
+  "image_url": null,
+  "published_at": "2026-12-05T12:00:00+00:00",
+  "event_date": "2026-12-04",
+  "ingested_at": "2026-12-05T12:27:56Z",
+  "topic": "party",
+  "keywords": [
+    "宪法实施",
+    "宪法宣传教育",
+    "法治建设"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "li-hongzhong",
+      "name_zh": "李鸿忠",
+      "name_en": "Li Hongzhong"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "全国人大常委会",
+      "name_en": "NPC Standing Committee"
+    },
+    {
+      "kind": "institution",
+      "id": "MOJ",
+      "name_zh": "司法部",
+      "name_en": "Ministry of Justice"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "宪法实施",
+      "name_en": "Constitution Implementation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "宪法宣传教育",
+      "name_en": "Constitution Publicity and Education"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "法治建设",
+      "name_en": "Rule of Law"
+    },
+    {
+      "kind": "person",
+      "id": "zhang-qingwei",
+      "name_zh": "张庆伟",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "李鸿忠",
+    "全国人大常委会",
+    "司法部",
+    "北京",
+    "宪法实施",
+    "宪法宣传教育",
+    "法治建设",
+    "张庆伟"
+  ],
+  "tags_en": [
+    "Li Hongzhong",
+    "NPC Standing Committee",
+    "Ministry of Justice",
+    "Beijing",
+    "Constitution Implementation",
+    "Constitution Publicity and Education",
+    "Rule of Law"
+  ],
+  "entities": {
+    "politicians": [
+      "li-hongzhong",
+      "zhang-qingwei"
+    ],
+    "institutions": [
+      "MOJ"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "全国人大常委会",
+        "name_en": "NPC Standing Committee"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261205-cpcnews-7e9d22",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

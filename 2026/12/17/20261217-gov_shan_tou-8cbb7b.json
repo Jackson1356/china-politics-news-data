@@ -1,0 +1,123 @@
+{
+  "id": "20261217-gov_shan_tou-8cbb7b",
+  "source": "gov_shan_tou",
+  "source_name_zh": "汕头市政府网",
+  "source_name_en": "汕头 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shan_tou",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shantou.gov.cn/cnst/ywdt/styw/content/post_2593035.html",
+  "title_zh": "庄悦群会见英富曼会展集团亚洲副总裁兼中国区董事总经理龚康康一行",
+  "title_en": "Zhuang Yuequn Meets Informa Asia VP and China Managing Director Gong Kangkang",
+  "summary_zh": "12月16日下午，汕头市委书记庄悦群会见英富曼会展集团亚洲副总裁龚康康一行，双方就发展会展经济、深化务实合作深入交流。",
+  "summary_en": "On the afternoon of Dec 16, Shantou Party Secretary Zhuang Yuequn met Gong Kangkang, Informa's Asia VP and China managing director, to discuss developing the exhibition economy and deepening cooperation.",
+  "body_zh": "12月16日下午，市委书记庄悦群会见英富曼会展集团亚洲副总裁兼中国区董事总经理龚康康一行，双方围绕发展会展经济、深化务实合作进行深入交流，畅谈愿景，共谋发展。\n庄悦群表示，汕头将大力发展会展经济，深化展产融合，坚持以展促产、以产兴展，依托玩具、纺织服装、食品、日化等优势产业培育专业展会，促进制造业与服务业深度融合，让展会成为产业推介、订单对接和技术交流的重要平台；同时，推进展城融合，完善场馆、交通、住宿等配套服务，以展会聚人气、聚商气，带动文旅消费和城市形象提升。英富曼集团的发展优势与汕头的产业基础、资源禀赋高度契合，双方合作前景广阔。希望双方坚持市场化运作，从成熟专业展会项目切入，借助英富曼集团全球渠道开展补链延链强链招商，带动更多汕头企业链接全球市场、更多“汕头优品”走向世界，推动汕头经济高质量发展、加快迎头赶上。\n龚康康对汕头市委、市政府的热情接待表示感谢，并介绍了英富曼集团全球发展战略和深耕中国展会市场的情况。她表示，汕头展会基础良好、产业优势明显、发展势头强劲，城市建设日新月异，营商环境持续优化。英富曼集团希望与汕头加强对接合作，结合汕头产业优势推动会展业务落地拓展，助力汕头会展业发展、实现互利共赢。\n市领导朱小军参加会见。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "economy",
+  "keywords": [
+    "会展经济",
+    "展产融合",
+    "招商引资",
+    "经贸合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhuang-yuequn-shantou",
+      "name_zh": "庄悦群",
+      "name_en": "Zhuang Yuequn"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "汕头市委",
+      "name_en": "Shantou Municipal Party Committee"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GD-ST",
+      "name_zh": "汕头",
+      "name_en": "Shantou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "会展经济",
+      "name_en": "Exhibition Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "展产融合",
+      "name_en": "Exhibition-Industry Integration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "招商引资",
+      "name_en": "Investment Promotion"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经贸合作",
+      "name_en": "Economic and Trade Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "庄悦群",
+    "汕头市委",
+    "汕头",
+    "会展经济",
+    "展产融合",
+    "招商引资",
+    "经贸合作"
+  ],
+  "tags_en": [
+    "Zhuang Yuequn",
+    "Shantou Municipal Party Committee",
+    "Shantou",
+    "Exhibition Economy",
+    "Exhibition-Industry Integration",
+    "Investment Promotion",
+    "Economic and Trade Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "zhuang-yuequn-shantou",
+      {
+        "id": null,
+        "name_zh": "谢并"
+      },
+      {
+        "id": null,
+        "name_zh": "朱小军"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-ST"
+    ],
+    "companies": [
+      {
+        "name_zh": "汕头市委",
+        "name_en": "Shantou Municipal Party Committee"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261217-gov_shan_tou-8cbb7b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

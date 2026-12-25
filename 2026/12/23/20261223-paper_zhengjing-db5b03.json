@@ -1,0 +1,96 @@
+{
+  "id": "20261223-paper_zhengjing-db5b03",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34769731",
+  "title_zh": "离岸信托不能逃个税，名人潘张欣也不例外",
+  "title_en": "Offshore Trusts Cannot Shield Individual Income Tax; Celebrity Pan Zhangxin Is No Exception",
+  "summary_zh": "12月23日，北京市税务部门在官网发布《税务事项通知书》，公告提醒潘张欣等5人限期办理离岸信托收益的个人所得税申报，逾期将依法追责。",
+  "summary_en": "On Dec 23, Beijing tax authorities publicly posted a notice urging Pan Zhangxin and four others to declare individual income tax on offshore trust gains within 30 days or face penalties.",
+  "body_zh": "言短意长丨离岸信托不能逃个税，名人潘张欣也不例外\n据央视新闻消息，12月23日，北京税务部门在官方网站发布《税务事项通知书》，公开提醒潘张欣等5人，及时办理离岸信托的个人所得税申报。\n潘张欣，她原名张欣，是国内知名地产商潘石屹的配偶。潘张欣把自己持有的股权和潘石屹赠予的股权，一并装进离岸信托，并且通过信托共同取得了收益。按照我国法律法规，潘张欣和潘石屹都应当依法申报缴纳个人所得税。\n潘张欣和潘石屹\n税务通知为啥要公开发在网上？原因是税务部门联系不上潘张欣。据中宏网消息，张欣，1965年8月24日生于北京，美国国籍。在1994年和潘石屹结婚，1995年回到北京和潘石屹共创SOHO中国，并成为SOHO中国有限公司首席执行官、联合创始人。\n公告通知潘张欣，没提潘石屹，是因为税务机关已经和潘石屹取得了联系，通知已正常送达。\n正常情况下，税务部门会通过直接送达、邮寄、委托转交等方式把通知书送到当事人手上；只有用尽各种方式都联系不上纳税人时，才会在官方网站公告送达。公告期30天，时间一到就视为合法送达。这次是因为税务部门多方尝试后，依然联系不上潘张欣等人，最终才采取了公告送达的方式。\n我国明确规定：中国的居民个人，通过离岸信托取得的各类收益，都要依法申报缴纳个人所得税；即便取得了外国国籍，或是境外永居身份，只要主要经济利益来源于中国境内，就需要在国内申报缴纳个税。当事人的财富来源于中国，如果换个身份就能躲开纳税义务，既违背税收公平原则，也会损害国家的税收权益。\n这次《税务事项通知书》里指定的30天期限是纳税人纠错的关键窗口期。在限期内主动完成申报、如实纠正问题，属于正常的自查整改。但如果收到通知还拒不申报，就属于偷税行为，税务机关会依法立案调查、作出处罚；要是情节严重构成犯罪，还会移交给公安机关追究刑事责任。\n依法诚信纳税是每个纳税人的义务，不管资产放在境内还是离岸信托里，该履行的纳税责任不能逃，潘张欣身为美国籍也不例外。",
+  "image_url": null,
+  "published_at": "2026-12-23T12:00:00+00:00",
+  "event_date": "2026-12-23",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "economy",
+  "keywords": [
+    "个人所得税",
+    "离岸信托",
+    "税收征管"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "潘张欣",
+      "name_en": "Pan Zhangxin"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "个人所得税",
+      "name_en": "Individual Income Tax"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "离岸信托",
+      "name_en": "Offshore Trusts"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "税收征管",
+      "name_en": "Tax Enforcement"
+    }
+  ],
+  "tags_zh": [
+    "潘张欣",
+    "北京",
+    "个人所得税",
+    "离岸信托",
+    "税收征管"
+  ],
+  "tags_en": [
+    "Pan Zhangxin",
+    "Beijing",
+    "Individual Income Tax",
+    "Offshore Trusts",
+    "Tax Enforcement"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "方网站"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261223-paper_zhengjing-db5b03",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

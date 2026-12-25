@@ -1,0 +1,91 @@
+{
+  "id": "20261215-gmw-48b124",
+  "source": "gmw",
+  "source_name_zh": "光明网 时政",
+  "source_name_en": "Guangming Daily Politics",
+  "source_media_id": "guangming_daily",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://politics.gmw.cn/2026-12/15/content_39153560.htm",
+  "title_zh": "G20峰会开幕，特朗普邀请习近平主席发表讲话",
+  "title_en": "Trump Invites President Xi Jinping to Speak at G20 Summit Opening",
+  "summary_zh": "当地时间12月14日，美国总统特朗普主持二十国集团领导人第二十一次峰会时，邀请中国国家主席习近平发表讲话。特朗普称今年与习近平见面的次数创下纪录。",
+  "summary_en": "On December 14 local time, U.S. President Trump invited Chinese President Xi Jinping to speak while chairing the 21st G20 Leaders' Summit. Trump said he had met with Xi more times this year than ever before.",
+  "body_zh": "朋友圈\n美国总统特朗普当地时间14日在主持二十国集团领导人第二十一次峰会时，邀请中国国家主席习近平发表讲话。特朗普说，今年他与习近平主席见面的次数创下纪录，习近平主席是他的朋友、是“一位非常了不起的人”。（记者：马峥、乔继红；视频：杨依然、郑锦强）\n阅读剩余全文（）",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-14",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "foreign",
+  "keywords": [
+    "元首外交",
+    "二十国集团峰会",
+    "中美关系"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "特朗普",
+      "name_en": "Donald Trump"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "元首外交",
+      "name_en": "Head-of-State Diplomacy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "二十国集团峰会",
+      "name_en": "G20 Summit"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中美关系",
+      "name_en": "China-U.S. Relations"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "特朗普",
+    "元首外交",
+    "二十国集团峰会",
+    "中美关系"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Donald Trump",
+    "Head-of-State Diplomacy",
+    "G20 Summit",
+    "China-U.S. Relations"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261215-gmw-48b124",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

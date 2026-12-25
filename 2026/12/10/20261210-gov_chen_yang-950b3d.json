@@ -1,0 +1,110 @@
+{
+  "id": "20261210-gov_chen_yang-950b3d",
+  "source": "gov_chen_yang",
+  "source_name_zh": "沈阳市政府网",
+  "source_name_en": "沈阳 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chen_yang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-LN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shenyang.gov.cn/dwgk/zsjxx/202612/t20261210_5131127.html",
+  "title_zh": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+  "title_en": "CMC Chairman Xi Jinping Signs Order to Release Regulations on Military Strategic Planning",
+  "summary_zh": "中央军委主席习近平日前签署命令，发布《军队战略规划工作条例》，自2027年1月1日起施行。该条例共10章60条，是解放军和武警部队开展战略规划工作的基本依据。",
+  "summary_en": "Xi Jinping, chairman of the Central Military Commission, signed an order releasing the Regulations on Military Strategic Planning, effective Jan 1, 2027. The 10-chapter, 60-article code is the basic basis for strategic planning by the PLA and the People's Armed Police.",
+  "body_zh": "中央军委主席习近平签署命令\n发布《军队战略规划工作条例》\n新华社北京12月9日电 中央军委主席习近平日前签署命令，发布《军队战略规划工作条例》，自2027年1月1日起施行。\n《条例》坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻习近平强军思想，深入贯彻新时代军事战略方针，全面深入贯彻军委主席负责制，坚持以政治建军为引领，坚持战建备统筹，坚持需求牵引规划、规划主导资源配置，系统规范军队战略规划工作的制度安排，是解放军和武警部队开展战略规划工作的基本依据，对于提升战略管理效能，高质量推进国防和军队现代化，具有重要意义。\n《条例》共10章60条，按照军委管总、战区主战、军种主建的总原则，明确军队战略规划工作的管理体制，规范军队战略规划体系架构；着眼更好发挥规划的战略导向功能，分类规范各级战略规划编制、执行、评估的程序要求和配套制度机制；坚持在监管前提下搞建设，健全战略规划监督制度体系。《条例》的发布施行，将进一步提升军队战略规划工作法治化水平。",
+  "image_url": null,
+  "published_at": "2026-12-10T12:00:00+00:00",
+  "event_date": "2026-12-09",
+  "ingested_at": "2026-12-13T18:01:34Z",
+  "topic": "party",
+  "keywords": [
+    "军队战略规划",
+    "国防和军队现代化",
+    "军事法治"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中央军委",
+      "name_en": "Central Military Commission"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "军队战略规划",
+      "name_en": "Military Strategic Planning"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国防和军队现代化",
+      "name_en": "National Defense and Military Modernization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "军事法治",
+      "name_en": "Military Rule of Law"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "中央军委",
+    "北京",
+    "军队战略规划",
+    "国防和军队现代化",
+    "军事法治"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Central Military Commission",
+    "Beijing",
+    "Military Strategic Planning",
+    "National Defense and Military Modernization",
+    "Military Rule of Law"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "程序"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中央军委",
+        "name_en": "Central Military Commission"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261209-cpcnews-539d02",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

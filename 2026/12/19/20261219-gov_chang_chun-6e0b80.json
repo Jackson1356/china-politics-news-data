@@ -1,0 +1,119 @@
+{
+  "id": "20261219-gov_chang_chun-6e0b80",
+  "source": "gov_chang_chun",
+  "source_name_zh": "长春市政府网",
+  "source_name_en": "长春 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chang_chun",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JL",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.changchun.gov.cn/szf/zfld/swsj/zyhd/202612/t20261219_3536572.html",
+  "title_zh": "连茂君会见中国中车集团董事长孙永才",
+  "title_en": "Lian Maojun Meets CRRC Chairman Sun Yongcai",
+  "summary_zh": "12月18日，长春市委书记连茂君会见中国中车集团董事长孙永才一行，双方就深化央地合作、扩大在长投资布局及轨道交通装备产业发展交换意见。",
+  "summary_en": "On December 18, Changchun Party Secretary Lian Maojun met with Sun Yongcai, chairman of CRRC Corporation, to discuss deeper central-local cooperation, expanded investment in Changchun and rail transit equipment industry development.",
+  "body_zh": "连茂君会见中国中车集团董事长孙永才\n12月18日，市委书记连茂君会见中国中车集团有限公司党委书记、董事长孙永才一行。\n连茂君对孙永才一行表示欢迎。他说，中车长客是最早落户长春的国有企业之一，几十年来与这座城市同成长、共发展，长春与中车的合作不断走深走实。当前，长春正深入贯彻中央经济工作会议精神，以钉钉子精神狠抓改革任务落实，加快长春现代化都市圈建设，充分发挥科教人才优势，推动科技创新和产业创新深度融合，培育壮大先进制造业集群。长春轨道交通装备产业链条扎实、人才支撑有力。希望中国中车进一步加大在长投资布局力度，推动更多配套项目落地，带动产业链上下游协同发展，共建良好产业生态。长春将全力支持中国中车在长企业创新发展，为双方持续深化央地合作奠定坚实基础。\n孙永才表示，将进一步优化资源配置和产业布局，深化轨道交通装备、清洁能源装备等领域务实合作，推动更多优质资源向长春集聚，更好赋能地方发展。\n张春达参加会见。\n编 辑:",
+  "image_url": null,
+  "published_at": "2026-12-19T12:00:00+00:00",
+  "event_date": "2026-12-18",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "economy",
+  "keywords": [
+    "央地合作",
+    "轨道交通装备",
+    "先进制造业集群"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "lian-maojun",
+      "name_zh": "连茂君",
+      "name_en": "Lian Maojun"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "孙永才",
+      "name_en": "Sun Yongcai"
+    },
+    {
+      "kind": "institution",
+      "id": "CRRC",
+      "name_zh": "中国中车集团有限公司",
+      "name_en": "CRRC Corporation Limited"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL-CC",
+      "name_zh": "长春",
+      "name_en": "Changchun"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "央地合作",
+      "name_en": "Central-Local Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "轨道交通装备",
+      "name_en": "Rail Transit Equipment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "先进制造业集群",
+      "name_en": "Advanced Manufacturing Clusters"
+    }
+  ],
+  "tags_zh": [
+    "连茂君",
+    "孙永才",
+    "中国中车集团有限公司",
+    "长春",
+    "央地合作",
+    "轨道交通装备",
+    "先进制造业集群"
+  ],
+  "tags_en": [
+    "Lian Maojun",
+    "Sun Yongcai",
+    "CRRC Corporation Limited",
+    "Changchun",
+    "Central-Local Cooperation",
+    "Rail Transit Equipment",
+    "Advanced Manufacturing Clusters"
+  ],
+  "entities": {
+    "politicians": [
+      "lian-maojun",
+      {
+        "id": null,
+        "name_zh": "孙永才"
+      },
+      {
+        "id": null,
+        "name_zh": "张春达"
+      }
+    ],
+    "institutions": [
+      "CRRC"
+    ],
+    "locations": [
+      "CN-JL-CC"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261219-gov_chang_chun-6e0b80",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "20261217-gov_fu_shun-d3fd23",
+  "source": "gov_fu_shun",
+  "source_name_zh": "抚顺市政府网",
+  "source_name_en": "抚顺 Government Portal",
+  "source_media_id": "gov-cn-prefecture-fu_shun",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.fushun.gov.cn/ywdt/001005/20261217/4c8b794c-050f-4c8b-9812-ca554749b527.html",
+  "title_zh": "习近平对高校思想政治工作作出重要指示",
+  "title_en": "Xi Jinping Issues Important Instructions on Ideological and Political Work in Universities",
+  "summary_zh": "12月16日，全国高校思想政治工作会议在北京召开，会上传达习近平关于高校思想政治工作的重要指示，丁薛祥出席会议并讲话。",
+  "summary_en": "On Dec 16, a national conference on ideological and political work in universities was held in Beijing, conveying Xi Jinping's important instructions; Ding Xuexiang attended and addressed the meeting.",
+  "body_zh": "习近平对高校思想政治工作作出重要指示强调\n实施新时代立德树人工程\n努力培养合格的社会主义建设者和接班人\n丁薛祥出席全国高校思想政治工作会议并讲话\n新华社北京12月16日电 中共中央总书记、国家主席、中央军委主席习近平近日对高校思想政治工作作出重要指示指出，党的十八大以来，高校思想政治工作不断加强，取得明显成效。\n习近平强调，新征程上，要以新时代中国特色社会主义思想为指导，全面贯彻党的教育方针，实施新时代立德树人工程，坚持不懈用党的创新理论铸魂育人，守正创新推动思政课建设内涵式发展，拓展实践育人和网络育人空间和阵地，建强高校思想政治工作队伍，完善全员全过程全方位育人体制机制，努力培养合格的社会主义建设者和接班人。\n全国高校思想政治工作会议16日在京召开。会上传达了习近平重要指示。中共中央政治局常委、国务院副总理丁薛祥出席会议并讲话。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "party",
+  "keywords": [
+    "高校思想政治工作",
+    "立德树人",
+    "思政课建设"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高校思想政治工作",
+      "name_en": "Ideological and Political Work in Universities"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "立德树人",
+      "name_en": "Fostering Virtue Through Education"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "思政课建设",
+      "name_en": "Ideological and Political Courses"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "薛祥",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "北京",
+    "高校思想政治工作",
+    "立德树人",
+    "思政课建设",
+    "薛祥"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Beijing",
+    "Ideological and Political Work in Universities",
+    "Fostering Virtue Through Education",
+    "Ideological and Political Courses"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "薛祥"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261216-qiushi-2b6b7a",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_shuo_zhou",
+      "source_tier": null,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089170.htm",
+      "title_zh": "习近平对高校思想政治工作作出重要指示",
+      "published_at": "2026-12-16T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

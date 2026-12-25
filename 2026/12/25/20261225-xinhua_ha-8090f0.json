@@ -1,0 +1,110 @@
+{
+  "id": "20261225-xinhua_ha-8090f0",
+  "source": "xinhua_ha",
+  "source_name_zh": "新华网 河南",
+  "source_name_en": "Xinhua Henan",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://ha.news.cn/20261225/c077cb199c1b435dbbec879338db85e9/c.html",
+  "title_zh": "王陆进到驻马店调研强调做强县域富民产业 扎实推进共同富裕",
+  "title_en": "Wang Lujin Inspects Zhumadian, Urging Stronger County-Level Industries and Common Prosperity",
+  "summary_zh": "12月23日，河南省委副书记、代省长王陆进到驻马店市调研特色产业发展，强调要做强县域富民产业、推动城乡融合、扎实推进共同富裕。",
+  "summary_en": "On Dec 23, Henan Acting Governor Wang Lujin inspected characteristic industries in Zhumadian, urging stronger county-level industries, urban-rural integration and progress toward common prosperity.",
+  "body_zh": "12月23日，省委副书记、代省长王陆进到驻马店市调研特色产业发展等工作，强调要深入贯彻落实中央经济工作会议精神，按照省委工作部署，做强县域富民产业，推动城乡融合发展，扎实推进共同富裕。\n王陆进先后来到平舆县泰普森公司、昊昆休闲用品公司，详细了解企业发展、就业帮扶等情况，强调要把产业发展作为乡村振兴的重要基础，发挥龙头企业带动作用，推动产业链条向乡村延伸，走出产业强、就业稳、农民富的融合发展路子。在蓝翎环科公司、坝道工程医院，王陆进认真听取产品研发、中试项目运行情况介绍，强调要强化企业创新主体地位，支持企业加大研发投入、加快技术攻关，深化产学研用深度融合，打通基础研究、应用开发、成果转化的创新链条，以科技创新赋能县域经济高质量发展。",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-23",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "economy",
+  "keywords": [
+    "县域经济",
+    "乡村振兴",
+    "共同富裕",
+    "科技创新"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-lujin",
+      "name_zh": "王陆进",
+      "name_en": "Wang Lujin"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HA-ZM",
+      "name_zh": "驻马店",
+      "name_en": "Zhumadian"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "县域经济",
+      "name_en": "County-Level Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "乡村振兴",
+      "name_en": "Rural Revitalization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "共同富裕",
+      "name_en": "Common Prosperity"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技创新",
+      "name_en": "Sci-Tech Innovation"
+    }
+  ],
+  "tags_zh": [
+    "王陆进",
+    "驻马店",
+    "县域经济",
+    "乡村振兴",
+    "共同富裕",
+    "科技创新"
+  ],
+  "tags_en": [
+    "Wang Lujin",
+    "Zhumadian",
+    "County-Level Economy",
+    "Rural Revitalization",
+    "Common Prosperity",
+    "Sci-Tech Innovation"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-lujin"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HA-ZM"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261225-xinhua_ha-8090f0",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_ha",
+      "source_tier": 3,
+      "url": "http://ha.people.com.cn/n2/2026/1225/c351638-41789257.html",
+      "title_zh": "做强县域富民产业 扎实推进共同富裕",
+      "published_at": "2026-12-25T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "20261207-gov_zhan_jiang-270dca",
+  "source": "gov_zhan_jiang",
+  "source_name_zh": "湛江市政府网",
+  "source_name_en": "湛江 Government Portal",
+  "source_media_id": "gov-cn-prefecture-zhan_jiang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.zhanjiang.gov.cn/bmsd/content/post_2255273.html",
+  "title_zh": "市委外办应邀出席泰国国庆招待会",
+  "title_en": "Zhanjiang Foreign Affairs Office Director Attends Thai National Day Reception",
+  "summary_zh": "12月4日，泰国驻广州总领事馆在广州举办泰国国庆招待会，湛江市委外办主任王敦滟应邀出席，并与多国驻穗领事官员就友好交往和生态合作交换意见。",
+  "summary_en": "On Dec 4, the Thai Consulate General in Guangzhou hosted a reception for Thailand's National Day, attended by Wang Dunyan, director of the Zhanjiang Foreign Affairs Office, who discussed friendship and ecological cooperation with consular officials.",
+  "body_zh": "12月4日，泰国驻广州总领事馆在广州举办泰国国庆招待会。市委外办主任王敦滟应邀出席活动。\n市委外办主任王敦滟与泰国驻广州代总领事李伟祺（中）、汕头市委外办负责人合影\n招待会期间，王敦滟与泰国驻广州代总领事李伟祺围绕深化湛江与泰国友好交往和务实合作交换意见，介绍近年来湛江与国际友城普吉府、罗勇府、攀牙府交流进展及正大集团在湛项目发展情况，希望总领馆继续发挥桥梁纽带作用，支持推动湛江与甲米府开展友好交流，进一步拓展双方合作领域。\n活动期间，王敦滟还与意大利、印度尼西亚、马来西亚、菲律宾、尼泊尔等驻穗领事官员深入交流，介绍湛江经济社会发展情况，重点推介红树林、中华白海豚生态名片，计划依托湛江“红树林之城”名片发起红树林友城倡议，以红树林为纽带，加强与有关国家国际友城生态交流合作。\n与意大利驻穗总领事盛飞交流\n与印度尼西亚驻穗总领事苏裕交流\n向菲律宾驻穗总领事艾瑞（右）、马来西亚驻穗副总领事陈秀玲（中）介绍红树林友城倡议\n与尼泊尔驻穗总领事巴拉特·卡纳尔交流\n这一倡议得到各国总领事积极回应，他们表示保护生态环境是各国共同责任，各方应携手守护地球家园。苏裕、盛飞两位总领事还分别表示，将于近期访湛，推动印度尼西亚、意大利与湛江在更多领域开展交流合作。\n撰稿：毛 颖\n一审：邹红梅\n二审：林 丽\n三审：王 标",
+  "image_url": null,
+  "published_at": "2026-12-07T12:00:00+00:00",
+  "event_date": "2026-12-04",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "foreign",
+  "keywords": [
+    "国际友好城市交流",
+    "对外务实合作",
+    "红树林生态合作"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-GD-GZ",
+      "name_zh": "广州",
+      "name_en": "Guangzhou"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GD-ZJ",
+      "name_zh": "湛江",
+      "name_en": "Zhanjiang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国际友好城市交流",
+      "name_en": "International Sister-City Exchange"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "对外务实合作",
+      "name_en": "Practical Foreign Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "红树林生态合作",
+      "name_en": "Mangrove Ecological Cooperation"
+    },
+    {
+      "kind": "person",
+      "id": "li-wei-shandong",
+      "name_zh": "李伟",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "广州",
+    "湛江",
+    "国际友好城市交流",
+    "对外务实合作",
+    "红树林生态合作",
+    "李伟"
+  ],
+  "tags_en": [
+    "Guangzhou",
+    "Zhanjiang",
+    "International Sister-City Exchange",
+    "Practical Foreign Cooperation",
+    "Mangrove Ecological Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "li-wei-shandong"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-GZ",
+      "CN-GD-ZJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261207-gov_zhan_jiang-270dca",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

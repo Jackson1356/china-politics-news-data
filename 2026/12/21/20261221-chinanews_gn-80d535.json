@@ -1,0 +1,101 @@
+{
+  "id": "20261221-chinanews_gn-80d535",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-21/10752367.shtml",
+  "title_zh": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
+  "title_en": "Foreign Ministry on Japan's Sharp Rise in Defense Spending: International Community Should Be Highly Vigilant",
+  "summary_zh": "12月21日，外交部发言人郭嘉昆在北京例行记者会上表示，日本大幅提升防卫费并修订“安保三文件”，国际社会应高度警惕其再军事化。",
+  "summary_en": "At a regular briefing in Beijing on Dec 21, Foreign Ministry spokesperson Guo Jiakun said Japan's record defense spending increase and revision of its security documents warrant high vigilance from the international community.",
+  "body_zh": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕\n新华社北京12月21日电(记者冯歆然、伍岳)外交部发言人郭嘉昆21日在例行记者会上表示，日本防卫费已经连续14年增长，日本政府修订“安保三文件”，进一步将防卫费增幅提至战后最高水平。日本不断强化进攻性军事力量，严重背离日方承诺的“专守防卫”原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，威胁地区和平稳定。“我们注意到此举已经引发日本国内的广泛担忧和周边邻国的强烈警惕。日本现政权在强军扩武的道路上越走越远，究竟要把国家引向何方，值得日本各界深思。国际社会更应高度警惕，共同遏制日本再军事化。”(完)\n国内新闻精选：\n- 2026年12月21日 11:32:47\n- 2026年12月21日 10:37:55\n- 2026年12月20日 12:06:30\n- 2026年12月19日 19:07:44\n- 2026年12月19日 17:42:14\n- 2026年12月19日 16:49:11\n- 2026年12月19日 16:35:26\n- 2026年12月19日 16:32:54\n- 2026年12月19日 13:40:51\n- 2026年12月19日 11:55:31",
+  "image_url": null,
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "foreign",
+  "keywords": [
+    "防卫费增长",
+    "再军事化",
+    "地区和平稳定"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "防卫费增长",
+      "name_en": "Defense Spending Increase"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "再军事化",
+      "name_en": "Remilitarization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "地区和平稳定",
+      "name_en": "Regional Peace and Stability"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "北京",
+    "防卫费增长",
+    "再军事化",
+    "地区和平稳定"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "Beijing",
+    "Defense Spending Increase",
+    "Remilitarization",
+    "Regional Peace and Stability"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 3,
+  "cluster_id": "evt-20261221-chinanews_gn-80d535",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "bjnews",
+      "source_tier": 4,
+      "url": "https://www.bjnews.com.cn/detail/1797838007129673.html",
+      "title_zh": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "20261130-gov_lin_zhi-0eb9fc",
+  "source": "gov_lin_zhi",
+  "source_name_zh": "林芝市政府网",
+  "source_name_en": "林芝 Government Portal",
+  "source_media_id": "gov-cn-prefecture-lin_zhi",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.linzhi.gov.cn/linzhi/xwzx/202611/3fe5c71919f74469b6c463b1921e7654.shtml",
+  "title_zh": "中国共产党西藏自治区第十一次代表大会林芝代表团会议召开",
+  "title_en": "Nyingchi Delegation Meeting of 11th Tibet Autonomous Region Party Congress Held",
+  "summary_zh": "11月27日下午，中共西藏自治区第十一次代表大会林芝代表团会议召开，推选巴塔任团长、尹李峰任副团长、李选印任秘书长，并酝酿大会各项建议名单。",
+  "summary_en": "On Nov 27, the Nyingchi delegation to the 11th Tibet Autonomous Region Party Congress met, naming Bata as head, Yin Lifeng as deputy head and Li Xuanyin as secretary-general, and reviewing proposed lists.",
+  "body_zh": "11月27日下午，中国共产党西藏自治区第十一次代表大会林芝代表团会议召开，推选巴塔任林芝市代表团团长，尹李峰任副团长，李选印任秘书长。\n会上，传达学习了《中共中央纪委机关 中共中央组织部 国家监察委员会关于严肃换届纪律 加强换届风气监督的通知》精神和胡昌升同志在各代表团召集人会议上的讲话精神。酝酿《中国共产党西藏自治区第十一次代表大会特邀代表建议名单》《中国共产党西藏自治区第十一次代表大会主席团组成人员建议名单》《中国共产党西藏自治区第十一次代表大会秘书长建议名单》《中国共产党西藏自治区第十一次代表大会代表资格审查委员会组成人员建议名单》《中国共产党西藏自治区第十一次代表大会议程（草案）》。",
+  "image_url": null,
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "event_date": "2026-11-27",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "party",
+  "keywords": [
+    "党代会",
+    "换届纪律",
+    "换届风气监督"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-XZ-NY",
+      "name_zh": "林芝",
+      "name_en": "Nyingchi"
+    },
+    {
+      "kind": "location",
+      "id": "CN-XZ",
+      "name_zh": "西藏",
+      "name_en": "Tibet"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会",
+      "name_en": "Party Congress"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "换届纪律",
+      "name_en": "Term-change Discipline"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "换届风气监督",
+      "name_en": "Oversight of Term-change Conduct"
+    },
+    {
+      "kind": "person",
+      "id": "hu-changsheng",
+      "name_zh": "胡昌升",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "林芝",
+    "西藏",
+    "党代会",
+    "换届纪律",
+    "换届风气监督",
+    "胡昌升"
+  ],
+  "tags_en": [
+    "Nyingchi",
+    "Tibet",
+    "Party Congress",
+    "Term-change Discipline",
+    "Oversight of Term-change Conduct"
+  ],
+  "entities": {
+    "politicians": [
+      "hu-changsheng"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-XZ-NY",
+      "CN-XZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261130-gov_lin_zhi-0eb9fc",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

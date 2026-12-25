@@ -1,0 +1,93 @@
+{
+  "id": "20261225-xinhua_sd-433763",
+  "source": "xinhua_sd",
+  "source_name_zh": "新华网 山东",
+  "source_name_en": "Xinhua Shandong",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://sd.news.cn/20261225/ab140c2331e6441fb6d9c90f8912c3b2/c.html",
+  "title_zh": "全省老龄工作会议在济南召开",
+  "title_en": "Provincial Aging Work Conference Held in Jinan",
+  "summary_zh": "12月24日，山东省全省老龄工作会议在济南召开，省长周乃翔出席并讲话，部署社会保障、养老服务与银发经济发展。",
+  "summary_en": "On Dec 24, Shandong's provincial conference on aging work convened in Jinan, where省长 Zhou Naixiang spoke, stressing social security, elderly care services and the silver economy.",
+  "body_zh": "今天（24日），全省老龄工作会议在济南召开。省委副书记、省长周乃翔出席会议并讲话。\n周乃翔指出，老龄工作事关经济社会发展大局，事关群众切身利益。各级各有关方面要深入学习贯彻习近平总书记关于老龄工作的重要论述，认真落实全国老龄工作会议部署，按照省委要求，深入实施积极应对人口老龄化国家战略，坚持政府、市场、社会、家庭协同发力，持续完善社会保障、养老服务、健康服务、社会参与体系，推动老龄事业高质量发展。\n周乃翔强调，要健全老年人社会保障制度体系，加强基本生活、基本医疗、基本照护保障，增强均衡性、可及性。要优化养老服务供给，着力建设城乡三级养老服务网络，加快补齐农村养老服务短板，强化家庭养老支持。要深入实施老年健康促进行动，提高疾病综合诊疗水平，深化医养结合。要支持老年人参与社会发展，扎实推进“银龄行动”，丰富老年人精神文化生活。要大力发展银发经济，创新推出更多适老化产品，加快培育“养老+”新业态，积极促进银发消费。要抓好老年友好社会建设，打造适老宜居环境，厚植尊老敬老社会风尚，维护老年人合法权益，守牢涉老机构安全底线。要加强组织领导，夯实基层基础，为老龄事业高质量发展提供坚强保障。\n副省长王桂英主持会议。",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "welfare",
+  "keywords": [
+    "人口老龄化",
+    "养老服务",
+    "银发经济"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhou-naixiang",
+      "name_zh": "周乃翔",
+      "name_en": "Zhou Naixiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-JN",
+      "name_zh": "济南",
+      "name_en": "Jinan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人口老龄化",
+      "name_en": "Population Aging"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "养老服务",
+      "name_en": "Elderly Care Services"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "银发经济",
+      "name_en": "Silver Economy"
+    }
+  ],
+  "tags_zh": [
+    "周乃翔",
+    "济南",
+    "人口老龄化",
+    "养老服务",
+    "银发经济"
+  ],
+  "tags_en": [
+    "Zhou Naixiang",
+    "Jinan",
+    "Population Aging",
+    "Elderly Care Services",
+    "Silver Economy"
+  ],
+  "entities": {
+    "politicians": [
+      "zhou-naixiang"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-JN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261225-xinhua_sd-433763",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

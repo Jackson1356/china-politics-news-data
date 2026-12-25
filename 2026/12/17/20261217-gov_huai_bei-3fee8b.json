@@ -1,0 +1,99 @@
+{
+  "id": "20261217-gov_huai_bei-3fee8b",
+  "source": "gov_huai_bei",
+  "source_name_zh": "淮北市政府网",
+  "source_name_en": "淮北 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_bei",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-AH",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaibei.gov.cn/xwzx/tpxw/65258454.html",
+  "title_zh": "淮北市政府与徐州市政府交流座谈会在徐州召开",
+  "title_en": "Huaibei and Xuzhou Municipal Governments Hold Exchange Symposium in Xuzhou",
+  "summary_zh": "12月17日上午，淮北市政府与徐州市政府交流座谈会在徐州召开，两市市长出席，推动徐淮结对合作再上新台阶。",
+  "summary_en": "On the morning of December 17, the Huaibei and Xuzhou municipal governments held a symposium in Xuzhou, with both mayors attending to advance paired cooperation between the two cities.",
+  "body_zh": "淮北市政府与徐州市政府交流座谈会召开\n12月17日上午，淮北市政府与徐州市政府交流座谈会在徐州市召开，双方畅叙友情、深化合作，扎实推动徐淮结对合作再上新台阶。徐州市委副书记、市长沈峻峰，市委常委、常务副市长薛强，市政府秘书长汪国强；淮北市委副书记、市长黄韡，副市长杨春杰，市政府秘书长郭海磊出席会议。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "economy",
+  "keywords": [
+    "徐淮结对合作",
+    "区域协同发展"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-JS-XZ",
+      "name_zh": "徐州",
+      "name_en": "Xuzhou"
+    },
+    {
+      "kind": "location",
+      "id": "CN-AH-HB",
+      "name_zh": "淮北",
+      "name_en": "Huaibei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "徐淮结对合作",
+      "name_en": "Xuzhou-Huaibei Paired Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "区域协同发展",
+      "name_en": "Regional Coordinated Development"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "徐州市",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "徐州",
+    "淮北",
+    "徐淮结对合作",
+    "区域协同发展",
+    "徐州市"
+  ],
+  "tags_en": [
+    "Xuzhou",
+    "Huaibei",
+    "Xuzhou-Huaibei Paired Cooperation",
+    "Regional Coordinated Development"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "郭海磊"
+      },
+      {
+        "id": null,
+        "name_zh": "徐州市"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-XZ",
+      "CN-AH-HB"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261217-gov_huai_bei-3fee8b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

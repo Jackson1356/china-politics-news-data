@@ -1,0 +1,120 @@
+{
+  "id": "20261219-chinanews_gn-009903",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-19/10751568.shtml",
+  "title_zh": "习近平同G20与会多国领导人友好交流",
+  "title_en": "Xi Jinping Holds Friendly Exchanges with Multiple Leaders at G20 Summit",
+  "summary_zh": "12月13日至16日，国家主席习近平赴美国迈阿密出席二十国集团领导人第二十一次峰会，与会期间同多国领导人就双边关系和国际地区问题深入交流。",
+  "summary_en": "From December 13 to 16, President Xi Jinping attended the 21st G20 Leaders' Summit in Miami, the United States, holding extensive exchanges with multiple leaders on bilateral ties and international and regional issues.",
+  "body_zh": "独家视频丨习近平同G20与会多国领导人友好交流\n12月13日至16日，国家主席习近平赴美国迈阿密出席二十国集团(G20)领导人第二十一次峰会。\n与会期间，习近平主席同多国领导人广泛接触，就双边关系友好交流，就国际地区问题深入沟通，深化了友谊、增进了信任，收获了共识、推动了合作。\n国内新闻精选：\n- 2026年12月19日 16:35:26\n- 2026年12月19日 16:32:54\n- 2026年12月19日 13:40:51\n- 2026年12月19日 11:55:31\n- 2026年12月19日 09:38:22\n- 2026年12月18日 18:40:14\n- 2026年12月18日 16:46:27\n- 2026年12月18日 16:04:58\n- 2026年12月18日 15:49:55\n- 2026年12月18日 14:40:39",
+  "image_url": null,
+  "published_at": "2026-12-19T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "foreign",
+  "keywords": [
+    "二十国集团峰会",
+    "双边关系",
+    "国际合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "美国迈阿密",
+      "name_en": "Miami, United States"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "二十国集团峰会",
+      "name_en": "G20 Summit"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "双边关系",
+      "name_en": "Bilateral Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国际合作",
+      "name_en": "International Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "美国迈阿密",
+    "二十国集团峰会",
+    "双边关系",
+    "国际合作"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Miami, United States",
+    "G20 Summit",
+    "Bilateral Relations",
+    "International Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261219-chinanews_gn-009903",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "qingdaonews",
+      "source_tier": 4,
+      "url": "https://news.qingdaonews.com/zonghe/2026-12/19/content_23773033.htm",
+      "title_zh": "独家视频丨习近平同G20与会多国领导人友好交流",
+      "published_at": "2026-12-19T12:00:00+00:00"
+    },
+    {
+      "source": "local_sha_men_ri_bao_cn_fj",
+      "source_tier": 4,
+      "url": "https://news.xmnn.cn/gnxw/202612/t20261219_468943.html",
+      "title_zh": "视频丨习近平同G20与会多国领导人友好交流 _新闻频道_厦门网",
+      "published_at": "2026-12-19T12:00:00+00:00"
+    },
+    {
+      "source": "local_chang_cheng_wang_cn_he",
+      "source_tier": 3,
+      "url": "https://news.hebccw.cn/system/2026/12/19/102257268.shtml",
+      "title_zh": "独家视频丨习近平同G20与会多国领导人友好交流_新闻频道_长城网",
+      "published_at": "2026-12-19T12:00:00+00:00"
+    },
+    {
+      "source": "local_zhong_guo_ji_lin_wang_cn_jl",
+      "source_tier": 3,
+      "url": "https://news.cnjiwang.com/gnyw/202612/4109277.html",
+      "title_zh": "独家视频丨习近平同G20与会多国领导人友好交流",
+      "published_at": "2026-12-19T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

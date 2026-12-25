@@ -1,0 +1,74 @@
+{
+  "id": "20261217-gov_bao_shan-51a4e4",
+  "source": "gov_bao_shan",
+  "source_name_zh": "保山市政府网",
+  "source_name_en": "保山 Government Portal",
+  "source_media_id": "gov-cn-prefecture-bao_shan",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-YN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.baoshan.gov.cn/info/1076/10428624.htm",
+  "title_zh": "中国人民银行保山市分行关于2027年贺岁普通纪念币和2027年贺岁纪念钞发行的公告",
+  "title_en": "PBOC Baoshan Branch Announces Issuance Arrangements for 2027 Lunar New Year Commemorative Coin and Banknote",
+  "summary_zh": "中国人民银行保山市分行公告，2027年贺岁纪念币和纪念钞将于2027年1月5日发行，由中国农业银行、建设银行保山分行承担，12月22日起线上预约，保山市各发行4万枚（张）。",
+  "summary_en": "The PBOC Baoshan Branch said the 2027 Lunar New Year commemorative coin and banknote will be issued on January 5, 2027, with online reservations from December 22 and 40,000 units each for Baoshan.",
+  "body_zh": "中国人民银行于2027年1月5日发行2027年贺岁普通纪念币和2027年贺岁纪念钞（以下简称2027年贺岁币、2027年贺岁钞），根据《中国人民银行货币金银局关于做好2027年贺岁普通纪念币和2027年贺岁纪念钞预约兑换工作的通知》（银货金〔2026〕79号）和人民银行云南省分行的相关工作安排，现就保山市2027年贺岁币、2027年贺岁钞预约兑换有关事项向社会公告如下：\n一、预约方式\n2027年贺岁币、2027年贺岁钞预约兑换发行工作由中国农业银行保山分行、中国建设银行保山分行共同承担。为更好地满足公众需求，公开透明地组织发行工作，将采取线上预约方式发行。欢迎广大市民通过中国建设银行保山分行、中国农业银行保山分行网上银行、手机银行、营业网点自助终端进行预约。\n二、预约兑换数量\n保山市发行2027年贺岁币40000枚（其中：中国建设银行保山分行20000枚，中国农业银行保山分行20000枚）、2027年贺岁钞40000张（其中：中国建设银行保山分行20000张，中国农业银行保山分行20000张），预约兑换网点和每个网点的可预约数量详见承办银行公告。\n三、时间安排\n2027年贺岁币预约期：2026年12月22日22时至12月23日24时;\n2027年贺岁钞预约期：2026年12月22日22时30分至12月23日24时;\n核实期:2026年12月26日至12月28日;\n集兑换期:2027年1月5日至1月11日。\n四、限额及身份证件要求\n2027年贺岁币、贺岁钞预约兑换限额为每人10 枚/张。用于预约、兑换、核实的有效身份证件必须为第二代居民身份证原件。因证件遗失等无法出具第二代居民身份证原件的,本人可使用临时居民身份证现场办理。代他人办理的,须提供代办人和被代办人的有效第二代居民身份原件,且被代办人数不超过2人，原则上不能出现整盒原封兑换情况。\n中国人民银行保山市分行",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2027-01-05",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "economy",
+  "keywords": [
+    "纪念币发行",
+    "预约兑换"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-YN-BS",
+      "name_zh": "保山",
+      "name_en": "Baoshan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪念币发行",
+      "name_en": "Commemorative Currency Issuance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "预约兑换",
+      "name_en": "Reservation and Exchange"
+    }
+  ],
+  "tags_zh": [
+    "保山",
+    "纪念币发行",
+    "预约兑换"
+  ],
+  "tags_en": [
+    "Baoshan",
+    "Commemorative Currency Issuance",
+    "Reservation and Exchange"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-YN-BS"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 1,
+  "cluster_id": "evt-20261217-gov_bao_shan-51a4e4",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

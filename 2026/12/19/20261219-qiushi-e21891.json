@@ -1,0 +1,83 @@
+{
+  "id": "20261219-qiushi-e21891",
+  "source": "qiushi",
+  "source_name_zh": "求是网",
+  "source_name_en": "Qiushi Theory",
+  "source_media_id": "qiushi",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://www.qstheory.cn/20261219/b434d97eb0504cbf8b6e50e24eb017db/c.html",
+  "title_zh": "我国成功发射遥感五十号05星",
+  "title_en": "China Successfully Launches Yaogan-50-05 Satellite",
+  "summary_zh": "12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星送入预定轨道，发射任务取得圆满成功。",
+  "summary_en": "At 01:12 on December 19, China successfully launched the Yaogan-50-05 satellite from the Taiyuan Satellite Launch Center using a Long March 6A rocket, placing it into its planned orbit.",
+  "body_zh": "新华社太原12月19日电（李国利、李宸）12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。\n遥感五十号05星主要用于国土普查、农作物估产和防灾减灾等领域。\n这次任务是长征系列运载火箭的第687次飞行。\n网站编辑 -\n高淑雅\n张盼 审核 - 于波",
+  "image_url": null,
+  "published_at": "2026-12-19T12:00:00+00:00",
+  "event_date": "2026-12-19",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "industry",
+  "keywords": [
+    "航天发射",
+    "遥感卫星",
+    "防灾减灾"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-SX-TY",
+      "name_zh": "太原",
+      "name_en": "Taiyuan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "航天发射",
+      "name_en": "Space Launch"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "遥感卫星",
+      "name_en": "Remote Sensing Satellite"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "防灾减灾",
+      "name_en": "Disaster Prevention and Mitigation"
+    }
+  ],
+  "tags_zh": [
+    "太原",
+    "航天发射",
+    "遥感卫星",
+    "防灾减灾"
+  ],
+  "tags_en": [
+    "Taiyuan",
+    "Space Launch",
+    "Remote Sensing Satellite",
+    "Disaster Prevention and Mitigation"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-SX-TY"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261219-qiushi-e21891",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

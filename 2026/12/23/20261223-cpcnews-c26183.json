@@ -1,0 +1,134 @@
+{
+  "id": "20261223-cpcnews-c26183",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1223/c64094-40856693.html",
+  "title_zh": "李强将出席澜沧江－湄公河合作第五次领导人会议",
+  "title_en": "Li Qiang to Attend 5th Lancang-Mekong Cooperation Leaders' Meeting",
+  "summary_zh": "外交部12月23日宣布，澜沧江－湄公河合作第五次领导人会议将于12月27日至29日在广西桂林举行，国务院总理李强与泰国总理阿努廷共同主持。",
+  "summary_en": "China's Foreign Ministry announced on Dec 23 that the 5th Lancang-Mekong Cooperation leaders' meeting will be held Dec 27-29 in Guilin, Guangxi, co-chaired by Premier Li Qiang and Thai PM Anutin.",
+  "body_zh": "新华社北京12月23日电 外交部发言人12月23日宣布：澜沧江－湄公河合作第五次领导人会议将于12月27日至29日在广西桂林举行。国务院总理李强和泰国总理阿努廷将共同主持会议，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴将应邀与会。",
+  "image_url": null,
+  "published_at": "2026-12-23T12:00:00+00:00",
+  "event_date": "2026-12-23",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "foreign",
+  "keywords": [
+    "澜沧江－湄公河合作",
+    "周边外交",
+    "区域合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "li-qiang",
+      "name_zh": "李强",
+      "name_en": "Li Qiang"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GX",
+      "name_zh": "广西",
+      "name_en": ""
+    },
+    {
+      "kind": "location",
+      "id": "CN-GX-GL",
+      "name_zh": "桂林",
+      "name_en": ""
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "澜沧江－湄公河合作",
+      "name_en": "Lancang-Mekong Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "周边外交",
+      "name_en": "Neighborhood Diplomacy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "区域合作",
+      "name_en": "Regional Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "李强",
+    "外交部",
+    "国务院",
+    "广西",
+    "桂林",
+    "澜沧江－湄公河合作",
+    "周边外交",
+    "区域合作"
+  ],
+  "tags_en": [
+    "Li Qiang",
+    "Ministry of Foreign Affairs",
+    "State Council",
+    "Lancang-Mekong Cooperation",
+    "Neighborhood Diplomacy",
+    "Regional Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "li-qiang"
+    ],
+    "institutions": [
+      "MFA",
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-GX",
+      "CN-GX-GL"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261223-cpcnews-c26183",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "xinhua_leaders",
+      "source_tier": 1,
+      "url": "https://www.news.cn/politics/leaders/20261223/bd4a9af89edc42d0a5d75aaf9160cbfe/c.html",
+      "title_zh": "李强将出席澜沧江－湄公河合作第五次领导人会议",
+      "published_at": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089564.htm",
+      "title_zh": "李强将出席澜沧江－湄公河合作第五次领导人会议",
+      "published_at": "2026-12-23T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

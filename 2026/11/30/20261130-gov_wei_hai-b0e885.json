@@ -1,0 +1,130 @@
+{
+  "id": "20261130-gov_wei_hai-b0e885",
+  "source": "gov_wei_hai",
+  "source_name_zh": "威海市政府网",
+  "source_name_en": "威海 Government Portal",
+  "source_media_id": "gov-cn-prefecture-wei_hai",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.weihai.gov.cn/art/2026/11/30/art_58817_6775651.html",
+  "title_zh": "张海波会见国家电力投资集团客人",
+  "title_en": "Zhang Haibo Meets with Delegation from State Power Investment Corporation",
+  "summary_zh": "2026年11月29日，威海市委书记张海波会见国家电力投资集团副总经理陈海斌一行，双方就深化新能源产业合作、加大在威海投资进行交流。",
+  "summary_en": "On Nov 29, 2026, Weihai Party Secretary Zhang Haibo met with Chen Haibin, vice president of State Power Investment Corporation, to discuss deeper cooperation in the new energy industry and increased investment in Weihai.",
+  "body_zh": "时间：\n点击次数：\n威海新闻网讯 11月29日，市委书记张海波会见国家电力投资集团有限公司党组成员、副总经理陈海斌一行，市领导李建、于宁、张善东参加。\n全媒体新闻中心记者孙大伟/摄\n张海波对客人的到来表示欢迎，对国家电力投资集团为威海经济社会发展作出的贡献表示感谢。他说，威海新能源产业优势突出，与国家电力投资集团的发展方向高度契合。期待双方依托现有基础，进一步深化对接合作，促进新能源产业可持续发展。威海市将持续优化营商环境，全力以赴支持企业在威发展。\n陈海斌表示，威海资源禀赋独特，营商环境优良，新能源产业发展潜力巨大，下步将发挥企业优势，高标准推进在建项目建设，持续加大在威投资力度，积极服务地方发展。（全媒体新闻中心记者 匙亮）",
+  "image_url": null,
+  "published_at": "2026-11-30T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "economy",
+  "keywords": [
+    "新能源产业",
+    "营商环境",
+    "投资合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhang-haibo",
+      "name_zh": "张海波",
+      "name_en": "Zhang Haibo"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-WH",
+      "name_zh": "威海",
+      "name_en": "Weihai"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源产业",
+      "name_en": "New Energy Industry"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "营商环境",
+      "name_en": "Business Environment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "投资合作",
+      "name_en": "Investment Cooperation"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "陈海斌",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "张海波",
+    "威海",
+    "新能源产业",
+    "营商环境",
+    "投资合作",
+    "陈海斌"
+  ],
+  "tags_en": [
+    "Zhang Haibo",
+    "Weihai",
+    "New Energy Industry",
+    "Business Environment",
+    "Investment Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "zhang-haibo",
+      {
+        "id": null,
+        "name_zh": "陈海斌"
+      },
+      {
+        "id": null,
+        "name_zh": "张善东"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-WH"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261130-gov_wei_hai-b0e885",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_wei_hai",
+      "source_tier": 4,
+      "url": "https://www.weihai.gov.cn/art/2026/11/30/art_58817_6776347.html",
+      "title_zh": "张海波会见中国华能集团客人",
+      "published_at": "2026-11-30T12:00:00+00:00"
+    },
+    {
+      "source": "gov_wei_hai",
+      "source_tier": 4,
+      "url": "https://www.weihai.gov.cn/art/2026/11/30/art_58817_6776448.html",
+      "title_zh": "张海波会见新能源重点企业负责人",
+      "published_at": "2026-11-30T12:00:00+00:00"
+    },
+    {
+      "source": "gov_wei_hai",
+      "source_tier": 4,
+      "url": "https://www.weihai.gov.cn/art/2026/11/30/art_60663_6777047.html",
+      "title_zh": "张海波会见中国华能集团客人",
+      "published_at": "2026-11-30T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

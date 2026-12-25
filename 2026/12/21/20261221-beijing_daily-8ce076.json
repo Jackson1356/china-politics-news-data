@@ -1,0 +1,88 @@
+{
+  "id": "20261221-beijing_daily-8ce076",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/21/12075538.shtml",
+  "title_zh": "马来西亚国民阵线宣布不再支持团结政府，外交部回应",
+  "title_en": "Malaysia's Barisan Nasional Withdraws Support for Unity Government; China's Foreign Ministry Responds",
+  "summary_zh": "12月21日，外交部发言人郭嘉昆在例行记者会上就马来西亚国民阵线宣布不再支持团结政府一事表示，这是马方内政，中方期待马来西亚继续保持发展、稳定。",
+  "summary_en": "On December 21, Foreign Ministry spokesperson Guo Jiakun said Malaysia's Barisan Nasional withdrawing support for the unity government is Malaysia's internal affair, adding that China hopes Malaysia will maintain development and stability.",
+  "body_zh": "12月21日，外交部发言人郭嘉昆主持例行记者会。\n路透社记者提问，马来西亚国民阵线（国阵）21日发表声明，宣布不再支持现任团结政府，所有来自国阵的部长和副部长决定辞职，这可能会导致提前大选。中国是马来西亚最大的贸易伙伴，请问中方是否担心马来西亚的政治不确定性可能会影响双边贸易？以及中方对此有何回应？中方是否担心马来西亚进一步的政治不稳定？\n郭嘉昆表示，这是马来西亚的内政。我们相信马方有能力处理好本国内部事务。作为友好邻邦，中方期待马来西亚将继续保持发展、稳定。\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "foreign",
+  "keywords": [
+    "中马关系",
+    "不干涉内政",
+    "双边贸易"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中马关系",
+      "name_en": "China-Malaysia Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "不干涉内政",
+      "name_en": "Non-interference in Internal Affairs"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "双边贸易",
+      "name_en": "Bilateral Trade"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "中马关系",
+    "不干涉内政",
+    "双边贸易"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "China-Malaysia Relations",
+    "Non-interference in Internal Affairs",
+    "Bilateral Trade"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "郭嘉昆"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261221-beijing_daily-8ce076",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "20261224-gov_tong_hua-9cdc2a",
+  "source": "gov_tong_hua",
+  "source_name_zh": "通化市政府网",
+  "source_name_en": "通化 Government Portal",
+  "source_media_id": "gov-cn-prefecture-tong_hua",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.tonghua.gov.cn/zwgk/ldhd/sj/202612/t20261224_793021.html",
+  "title_zh": "中共通化市第八届委员会第十三次全体会议召开",
+  "title_en": "13th Plenary Session of the 8th Tonghua Municipal Party Committee Held",
+  "summary_zh": "12月23日，中共通化市第八届委员会第十三次全体会议召开，市委书记李岩讲话，会议审议通过提交市第九次党代会的两份工作报告及新一届市委、市纪委委员候选人预备人选建议名单。",
+  "summary_en": "On Dec 23, the 13th plenary session of the 8th Tonghua Municipal Party Committee was held, with Party Secretary Li Yan speaking. It approved two work reports for the city's 9th Party congress and candidate lists for the new municipal Party committee and discipline commission.",
+  "body_zh": "12月23日，中国共产党通化市第八届委员会第十三次全体会议召开。\n市委常委会主持会议。市委书记李岩讲话。\n市委常委常忠诚、董雅致、尚忠诚、魏增福、高明、刘伟杰、孙波、吴红亮、何铁彦出席会议。\n出席会议的市委委员32人。不是市委委员、市委候补委员的市级领导，市纪委委员、有关方面负责同志列席会议。\n全会审议通过了《中国共产党通化市第八届委员会向中国共产党通化市第九次代表大会的报告》《中国共产党通化市第八届纪律检查委员会向中国共产党通化市第九次代表大会的工作报告》；酝酿通过了《中国共产党通化市第九届委员会委员、候补委员和第九届纪律检查委员会委员候选人预备人选建议名单》。\n全会指出，即将召开的市第九次党代会，是在庆祝中国共产党成立105周年、实现“十五五”良好开局的关键时刻召开的一次十分重要的大会，是全市政治生活中的一件大事，对于激励动员全市上下牢记殷殷嘱托、勇担时代使命，奋力谱写中国式现代化通化全面振兴新篇章，具有十分重要的意义。\n全会强调，全市各级党组织和广大党员干部要强化思想认识、提高政治站位，以高度的政治责任感和历史使命感，严谨细致做好大会各项筹备工作，共同努力把市第九次党代会开成一次高举旗帜、鼓舞干劲、团结奋进、风清气正的大会。（栾鸿飞）",
+  "image_url": null,
+  "published_at": "2026-12-24T12:00:00+00:00",
+  "event_date": "2026-12-23",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "party",
+  "keywords": [
+    "市委全会",
+    "党代会筹备",
+    "换届人事酝酿"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-JL-TH",
+      "name_zh": "通化",
+      "name_en": "Tonghua"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "市委全会",
+      "name_en": "Municipal Party Committee Plenary Session"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会筹备",
+      "name_en": "Party Congress Preparations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "换届人事酝酿",
+      "name_en": "Leadership Transition Personnel Consultation"
+    },
+    {
+      "kind": "person",
+      "id": "liu-wei-transport",
+      "name_zh": "刘伟",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "通化",
+    "市委全会",
+    "党代会筹备",
+    "换届人事酝酿",
+    "刘伟"
+  ],
+  "tags_en": [
+    "Tonghua",
+    "Municipal Party Committee Plenary Session",
+    "Party Congress Preparations",
+    "Leadership Transition Personnel Consultation"
+  ],
+  "entities": {
+    "politicians": [
+      "liu-wei-transport"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JL-TH"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261224-gov_tong_hua-9cdc2a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_tong_hua",
+      "source_tier": 4,
+      "url": "http://www.tonghua.gov.cn/zwgk/ldhd/sz/202612/t20261225_793162.html",
+      "title_zh": "通化市人民政府",
+      "published_at": "2026-12-25T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

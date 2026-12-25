@@ -1,0 +1,113 @@
+{
+  "id": "20261215-peoples_ha-f99c9f",
+  "source": "peoples_ha",
+  "source_name_zh": "人民网 河南",
+  "source_name_en": "People's Daily Henan",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://ha.people.com.cn/n2/2026/1215/c351638-41779014.html",
+  "title_zh": "新版消防产品CCC认证实施规则发布",
+  "title_en": "New CCC Certification Implementation Rules for Fire Protection Products Released",
+  "summary_zh": "国家市场监督管理总局（国家认监委）近日发布新版消防产品强制性产品认证实施规则，将原3份规则整合为1份，统一全品类管理，试行期2年。",
+  "summary_en": "China's market regulator released new CCC certification implementation rules for fire protection products, merging three prior rules into one unified framework with a two-year trial period.",
+  "body_zh": "新版消防产品CCC认证实施规则发布\n本报北京12月14日电（记者孔德晨）近日，国家市场监督管理总局（国家认监委）发布《强制性产品认证实施规则 消防产品（试行）》（以下简称“新版规则”），以更细要求、更严举措规范认证实施，从源头筑牢消防产品质量安全底线。\n新版规则坚持问题导向和目标导向，对消防产品认证制度进行系统性重构：将原火灾报警产品、灭火器、避难逃生产品3份规则整合为1份，采用“总规则+产品附件”体例，覆盖火灾探测报警、可燃气体探测报警、灭火器、消防应急照明和疏散指示系统、逃生、自救呼吸器等产品，统一实行“型式试验+初始工厂检查+获证后监督”认证模式，实现消防产品全品类统一管理。\n新版规则对新旧规则过渡和存量证书转换安排予以明确，试行期2年。",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "economy",
+  "keywords": [
+    "强制性产品认证",
+    "消防产品质量安全",
+    "质量监管"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "SAMR",
+      "name_zh": "国家市场监督管理总局",
+      "name_en": "State Administration for Market Regulation"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "强制性产品认证",
+      "name_en": "Compulsory Product Certification"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "消防产品质量安全",
+      "name_en": "Fire Protection Product Quality and Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "质量监管",
+      "name_en": "Quality Supervision"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "施规则",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "国家市场监督管理总局",
+    "北京",
+    "强制性产品认证",
+    "消防产品质量安全",
+    "质量监管",
+    "施规则"
+  ],
+  "tags_en": [
+    "State Administration for Market Regulation",
+    "Beijing",
+    "Compulsory Product Certification",
+    "Fire Protection Product Quality and Safety",
+    "Quality Supervision"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "施规则"
+      }
+    ],
+    "institutions": [
+      "SAMR"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261215-peoples_ha-f99c9f",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_yn",
+      "source_tier": 3,
+      "url": "http://yn.people.com.cn/n2/2026/1215/c378440-41779092.html",
+      "title_zh": "新版消防产品CCC认证实施规则发布",
+      "published_at": "2026-12-15T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

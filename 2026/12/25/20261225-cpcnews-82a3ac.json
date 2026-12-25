@@ -1,0 +1,113 @@
+{
+  "id": "20261225-cpcnews-82a3ac",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1225/c64094-40857685.html",
+  "title_zh": "韩正会见沙特国王特使、国防大臣哈立德",
+  "title_en": "Han Zheng Meets Saudi King's Special Envoy and Defense Minister Khalid",
+  "summary_zh": "12月24日，国家副主席韩正在北京会见沙特国王特使、国防大臣哈立德，双方就深化中沙全面战略伙伴关系交换意见。",
+  "summary_en": "On December 24, Vice President Han Zheng met in Beijing with Saudi King's special envoy and Defense Minister Khalid to discuss deepening the China-Saudi comprehensive strategic partnership.",
+  "body_zh": "新华社北京12月24日电 国家副主席韩正24日在北京会见沙特国王特使、国防大臣哈立德。\n韩正转达习近平主席对萨勒曼国王和穆罕默德王储兼首相的亲切问候。韩正表示，在两国最高领导人战略引领下，中沙全面战略伙伴关系稳步发展。今年以来，习近平主席同沙方领导人保持沟通，充分体现了两国领导人之间的互信和友谊。中方愿同沙方持续增进战略互信，深化务实合作，密切多边协作，推动中沙关系不断向前发展。\n哈立德转达萨勒曼国王和穆罕默德王储兼首相对习近平主席的诚挚问候，表示沙中关系近年取得长足发展。沙方愿坚定不移推进沙中合作，进一步提升两国关系水平，服务两国人民福祉和利益，共同维护地区和平稳定。\n《 人民日报 》（ 2026年12月25日 01 版）",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "foreign",
+  "keywords": [
+    "中沙关系",
+    "战略互信",
+    "务实合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "han-zheng",
+      "name_zh": "韩正",
+      "name_en": "Han Zheng"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "哈立德",
+      "name_en": "Khalid"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中沙关系",
+      "name_en": "China-Saudi Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略互信",
+      "name_en": "Strategic Mutual Trust"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "务实合作",
+      "name_en": "Practical Cooperation"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "韩正",
+    "哈立德",
+    "北京",
+    "中沙关系",
+    "战略互信",
+    "务实合作",
+    "习近平"
+  ],
+  "tags_en": [
+    "Han Zheng",
+    "Khalid",
+    "Beijing",
+    "China-Saudi Relations",
+    "Strategic Mutual Trust",
+    "Practical Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "han-zheng",
+      {
+        "id": null,
+        "name_zh": "哈立德"
+      },
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261225-cpcnews-82a3ac",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

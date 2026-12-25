@@ -1,0 +1,101 @@
+{
+  "id": "20261221-peoples_qh-161b8b",
+  "source": "peoples_qh",
+  "source_name_zh": "人民网 青海",
+  "source_name_en": "People's Daily Qinghai",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://qh.people.com.cn/n2/2026/1221/c181467-41784762.html",
+  "title_zh": "海西新能源基地装机突破3000万千瓦",
+  "title_en": "Haixi New Energy Base Installed Capacity Exceeds 30 Million Kilowatts",
+  "summary_zh": "12月18日，青海海西新能源基地随大唐清晏风电场等项目并网发电，装机规模突破3000万千瓦，达到3016.8万千瓦。",
+  "summary_en": "On Dec 18, projects including Datang's Qingyan wind farm were grid-connected, pushing the Haixi new energy base in Qinghai past 30 million kW to 30.168 million kW.",
+  "body_zh": "海西新能源基地装机突破3000万千瓦\n12月18日，随着大唐新能源公司55万千瓦清晏风电场等项目并网发电，位于青海省海西蒙古族藏族自治州的海西新能源基地装机规模突破3000万千瓦，达到3016.8万千瓦。作为国家首批大型风电光伏基地之一，青海海西新能源基地的风电、光伏总装机规模迈上新台阶，为青海打造国家清洁能源产业高地、加快建设新型电力系统提供有力支撑。\n海西新能源基地地处柴达木盆地沙漠戈壁区域，是支撑国家“沙戈荒”新能源外送的重点基地，是全国第二条跨省跨经营区特高压通道青桂直流的配套电源支撑地，也是青海海南、海西两大千万千瓦级清洁能源基地之一。当前，该基地新能源装机中，光伏1666.5万千瓦、风电1047.5万千瓦、光热56万千瓦、储能246.8万千瓦，成功构建起光伏为主、风电为辅、光热支撑、储能调节的多能互补、协同稳定的能源供给体系。\n为满足大规模新能源消纳和外送需求，国网青海省电力公司围绕“送得出、调得动、配得优”，持续加强海西电网建设。目前，海西地区已形成750千伏“8”字形骨干网架，750千伏变电站由“十三五”末的2座增至6座，电网最大输送断面由320万千瓦提升至560万千瓦。依托青豫直流、青藏联网等通道，海西绿电持续送往华中、西藏等地。其中，青豫直流累计向华中地区输送清洁电能超过千亿千瓦时。\n新能源规模扩张的同时，系统调节能力同步跟进。作为省内多元储能类型最齐全的区域，海西也是青海打造“光热之都”的核心依托。截至目前，海西地区光热在运在建装机规模超300万千瓦，高海拔光热发电技术标准日趋成熟；建成储能电站19座，覆盖电化学、液态压缩空气、超级电容、飞轮等多种储能形式。光热及储能技术不仅给电网提供稳定出力与调峰能力，还能实现快速响应与电网惯量支撑，为新能源大规模高比例并网提供重要支撑。",
+  "image_url": null,
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "event_date": "2026-12-18",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "economy",
+  "keywords": [
+    "清洁能源",
+    "新能源基地",
+    "特高压外送",
+    "新型电力系统"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-QH",
+      "name_zh": "青海",
+      "name_en": "Qinghai"
+    },
+    {
+      "kind": "location",
+      "id": "CN-QH-HX",
+      "name_zh": "海西蒙古族藏族自治州",
+      "name_en": "Haixi Mongol and Tibetan Autonomous Prefecture"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "清洁能源",
+      "name_en": "Clean Energy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源基地",
+      "name_en": "New Energy Base"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "特高压外送",
+      "name_en": "Ultra-high-voltage Power Transmission"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新型电力系统",
+      "name_en": "New-type Power System"
+    }
+  ],
+  "tags_zh": [
+    "青海",
+    "海西蒙古族藏族自治州",
+    "清洁能源",
+    "新能源基地",
+    "特高压外送",
+    "新型电力系统"
+  ],
+  "tags_en": [
+    "Qinghai",
+    "Haixi Mongol and Tibetan Autonomous Prefecture",
+    "Clean Energy",
+    "New Energy Base",
+    "Ultra-high-voltage Power Transmission",
+    "New-type Power System"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-QH",
+      "CN-QH-HX"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261221-peoples_qh-161b8b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

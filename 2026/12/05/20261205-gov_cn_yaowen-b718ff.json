@@ -1,0 +1,83 @@
+{
+  "id": "20261205-gov_cn_yaowen-b718ff",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088043.htm",
+  "title_zh": "夯实粮食丰产基础 高标准农田加紧建设",
+  "title_en": "High-Standard Farmland Construction Accelerated to Bolster Grain Production",
+  "summary_zh": "各地抢抓冬季农田建设黄金期，分区分类推进高标准农田建设；黑龙江今年获批建设任务1523万亩，约占全国五分之一。",
+  "summary_en": "Regions across China are stepping up high-standard farmland construction during the winter window; Heilongjiang has been assigned 15.23 million mu of tasks this year, about one-fifth of the national total.",
+  "body_zh": "各地抢抓冬季农田建设的黄金期，分区分类推动高标准农田建设，不断夯实农业生产基础。\n今年，黑龙江获批国家高标准农田建设任务1523万亩，约占全国的五分之一。在双鸭山市宝清县的这处5000亩大豆田的改造现场，近百台挖掘机、推土机、运输车辆分工协作，将这片低洼易涝地整治成旱能浇、涝能排的黑土良田。\n因地制宜建设高标准农田。安徽合肥庐江县，聚焦岗地渠系不通、水源损耗较大的问题，推进田块平整、沟渠连通，改造后粮食亩均预计可增产100斤左右。福建南平浦城县，则重点推动零散细碎地块连片整合，一体化改造田、水、路、渠，为来年春耕开展规模化、机械化、集约化种植打下基础。四川泸州市纳溪区，将坡地整改为梯田，提高灌溉能力，让农机也能直达田间地头。\n这段时间，在宁夏石嘴山市平罗县，高标准农田建设现场机械轰鸣，装有北斗导航的履带式开沟铺管机沿着规划线路铺设暗管。这套设备可以有效控制地下水位，减少盐分聚集，改良盐碱地，提升耕地质量。位于河西走廊的甘肃酒泉，在整合地块的同时，配套建设高效节水设施，进一步助力农业节水增效。今年以来，甘肃已建成高标准农田超155万亩。",
+  "image_url": null,
+  "published_at": "2026-12-05T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-07T13:40:00Z",
+  "topic": "economy",
+  "keywords": [
+    "高标准农田",
+    "粮食安全",
+    "农业现代化"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-HL",
+      "name_zh": "黑龙江",
+      "name_en": "Heilongjiang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高标准农田",
+      "name_en": "High-Standard Farmland"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "粮食安全",
+      "name_en": "Food Security"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "农业现代化",
+      "name_en": "Agricultural Modernization"
+    }
+  ],
+  "tags_zh": [
+    "黑龙江",
+    "高标准农田",
+    "粮食安全",
+    "农业现代化"
+  ],
+  "tags_en": [
+    "Heilongjiang",
+    "High-Standard Farmland",
+    "Food Security",
+    "Agricultural Modernization"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-HL"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261205-gov_cn_yaowen-b718ff",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

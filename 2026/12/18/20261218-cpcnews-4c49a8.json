@@ -1,0 +1,113 @@
+{
+  "id": "20261218-cpcnews-4c49a8",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1218/c64094-40853672.html",
+  "title_zh": "习近平回到北京",
+  "title_en": "Xi Jinping Returns to Beijing",
+  "summary_zh": "12月17日下午，国家主席习近平圆满结束出席二十国集团领导人第二十一次峰会后回到北京。",
+  "summary_en": "Chinese President Xi Jinping returned to Beijing on the afternoon of December 17 after concluding his attendance at the 21st G20 Leaders' Summit.",
+  "body_zh": "结束出席二十国集团领导人第二十一次峰会\n新华社北京12月17日电 12月17日下午，国家主席习近平圆满结束出席二十国集团领导人第二十一次峰会后回到北京。\n中共中央政治局常委、中央办公厅主任蔡奇，中共中央政治局委员、外交部部长王毅，中共中央政治局委员、国务院副总理何立峰等陪同人员同机返回。\n《 人民日报 》（ 2026年12月18日 01 版）",
+  "image_url": null,
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "foreign",
+  "keywords": [
+    "二十国集团峰会",
+    "大国外交"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "二十国集团峰会",
+      "name_en": "G20 Summit"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "大国外交",
+      "name_en": "Major-Country Diplomacy"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "北京",
+    "二十国集团峰会",
+    "大国外交"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Beijing",
+    "G20 Summit",
+    "Major-Country Diplomacy"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 5,
+  "cluster_id": "evt-20261217-cpcnews-ff2bb7",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_chen_yang",
+      "source_tier": 4,
+      "url": "https://www.shenyang.gov.cn/dwgk/zsjxx/202612/t20261218_5135008.html",
+      "title_zh": "习近平结束出席二十国集团领导人第二十一次峰会回到北京-总书记信息-沈阳市人民政府",
+      "published_at": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "source": "gov_fu_shun",
+      "source_tier": 4,
+      "url": "https://www.fushun.gov.cn/011/20261218/9f694036-35cc-4f90-bef5-937d8bd7badf.html",
+      "title_zh": "习近平结束出席二十国集团领导人第二十一次峰会回到北京_抚顺市人民政府",
+      "published_at": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "source": "gov_fu_shun",
+      "source_tier": 4,
+      "url": "https://www.fushun.gov.cn/ywdt/001005/20261218/9f694036-35cc-4f90-bef5-937d8bd7badf.html",
+      "title_zh": "习近平结束出席二十国集团领导人第二十一次峰会回到北京_抚顺市人民政府",
+      "published_at": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "source": "gov_yu_xi",
+      "source_tier": 4,
+      "url": "https://www.yuxi.gov.cn/yxs/tt/20261218/1694570.html",
+      "title_zh": "玉溪市人民政府",
+      "published_at": "2026-12-18T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

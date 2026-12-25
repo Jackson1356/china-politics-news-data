@@ -1,0 +1,83 @@
+{
+  "id": "20261224-xinhua_politics-127d6a",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261224/afd35a1f53c94dbea7380c7de932415b/c.html",
+  "title_zh": "微短剧成用户规模增长最快的互联网应用",
+  "title_en": "Micro-Dramas Become the Fastest-Growing Internet Application by User Scale",
+  "summary_zh": "12月23日，中国互联网络信息中心在北京发布第58次《中国互联网络发展状况统计报告》，显示截至2026年9月我国微短剧用户规模达7.7亿人，海外应用突破300款。",
+  "summary_en": "On Dec 23, CNNIC released its 58th national internet development report in Beijing, showing China's micro-drama users reached 770 million by September 2026, with over 300 overseas apps.",
+  "body_zh": "新华社北京12月23日电（记者王思北）12月23日，中国互联网络信息中心在京发布第58次《中国互联网络发展状况统计报告》。报告显示，截至2026年9月，我国微短剧用户规模达7.7亿人，较2025年12月增长1.06亿人。微短剧成为用户规模增长最快的互联网应用。\n报告指出，2026年1至9月，我国数字文化娱乐用户规模持续扩大，精品化转型加快推进，海外影响力进一步提升。\n依托人工智能，微短剧创作者可一站式完成字幕翻译、声线匹配等工作，实现多个语种版本集中生成、同步上线。数据显示，我国微短剧海外应用已突破300款。",
+  "image_url": null,
+  "published_at": "2026-12-24T12:00:00+00:00",
+  "event_date": "2026-12-23",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "industry",
+  "keywords": [
+    "微短剧",
+    "数字文化产业",
+    "人工智能"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "微短剧",
+      "name_en": "Micro-Dramas"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数字文化产业",
+      "name_en": "Digital Cultural Industry"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能",
+      "name_en": "Artificial Intelligence"
+    }
+  ],
+  "tags_zh": [
+    "北京",
+    "微短剧",
+    "数字文化产业",
+    "人工智能"
+  ],
+  "tags_en": [
+    "Beijing",
+    "Micro-Dramas",
+    "Digital Cultural Industry",
+    "Artificial Intelligence"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261224-xinhua_politics-127d6a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

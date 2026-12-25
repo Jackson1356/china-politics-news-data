@@ -1,0 +1,103 @@
+{
+  "id": "20261221-chinanews_gn-4f0bb3",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-21/10752368.shtml",
+  "title_zh": "外交部：中方坚决反对美方泛化国家安全 将采取坚决措施保护中国企业正当权益",
+  "title_en": "Foreign Ministry: China Firmly Opposes US Overstretching National Security, Will Take Resolute Measures to Protect Chinese Firms' Legitimate Rights",
+  "summary_zh": "12月21日，外交部发言人郭嘉昆就美国输华芯片问题表示，中方坚决反对美方泛化国家安全、滥用出口管制，将采取坚决措施保护中国企业正当权益。",
+  "summary_en": "On Dec 21, Foreign Ministry spokesperson Guo Jiakun said China firmly opposes the US overstretching national security and abusing export controls on chips, and will take resolute measures to protect Chinese firms' legitimate rights and interests.",
+  "body_zh": "外交部：中方坚决反对美方泛化国家安全 将采取坚决措施保护中国企业正当权益\n对此，郭嘉昆表示，中方在美国输华芯片问题上的立场是一贯明确的，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全，滥用出口管制，滥行非法制裁。中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益，保护中国企业正当权益。\n(总台央视记者 王晨 张雪松)\n国内新闻精选：\n- 2026年12月21日 11:32:47\n- 2026年12月21日 10:37:55\n- 2026年12月20日 12:06:30\n- 2026年12月19日 19:07:44\n- 2026年12月19日 17:42:14\n- 2026年12月19日 16:49:11\n- 2026年12月19日 16:35:26\n- 2026年12月19日 16:32:54\n- 2026年12月19日 13:40:51\n- 2026年12月19日 11:55:31",
+  "image_url": null,
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "foreign",
+  "keywords": [
+    "出口管制",
+    "中美经贸关系",
+    "国家安全"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "出口管制",
+      "name_en": "Export Controls"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中美经贸关系",
+      "name_en": "China-US Economic and Trade Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国家安全",
+      "name_en": "National Security"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "出口管制",
+    "中美经贸关系",
+    "国家安全"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "Export Controls",
+    "China-US Economic and Trade Relations",
+    "National Security"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "郭嘉昆"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 3,
+  "cluster_id": "evt-20261221-chinanews_gn-4f0bb3",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "bjnews",
+      "source_tier": 4,
+      "url": "https://www.bjnews.com.cn/detail/1797838136129675.html",
+      "title_zh": "美参议院通过有关先进人工智能装置出口限制措施的立法，外交部回应",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "source": "beijing_daily",
+      "source_tier": 4,
+      "url": "https://news.bjd.com.cn/2026/12/21/12075540.shtml",
+      "title_zh": "外交部：中方在美国输华芯片问题上的立场是一贯明确的",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

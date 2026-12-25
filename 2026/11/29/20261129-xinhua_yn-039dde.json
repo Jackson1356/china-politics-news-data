@@ -1,0 +1,123 @@
+{
+  "id": "20261129-xinhua_yn-039dde",
+  "source": "xinhua_yn",
+  "source_name_zh": "新华网 云南",
+  "source_name_en": "Xinhua Yunnan",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261129/78a4c3f38c0341909dfb872a446b4135/c.html",
+  "title_zh": "莫高义当选中共云南省委书记",
+  "title_en": "Mo Gaoyi Elected Secretary of the CPC Yunnan Provincial Committee",
+  "summary_zh": "11月29日，中共云南省第十二届委员会第一次全体会议选举莫高义为省委书记，刘奇凡、刘洪建为副书记；省纪委全会选举黄祎为省纪委书记。",
+  "summary_en": "On Nov 29, the first plenary session of the 12th CPC Yunnan Provincial Committee elected Mo Gaoyi as its secretary, with Liu Qifan and Liu Hongjian as deputy secretaries; the provincial discipline commission elected Huang Yi as its secretary.",
+  "body_zh": "新华社昆明11月29日电 中共云南省第十二届委员会第一次全体会议11月29日选举莫高义为省委书记，刘奇凡、刘洪建为省委副书记，当选为省委常委的还有陈春平、赵月霞（女）、曾艳（女）、黄祎、李保俊、徐浩、袁方、王进健、李庆元。\n中共云南省第十二届纪委第一次全体会议选举黄祎为省纪委书记，周航、方志鸣（女）、彭海宝、王治安为省纪委副书记。",
+  "image_url": null,
+  "published_at": "2026-11-29T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "personnel",
+  "keywords": [
+    "党内选举",
+    "人事任免",
+    "纪律检查"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "mo-gaoyi",
+      "name_zh": "莫高义",
+      "name_en": "Mo Gaoyi"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中共云南省委",
+      "name_en": "CPC Yunnan Provincial Committee"
+    },
+    {
+      "kind": "location",
+      "id": "CN-YN",
+      "name_zh": "云南",
+      "name_en": "Yunnan"
+    },
+    {
+      "kind": "location",
+      "id": "CN-YN-KM",
+      "name_zh": "昆明",
+      "name_en": "Kunming"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党内选举",
+      "name_en": "Party Elections"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事任免",
+      "name_en": "Personnel Appointment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪律检查",
+      "name_en": "Discipline Inspection"
+    }
+  ],
+  "tags_zh": [
+    "莫高义",
+    "中共云南省委",
+    "云南",
+    "昆明",
+    "党内选举",
+    "人事任免",
+    "纪律检查"
+  ],
+  "tags_en": [
+    "Mo Gaoyi",
+    "CPC Yunnan Provincial Committee",
+    "Yunnan",
+    "Kunming",
+    "Party Elections",
+    "Personnel Appointment",
+    "Discipline Inspection"
+  ],
+  "entities": {
+    "politicians": [
+      "mo-gaoyi"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-YN",
+      "CN-YN-KM"
+    ],
+    "companies": [
+      {
+        "name_zh": "中共云南省委",
+        "name_en": "CPC Yunnan Provincial Committee"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261129-xinhua_yn-039dde",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "bjnews",
+      "source_tier": 4,
+      "url": "https://www.bjnews.com.cn/detail/1795948142129311.html",
+      "title_zh": "莫高义当选中共云南省委书记",
+      "published_at": "2026-11-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

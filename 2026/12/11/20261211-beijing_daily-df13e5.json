@@ -1,0 +1,114 @@
+{
+  "id": "20261211-beijing_daily-df13e5",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/11/12063130.shtml",
+  "title_zh": "李成钢：我们想买，他们不卖",
+  "title_en": "Li Chenggang: We Want to Buy, They Won't Sell",
+  "summary_zh": "12月10日，国务院新闻办举行新闻发布会介绍中国加入世贸组织25周年。商务部国际贸易谈判代表李成钢回应贸易顺差成因，指出一些国家和地区以“国家安全”为由实施歧视性出口管制。",
+  "summary_en": "At a Dec 10 State Council Information Office briefing on the 25th anniversary of China's WTO accession, MOFCOM trade representative Li Chenggang said discriminatory export controls imposed by some countries on national security grounds are curbing China's imports and are a key factor behind its trade surplus.",
+  "body_zh": "“中国开放市场希望扩大进口，但一些国家和地区以所谓‘国家安全’为由实施歧视性管制，我们想买，他们不卖，而且我们想买的这些很多都是高价值的，所以这些在客观上使得进口规模受到制约。”\n12月10日，国务院新闻办公室举行新闻发布会，介绍中国加入世贸组织25周年有关情况。\n会上，中华人民共和国国际贸易谈判代表（正部长级）兼商务部副部长李成钢在回答有关中国贸易顺差的问题时，提到了上述这个重要原因，并指出今年前11个月，中国进口增长了24.6%，比18.1%的出口增速高了6个多百分点。\n李成钢表示，要理性看待贸易顺差的成因。比方说今年，人工智能是拉动全球贸易增长的关键因素。世界贸易组织的数据显示，今年上半年全球贸易增长了3.5%，半导体和服务器等AI相关商品贸易同比增长了67%，它不仅带动了中国整体出口的增长，其他一些国家和地区的出口也实现了大幅度的增长，有的甚至接近90%。\n他还指出，要公允地看贡献。今年霍尔木兹海峡的危机，造成了全球能源的供应短缺。中国作为全球最大的进口国，不但没有参与全球恐慌性的采购，实际上截止到11月，还主动压减了石油的进口规模，压减的比例大概占到13.7%，为全球缓解由于能源短缺带来的压力作出了实质性的贡献。\n李成钢强调，面对当前的贸易格局，世界需要的不是封闭市场搞保护，不应该追求导致萎缩的“向下平衡”，而是应该进一步开放合作、拓展新领域、追求“向上平衡”。\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-10",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "economy",
+  "keywords": [
+    "贸易顺差",
+    "加入世贸组织25周年",
+    "出口管制",
+    "对外开放"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "李成钢",
+      "name_en": "Li Chenggang"
+    },
+    {
+      "kind": "institution",
+      "id": "MOFCOM",
+      "name_zh": "商务部",
+      "name_en": "Ministry of Commerce"
+    },
+    {
+      "kind": "institution",
+      "id": "SCIO",
+      "name_zh": "国务院新闻办公室",
+      "name_en": "State Council Information Office"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "贸易顺差",
+      "name_en": "Trade Surplus"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "加入世贸组织25周年",
+      "name_en": "25th Anniversary of WTO Accession"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "出口管制",
+      "name_en": "Export Controls"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "对外开放",
+      "name_en": "Opening Up"
+    }
+  ],
+  "tags_zh": [
+    "李成钢",
+    "商务部",
+    "国务院新闻办公室",
+    "贸易顺差",
+    "加入世贸组织25周年",
+    "出口管制",
+    "对外开放"
+  ],
+  "tags_en": [
+    "Li Chenggang",
+    "Ministry of Commerce",
+    "State Council Information Office",
+    "Trade Surplus",
+    "25th Anniversary of WTO Accession",
+    "Export Controls",
+    "Opening Up"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "李成钢"
+      }
+    ],
+    "institutions": [
+      "MOFCOM",
+      "SCIO"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261211-beijing_daily-df13e5",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

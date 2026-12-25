@@ -1,0 +1,101 @@
+{
+  "id": "20261215-gov_cn_yaowen-527733",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089037.htm",
+  "title_zh": "11月份国民经济运行总体平稳 向新向优态势明显",
+  "title_en": "National Economy in November Remains Generally Stable with Clear Momentum Toward New and Better Growth",
+  "summary_zh": "12月15日，国务院新闻办公室举行新闻发布会。国家统计局数据显示，11月份国民经济运行总体平稳，动能向新、结构向优态势更趋明显。",
+  "summary_en": "On Dec 15, the State Council Information Office held a press conference. Data from the National Bureau of Statistics showed that China's economy in November stayed generally stable, with growth momentum shifting toward new and improved drivers.",
+  "body_zh": "国务院新闻办公室今天（12月15日）举行新闻发布会，国家统计局最新数据显示，11月份，国民经济运行总体平稳，动能向新、结构向优态势更趋明显。\n生产平稳增长。11月份，规模以上工业增加值同比增长4.6%，其中装备制造业对整个工业增长的贡献比较突出，装备制造业增加值同比增长10.2%，成为整个规模以上工业增长的主要贡献者。11月份，服务业生产指数同比增长4.3%，其中信息传输、软件和信息技术服务业生产指数同比增长9.2%，继续保持较快增长，现代服务业增势良好。\n消费市场扩大。随着提振消费专项行动深入实施，消费新增长点不断培育壮大，消费潜能逐步释放。前11个月，社会消费商品和服务零售总额同比增长2.5%，其中，服务消费在整个消费当中的活跃度较高。前11个月，服务零售额同比增长4.9%。旅游出行、文体休闲类服务增势较好。\n发展动能向新。新动能对工业生产增长的贡献明显，前11个月，以高端制造、数字制造为代表的工业新动能对整个规模以上工业增长的贡献率继续保持在五成以上。",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-15",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "economy",
+  "keywords": [
+    "国民经济运行",
+    "工业生产",
+    "消费市场",
+    "新动能"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "SCIO",
+      "name_zh": "国务院新闻办公室",
+      "name_en": "State Council Information Office"
+    },
+    {
+      "kind": "institution",
+      "id": "NBS",
+      "name_zh": "国家统计局",
+      "name_en": "National Bureau of Statistics"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国民经济运行",
+      "name_en": "National Economic Performance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "工业生产",
+      "name_en": "Industrial Production"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "消费市场",
+      "name_en": "Consumer Market"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新动能",
+      "name_en": "New Growth Drivers"
+    }
+  ],
+  "tags_zh": [
+    "国务院新闻办公室",
+    "国家统计局",
+    "国民经济运行",
+    "工业生产",
+    "消费市场",
+    "新动能"
+  ],
+  "tags_en": [
+    "State Council Information Office",
+    "National Bureau of Statistics",
+    "National Economic Performance",
+    "Industrial Production",
+    "Consumer Market",
+    "New Growth Drivers"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "SCIO",
+      "NBS"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261215-gov_cn_yaowen-527733",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

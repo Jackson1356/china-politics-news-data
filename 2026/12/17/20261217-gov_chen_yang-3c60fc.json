@@ -1,0 +1,82 @@
+{
+  "id": "20261217-gov_chen_yang-3c60fc",
+  "source": "gov_chen_yang",
+  "source_name_zh": "沈阳市政府网",
+  "source_name_en": "沈阳 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chen_yang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-LN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shenyang.gov.cn/dwgk/zsjxx/202612/t20261217_5134257.html",
+  "title_zh": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+  "title_en": "Xi Jinping Concludes Attendance at 21st G20 Leaders' Summit",
+  "summary_zh": "当地时间12月16日上午，国家主席习近平结束出席在美国迈阿密举行的二十国集团领导人第二十一次峰会，启程返回北京。",
+  "summary_en": "On the morning of December 16 local time, President Xi Jinping concluded his attendance at the 21st G20 Leaders' Summit in Miami, the United States, and departed for Beijing.",
+  "body_zh": "新华社美国迈阿密12月16日电（记者 宿亮）当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。\n前往机场途中，华侨华人和留学生代表挥舞中美两国国旗，热烈祝贺习近平主席出席二十国集团领导人第二十一次峰会圆满成功。\n习近平圆满结束出席二十国集团领导人第二十一次峰会\n中国政府网",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "foreign",
+  "keywords": [
+    "二十国集团峰会",
+    "大国外交"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "迈阿密",
+      "name_en": "Miami"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "二十国集团峰会",
+      "name_en": "G20 Summit"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "大国外交",
+      "name_en": "Major-Country Diplomacy"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "迈阿密",
+    "二十国集团峰会",
+    "大国外交"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Miami",
+    "G20 Summit",
+    "Major-Country Diplomacy"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261216-gov_bao_ji-313d32",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

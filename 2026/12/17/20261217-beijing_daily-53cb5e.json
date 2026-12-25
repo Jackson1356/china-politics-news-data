@@ -1,0 +1,113 @@
+{
+  "id": "20261217-beijing_daily-53cb5e",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/17/12070365.shtml",
+  "title_zh": "刘明院士获IEEE电子器件学会伊贝尔斯奖",
+  "title_en": "CAS Academician Liu Ming Wins IEEE Electron Devices Society's J.J. Ebers Award",
+  "summary_zh": "12月15日，复旦大学集成电路与微纳电子创新学院院长、中国科学院院士刘明获IEEE电子器件学会伊贝尔斯奖，成为首位获此奖项的中国大陆科学家。",
+  "summary_en": "On December 15, Liu Ming, an academician of the Chinese Academy of Sciences and dean of Fudan University's School of Integrated Circuits, won the IEEE Electron Devices Society's J.J. Ebers Award, becoming the first mainland Chinese scientist to receive it.",
+  "body_zh": "复旦大学发布消息称，北京时间12月15日，IEDM 2026（国际电子器件会议）现场，IEEE电子器件学会最高荣誉伊贝尔斯奖（J.J. Ebers Award）正式揭晓：\n中国科学院院士、复旦大学集成电路与微纳电子创新学院院长刘明当选，成为该奖项自1971年设立以来首位获此殊荣的中国大陆科学家。\nJ.J. Ebers奖是IEEE电子器件学会的最高荣誉之一，旨在表彰在电子器件领域作出杰出贡献的科学家，历届获奖者包括诺贝尔物理学奖得主赫伯特·克勒默、英特尔前首席执行官安德鲁·格鲁夫、半导体器件物理学家萨支唐，以及浮栅存储器的重要发明者施敏等。\n此次获奖，学会高度肯定刘明在新兴存储领域长期、开创性的贡献，尤其在阻变存储器（RRAM）及存内计算方向的深远影响。\n公开信息显示，刘明1964年出生于江西丰城，2015年当选中国科学院院士，是国家重大基础研究计划项目首席科学家。她长期深耕半导体存储器与集成电路微纳加工方向，带领团队支撑武汉新芯成长为国家存储器产业基地，助力催生长江存储；提出金属纳米晶调控方案，相关成果获2016年度国家自然科学奖二等奖。\n对于获奖，刘明表示并非一人之功：“这不仅是对我个人的认可，更是国际同行对中国集成电路学术界与产业界多年进步的肯定，这只是一个开始，未来会有更多中国科学家与企业家站上这个榜单。”\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-15",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "industry",
+  "keywords": [
+    "集成电路",
+    "半导体存储",
+    "科技创新"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "刘明",
+      "name_en": "Liu Ming"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "复旦大学",
+      "name_en": "Fudan University"
+    },
+    {
+      "kind": "institution",
+      "id": "CAS",
+      "name_zh": "中国科学院",
+      "name_en": "Chinese Academy of Sciences"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "集成电路",
+      "name_en": "Integrated Circuits"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "半导体存储",
+      "name_en": "Semiconductor Memory"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技创新",
+      "name_en": "Scientific and Technological Innovation"
+    }
+  ],
+  "tags_zh": [
+    "刘明",
+    "复旦大学",
+    "中国科学院",
+    "集成电路",
+    "半导体存储",
+    "科技创新"
+  ],
+  "tags_en": [
+    "Liu Ming",
+    "Fudan University",
+    "Chinese Academy of Sciences",
+    "Integrated Circuits",
+    "Semiconductor Memory",
+    "Scientific and Technological Innovation"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "刘明"
+      },
+      {
+        "id": null,
+        "name_zh": "江存储"
+      }
+    ],
+    "institutions": [
+      "CAS"
+    ],
+    "locations": [],
+    "companies": [
+      {
+        "name_zh": "复旦大学",
+        "name_en": "Fudan University"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261217-beijing_daily-53cb5e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

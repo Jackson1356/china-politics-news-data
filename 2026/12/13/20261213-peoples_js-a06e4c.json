@@ -1,0 +1,115 @@
+{
+  "id": "20261213-peoples_js-a06e4c",
+  "source": "peoples_js",
+  "source_name_zh": "人民网 江苏",
+  "source_name_en": "People's Daily Jiangsu",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://js.people.com.cn/n2/2026/1213/c360303-41777836.html",
+  "title_zh": "2026年南京大屠杀死难者国家公祭仪式举行",
+  "title_en": "2026 National Memorial Ceremony for Nanjing Massacre Victims Held",
+  "summary_zh": "12月13日，中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式，约8000名各界代表参加，国旗下半旗致哀。",
+  "summary_en": "On Dec 13, the CPC Central Committee and the State Council held the 2026 national memorial ceremony for Nanjing Massacre victims in Nanjing, with about 8,000 representatives attending and flags flown at half-mast.",
+  "body_zh": "2026年南京大屠杀死难者国家公祭仪式举行\n人民网南京12月13日电（记者余乐）今天是第十三个南京大屠杀死难者国家公祭日。中共中央、国务院13日上午在南京隆重举行2026年南京大屠杀死难者国家公祭仪式，现场庄严肃穆，国旗下半旗，约8000名各界代表参加。\n89年前的今天，侵华日军攻陷南京，随后在长达6周时间内制造了惨绝人寰的南京大屠杀惨案，30多万无辜同胞惨遭杀戮。2014年，我国以立法形式将12月13日确定为南京大屠杀死难者国家公祭日。",
+  "image_url": null,
+  "published_at": "2026-12-13T12:00:00+00:00",
+  "event_date": "2026-12-13",
+  "ingested_at": "2026-12-13T18:01:34Z",
+  "topic": "party",
+  "keywords": [
+    "国家公祭",
+    "历史记忆",
+    "爱国主义教育"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中共中央",
+      "name_en": "CPC Central Committee"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-NJ",
+      "name_zh": "南京",
+      "name_en": "Nanjing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国家公祭",
+      "name_en": "National Memorial"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "历史记忆",
+      "name_en": "Historical Memory"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "爱国主义教育",
+      "name_en": "Patriotic Education"
+    },
+    {
+      "kind": "person",
+      "id": "zhuang-yan-ningxia",
+      "name_zh": "庄严",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "中共中央",
+    "国务院",
+    "南京",
+    "国家公祭",
+    "历史记忆",
+    "爱国主义教育",
+    "庄严"
+  ],
+  "tags_en": [
+    "CPC Central Committee",
+    "State Council",
+    "Nanjing",
+    "National Memorial",
+    "Historical Memory",
+    "Patriotic Education"
+  ],
+  "entities": {
+    "politicians": [
+      "zhuang-yan-ningxia"
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-JS-NJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中共中央",
+        "name_en": "CPC Central Committee"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261213-peoples_js-a06e4c",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "20261224-chinanews_gn-abad5a",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-24/10754256.shtml",
+  "title_zh": "青海省人大常委会原党组成员、副主任鸟成云被查",
+  "title_en": "Former Qinghai Provincial People's Congress Deputy Director Niao Chengyun Under Investigation",
+  "summary_zh": "12月24日，据中央纪委国家监委网站消息，青海省人大常委会原党组成员、副主任鸟成云涉嫌严重违纪违法，正接受纪律审查和监察调查。",
+  "summary_en": "On December 24, China's top anti-corruption watchdog said Niao Chengyun, former deputy director of the Qinghai Provincial People's Congress Standing Committee, is under disciplinary review and supervision for suspected serious violations.",
+  "body_zh": "青海省人大常委会原党组成员、副主任鸟成云被查\n中新网12月24日电 据中央纪委国家监委网站消息，青海省人大常委会原党组成员、副主任鸟成云涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。\n【编辑:苏亦瑜】\n国内新闻精选：\n- 2026年12月25日 13:24:54\n- 2026年12月25日 13:16:14\n- 2026年12月25日 13:15:26\n- 2026年12月25日 11:38:12\n- 2026年12月25日 10:47:34\n- 2026年12月25日 10:25:37\n- 2026年12月25日 00:03:04\n- 2026年12月24日 14:18:27\n- 2026年12月24日 10:00:15\n- 2026年12月24日 09:59:57",
+  "image_url": null,
+  "published_at": "2026-12-24T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "discipline",
+  "keywords": [
+    "反腐败",
+    "纪律审查",
+    "监察调查"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "鸟成云",
+      "name_en": "Niao Chengyun"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中央纪委国家监委",
+      "name_en": "Central Commission for Discipline Inspection and National Supervisory Commission"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "青海省人大常委会",
+      "name_en": "Standing Committee of the Qinghai Provincial People's Congress"
+    },
+    {
+      "kind": "location",
+      "id": "CN-QH",
+      "name_zh": "青海",
+      "name_en": "Qinghai"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "反腐败",
+      "name_en": "Anti-corruption"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪律审查",
+      "name_en": "Disciplinary Review"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "监察调查",
+      "name_en": "Supervisory Investigation"
+    }
+  ],
+  "tags_zh": [
+    "鸟成云",
+    "中央纪委国家监委",
+    "青海省人大常委会",
+    "青海",
+    "反腐败",
+    "纪律审查",
+    "监察调查"
+  ],
+  "tags_en": [
+    "Niao Chengyun",
+    "Central Commission for Discipline Inspection and National Supervisory Commission",
+    "Standing Committee of the Qinghai Provincial People's Congress",
+    "Qinghai",
+    "Anti-corruption",
+    "Disciplinary Review",
+    "Supervisory Investigation"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "鸟成云"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-QH"
+    ],
+    "companies": [
+      {
+        "name_zh": "中央纪委国家监委",
+        "name_en": "Central Commission for Discipline Inspection and National Supervisory Commission"
+      },
+      {
+        "name_zh": "青海省人大常委会",
+        "name_en": "Standing Committee of the Qinghai Provincial People's Congress"
+      }
+    ]
+  },
+  "sentiment": "negative",
+  "importance": 4,
+  "cluster_id": "evt-20261224-chinanews_gn-abad5a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

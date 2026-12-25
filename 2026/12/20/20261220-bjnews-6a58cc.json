@@ -1,0 +1,115 @@
+{
+  "id": "20261220-bjnews-6a58cc",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1797740144129189.html",
+  "title_zh": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+  "title_en": "China to Raise Basic Pensions for Urban-Rural Residents and Retirees Next Year",
+  "summary_zh": "12月20日在北京举行的第18届中国经济年会上，中央财办副主任韩文秀表示，2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低群体倾斜。",
+  "summary_en": "At the 18th China Economic Annual Meeting in Beijing on Dec 20, Han Wenxiu, deputy head of the Central Financial and Economic Affairs Commission Office, said China will appropriately raise basic pensions for urban-rural residents and retirees in 2027, tilted toward lower-income groups.",
+  "body_zh": "据央视新闻消息，第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低的群体倾斜。\n韩文秀表示，要强化普惠性、基础性、兜底性民生建设，加强政策衔接和资源统筹，提升困难群众救助帮扶质效，要织密扎牢社会保障网，适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低的群体倾斜。要加强“一老一小”服务体系建设，落实老年护理服务能力提升行动，开展各类适老化改造，优化生育支持政策和激励措施，推动建设生育友好型、老年友好型社会。\n（总台央视记者 张艺瑾 孙渊）",
+  "image_url": null,
+  "published_at": "2026-12-20T12:00:00+00:00",
+  "event_date": "2026-12-20",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "welfare",
+  "keywords": [
+    "社会保障",
+    "养老金",
+    "民生保障",
+    "一老一小服务"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "han-wenxiu",
+      "name_zh": "韩文秀",
+      "name_en": "Han Wenxiu"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中央财办",
+      "name_en": "Central Financial and Economic Affairs Commission Office"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "社会保障",
+      "name_en": "Social Security"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "养老金",
+      "name_en": "Pensions"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民生保障",
+      "name_en": "Livelihood Protection"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "一老一小服务",
+      "name_en": "Elderly and Childcare Services"
+    }
+  ],
+  "tags_zh": [
+    "韩文秀",
+    "中央财办",
+    "北京",
+    "社会保障",
+    "养老金",
+    "民生保障",
+    "一老一小服务"
+  ],
+  "tags_en": [
+    "Han Wenxiu",
+    "Central Financial and Economic Affairs Commission Office",
+    "Beijing",
+    "Social Security",
+    "Pensions",
+    "Livelihood Protection",
+    "Elderly and Childcare Services"
+  ],
+  "entities": {
+    "politicians": [
+      "han-wenxiu"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中央财办",
+        "name_en": "Central Financial and Economic Affairs Commission Office"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261220-bjnews-6a58cc",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

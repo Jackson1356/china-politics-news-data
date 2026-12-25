@@ -1,0 +1,104 @@
+{
+  "id": "20261225-cpcnews-e6e97a",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1225/c64387-40857690.html",
+  "title_zh": "今年我国收购粮食4亿吨，秋粮收购进度过半",
+  "title_en": "China Purchases 400 Million Tons of Grain This Year as Autumn Grain Procurement Passes Midpoint",
+  "summary_zh": "12月24日，记者从国家粮食和物资储备局获悉，今年我国收购粮食4亿吨；各类经营主体已累计收购秋粮2亿吨，七省启动中晚稻最低收购价执行预案。",
+  "summary_en": "The National Food and Strategic Reserves Administration said on Dec 24 that China has purchased 400 million tons of grain this year, with 200 million tons of autumn grain bought so far and minimum purchase prices activated in seven provinces.",
+  "body_zh": "秋粮收购进展顺利，质量整体较好\n本报北京12月24日电 （记者王东辉）记者从国家粮食和物资储备局获悉：今年我国收购粮食4亿吨，粮食保供稳价有底气。\n当前正值秋粮收购高峰，总体看，收购进展顺利、进度过半。截至目前，各类经营主体累计收购秋粮2亿吨，其中，稻谷8100万吨、玉米1.12亿吨、大豆700万吨。秋粮收购呈现出购销顺畅、价格平稳、托市有力的特点，秋粮质量整体较好，优粮优价特征突出。\n秋粮上市以来，国家有关部门及时在湖北、湖南、河南、安徽、江苏、江西、黑龙江等7省启动中晚稻最低收购价执行预案，带动中晚稻市场价格止跌企稳。\n《 人民日报 》（ 2026年12月25日 01 版）",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "economy",
+  "keywords": [
+    "粮食收购",
+    "粮食保供稳价",
+    "最低收购价政策"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "国家粮食和物资储备局",
+      "name_en": "National Food and Strategic Reserves Administration"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "粮食收购",
+      "name_en": "Grain Procurement"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "粮食保供稳价",
+      "name_en": "Grain Supply and Price Stability"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "最低收购价政策",
+      "name_en": "Minimum Purchase Price Policy"
+    }
+  ],
+  "tags_zh": [
+    "国家粮食和物资储备局",
+    "北京",
+    "粮食收购",
+    "粮食保供稳价",
+    "最低收购价政策"
+  ],
+  "tags_en": [
+    "National Food and Strategic Reserves Administration",
+    "Beijing",
+    "Grain Procurement",
+    "Grain Supply and Price Stability",
+    "Minimum Purchase Price Policy"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "国家粮食和物资储备局",
+        "name_en": "National Food and Strategic Reserves Administration"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261225-cpcnews-e6e97a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_politics",
+      "source_tier": 1,
+      "url": "http://politics.people.com.cn/n1/2026/1225/c461001-40857471.html",
+      "title_zh": "今年我国收购粮食4亿吨 --时政--人民网",
+      "published_at": "2026-12-25T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

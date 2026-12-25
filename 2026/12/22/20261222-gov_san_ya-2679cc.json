@@ -1,0 +1,115 @@
+{
+  "id": "20261222-gov_san_ya-2679cc",
+  "source": "gov_san_ya",
+  "source_name_zh": "三亚市政府网",
+  "source_name_en": "三亚 Government Portal",
+  "source_media_id": "gov-cn-prefecture-san_ya",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-HI",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.sanya.gov.cn/sanyasite/jrtt/202612/e57ac2f5556d453dbf7ce92df554132d.shtml",
+  "title_zh": "王祺扬会见新华社海南分社客人",
+  "title_en": "Wang Qiyang Meets Xinhua Hainan Branch Delegation",
+  "summary_zh": "12月21日，海南省委常委、三亚市委书记王祺扬在三亚会见新华社海南分社分党组书记、社长肖春飞一行，双方就自贸港建设重大主题宣传等深入交流。",
+  "summary_en": "On Dec 21, Wang Qiyang, Hainan Standing Committee member and Sanya Party Secretary, met Xiao Chunfei, head of Xinhua's Hainan branch, in Sanya to discuss publicity on the Hainan Free Trade Port and Sanya's image.",
+  "body_zh": "12月21日，省委常委、市委书记王祺扬在三亚会见新华社海南分社分党组书记、社长肖春飞一行。双方就深入学习宣传贯彻习近平总书记关于海南工作的系列重要讲话和指示批示精神，围绕自贸港建设成效、制度创新成果等方面开展重大主题宣传，以及进一步传播好三亚声音、讲好三亚故事、展示好三亚国际形象、维护好三亚城市形象、挖掘好三亚先进典型、助力三亚高质量发展等方面深入交流。市领导杨希义、李英挺参加会见。\n（记者 冯晨阳）",
+  "image_url": null,
+  "published_at": "2026-12-22T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "party",
+  "keywords": [
+    "自贸港建设",
+    "主题宣传",
+    "制度创新",
+    "高质量发展"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-qiyang",
+      "name_zh": "王祺扬",
+      "name_en": "Wang Qiyang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HI-SY",
+      "name_zh": "三亚",
+      "name_en": "Sanya"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HI",
+      "name_zh": "海南",
+      "name_en": "Hainan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "自贸港建设",
+      "name_en": "Free Trade Port Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "主题宣传",
+      "name_en": "Themed Publicity"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "制度创新",
+      "name_en": "Institutional Innovation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高质量发展",
+      "name_en": "High-Quality Development"
+    }
+  ],
+  "tags_zh": [
+    "王祺扬",
+    "三亚",
+    "海南",
+    "自贸港建设",
+    "主题宣传",
+    "制度创新",
+    "高质量发展"
+  ],
+  "tags_en": [
+    "Wang Qiyang",
+    "Sanya",
+    "Hainan",
+    "Free Trade Port Development",
+    "Themed Publicity",
+    "Institutional Innovation",
+    "High-Quality Development"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-qiyang",
+      {
+        "id": null,
+        "name_zh": "李英挺"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HI-SY",
+      "CN-HI"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261222-gov_san_ya-2679cc",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "20261215-gov_xi_an-8748d9",
+  "source": "gov_xi_an",
+  "source_name_zh": "西安市政府网",
+  "source_name_en": "西安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-xi_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.xa.gov.cn/xw/xayw/2132646317786189825.html",
+  "title_zh": "蒿慧杰会见蚂蚁集团首席执行官韩歆毅一行",
+  "title_en": "Hao Huijie Meets with Ant Group CEO Han Xinyi",
+  "summary_zh": "12月14日，西安市委书记蒿慧杰会见蚂蚁集团首席执行官韩歆毅一行，双方签署战略合作框架协议。",
+  "summary_en": "On Dec 14, Xi'an Party Secretary Hao Huijie met with Ant Group CEO Han Xinyi, and the two sides signed a strategic cooperation framework agreement.",
+  "body_zh": "12月14日，省委常委、市委书记蒿慧杰会见蚂蚁集团首席执行官韩歆毅一行。\n蒿慧杰代表市委市政府对韩歆毅一行表示欢迎。他说，蚂蚁集团是中国互联网消费、互联网金融和人工智能、数字经济领域的探路者、引领者、示范者。当前，西安正深入学习贯彻党的二十届五中全会精神和习近平总书记历次来陕考察重要讲话重要指示，加快建设西安区域科技创新中心，着力打造国际旅游目的地，这些都为蚂蚁集团长远发展提供了广阔空间。希望双方以此次会面为契机，推动合作往深里走、往大了做，打造政企合作典范。一是聚力激活消费市场潜力，结合西安建设全国消费新业态新模式新场景试点城市、国际化消费环境试点城市目标，深化支付服务、促消费活动、入境支付便利化等领域合作，共同挖掘消费增长空间。二是共同探索AI普惠医疗落地路径，依托西安优质医疗资源，逐步推动AI健康应用在社区、县域医疗场景普及，打造数字普惠医疗的西安样板。三是合力推动文旅融合发展，发挥集团技术优势，用足用好西安文旅资源，推进信息技术、数字技术在文旅领域创新应用，赋能文旅产业转型升级。四是围绕数据要素深化合作，充分发挥西安科教资源富集优势，支持集团核心技术研发攻关和成果转化，互相开放更多应用场景，共建产学研协同创新平台，共同培育创新生态。五是协同做好集团西北研发中心、西北数字运营中心建设运营，西安将全力做好服务保障。六是建立常态化对接机制，确保双方合作取得实实在在的成效。\n韩歆毅感谢市委市政府对蚂蚁集团的关心支持，表示西安文化底蕴深厚、营商环境优良，将进一步发挥集团数字技术和生态资源优势，加大投资布局力度，在跨境支付、医疗健康、普惠金融、文化旅游、数据要素等领域加大合作力度，实现更深层次的互利共赢。\n会见后，双方签署了《西安市人民政府蚂蚁科技集团股份有限公司战略合作框架协议》。\n市委常委和文全、孟浩，有关市级部门和开发区负责同志参加。",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-14",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "economy",
+  "keywords": [
+    "政企合作",
+    "数字经济",
+    "人工智能"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "hao-huijie",
+      "name_zh": "蒿慧杰",
+      "name_en": "Hao Huijie"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SN-XA",
+      "name_zh": "西安",
+      "name_en": "Xi'an"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "政企合作",
+      "name_en": "Government-Enterprise Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数字经济",
+      "name_en": "Digital Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能",
+      "name_en": "Artificial Intelligence"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "蒿慧杰",
+    "西安",
+    "政企合作",
+    "数字经济",
+    "人工智能",
+    "习近平"
+  ],
+  "tags_en": [
+    "Hao Huijie",
+    "Xi'an",
+    "Government-Enterprise Cooperation",
+    "Digital Economy",
+    "Artificial Intelligence"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "hao-huijie"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SN-XA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261215-gov_xi_an-8748d9",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

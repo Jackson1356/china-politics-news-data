@@ -1,0 +1,125 @@
+{
+  "id": "20261209-qiushi-47710b",
+  "source": "qiushi",
+  "source_name_zh": "求是网",
+  "source_name_en": "Qiushi Theory",
+  "source_media_id": "qiushi",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://www.qstheory.cn/20261209/e1dfa960132b49139e295b2d4d9ae951/c.html",
+  "title_zh": "习近平致电祝贺内韦斯当选连任佛得角总统",
+  "title_en": "Xi Jinping Sends Congratulatory Message to Neves on His Re-election as President of Cape Verde",
+  "summary_zh": "12月8日，国家主席习近平致电若泽·内韦斯，祝贺其当选连任佛得角共和国总统，并表示愿推动中佛战略伙伴关系走深走实。",
+  "summary_en": "On December 8, Chinese President Xi Jinping sent a message to Jose Maria Neves congratulating him on his re-election as President of Cape Verde, expressing willingness to deepen the two countries' strategic partnership.",
+  "body_zh": "新华社北京12月9日电 12月8日，国家主席习近平致电若泽·内韦斯，祝贺他当选连任佛得角共和国总统。\n习近平指出，中国同佛得角传统友好。建交50年来，双方始终相互尊重、平等相待，在涉及彼此核心利益和重大关切问题上相互支持，各领域务实合作成果丰硕。我高度重视中佛关系发展，愿同内韦斯总统一道努力，引领中佛战略伙伴关系不断走深走实，更好造福两国人民。\n网站编辑 -\n王慧\n张利英 审核 - 郭斐然",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "foreign",
+  "keywords": [
+    "战略伙伴关系",
+    "中非合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "佛得角",
+      "name_en": "Cape Verde"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略伙伴关系",
+      "name_en": "Strategic Partnership"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中非合作",
+      "name_en": "China-Africa Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "佛得角",
+    "战略伙伴关系",
+    "中非合作"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Cape Verde",
+    "Strategic Partnership",
+    "China-Africa Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261209-cpcnews-ce08fb",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://tv.cctv.com/2026/12/09/VIDEYnyBvwFpGLONbczmi2jg261209.shtml",
+      "title_zh": "[视频]习近平致电祝贺内韦斯当选连任佛得角总统",
+      "published_at": "2026-12-09T12:00:00+00:00"
+    },
+    {
+      "source": "gov_le_shan",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088267.htm",
+      "title_zh": "习近平致电祝贺内韦斯当选连任佛得角总统",
+      "published_at": "2026-12-09T12:00:00+00:00"
+    },
+    {
+      "source": "gov_xi_an",
+      "source_tier": 4,
+      "url": "https://www.xa.gov.cn/xw/jrgz/2130632583557533697.html",
+      "title_zh": "习近平致电祝贺内韦斯当选连任佛得角总统",
+      "published_at": "2026-12-09T12:00:00+00:00"
+    },
+    {
+      "source": "cpcnews",
+      "source_tier": 1,
+      "url": "http://cpc.people.com.cn/n1/2026/1210/c64094-40848829.html",
+      "title_zh": "习近平致电祝贺内韦斯当选连任佛得角总统",
+      "published_at": "2026-12-10T12:00:00+00:00"
+    },
+    {
+      "source": "gov_chen_yang",
+      "source_tier": 4,
+      "url": "https://www.shenyang.gov.cn/dwgk/zsjxx/202612/t20261210_5131125.html",
+      "title_zh": "习近平致电祝贺内韦斯当选连任佛得角总统-总书记信息-沈阳市人民政府",
+      "published_at": "2026-12-10T12:00:00+00:00"
+    },
+    {
+      "source": "gov_chi_feng",
+      "source_tier": 4,
+      "url": "http://www.chifeng.gov.cn/ywdt/jrtt/202612/t20261210_2859721.html",
+      "title_zh": "习近平致电祝贺内韦斯当选连任佛得角总统",
+      "published_at": "2026-12-10T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "20261224-xinhua_politics-e1d7e4",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://www.news.cn/politics/20261224/95e6ffb2108f41b3b2eda5b09c3d698a/c.html",
+  "title_zh": "新华社推出系列报道“看中国”",
+  "title_en": "Xinhua Launches \"Seeing China\" Series of Reports",
+  "summary_zh": "新华社推出“看中国”系列报道，聚焦西安、北京、上海、深圳四座城市，展现其历史底蕴与中国式现代化发展成就。",
+  "summary_en": "Xinhua launched the \"Seeing China\" series of reports, highlighting the history and modernization achievements of Xi'an, Beijing, Shanghai and Shenzhen.",
+  "body_zh": "习近平总书记在亚太经合组织第三十三次领导人非正式会议欢迎宴会上发表致辞时指出：“看千年的中国去西安，看五百年的中国去北京，看一百年的中国去上海。今天，我想对大家说，看五十年的中国就来深圳。”\n看过去，这里是中华文明和中华民族的重要发祥地之一。\n看今朝，这里是活力迸发的内陆改革开放高地。\n看未来，这里正加快建设具有全国影响力的科技创新中心。\n从历史深处走来，阔步行进在中国式现代化的道路上，“看千年的中国去西安”。\n“看五百年的中国去北京”。\n绵延的都城史，沉淀在中轴线、胡同街巷与广场碑文之间，家国记忆、历史转折、文明薪火在这里镌刻华章。\n历史肌理完好留存，时代活力蓬勃生长。\n全文请见：看中国｜北京：赓续文明薪火，奋楫时代新程\n百余年来，上海不断从深厚的革命传统和红色基因中汲取奋进力量，在中国革命、建设、改革不同历史时期创造伟大成就。\n今天，上海以加快建设国际经济中心、国际金融中心、国际贸易中心、国际航运中心、国际科技创新中心为主攻方向，统筹牵引经济社会发展各方面工作，正奋力迈向具有世界影响力的社会主义现代化国际大都市。\n五十年前，这里还是一片沟壑纵横、阡陌滩涂的边陲小镇；五十年后，这里已崛起为经济总量近4万亿元、外贸进出口突破5万亿元的现代化国际大都市。\n这座改革开放后党和人民一手缔造的崭新城市，是中国特色社会主义在一张白纸上的精彩演绎，是展现中国式现代化万千气象的重要窗口。\n全文请见：看中国｜深圳：在“奇迹之城”读懂奋进中国",
+  "image_url": null,
+  "published_at": "2026-12-24T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "economy",
+  "keywords": [
+    "中国式现代化",
+    "改革开放",
+    "科技创新"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "XINHUA",
+      "name_zh": "新华社",
+      "name_en": "Xinhua News Agency"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SH",
+      "name_zh": "上海",
+      "name_en": "Shanghai"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GD-SZ",
+      "name_zh": "深圳",
+      "name_en": "Shenzhen"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SN-XA",
+      "name_zh": "西安",
+      "name_en": "Xi'an"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中国式现代化",
+      "name_en": "Chinese Modernization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "改革开放",
+      "name_en": "Reform and Opening-Up"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技创新",
+      "name_en": "Scientific and Technological Innovation"
+    }
+  ],
+  "tags_zh": [
+    "新华社",
+    "北京",
+    "上海",
+    "深圳",
+    "西安",
+    "中国式现代化",
+    "改革开放",
+    "科技创新"
+  ],
+  "tags_en": [
+    "Xinhua News Agency",
+    "Beijing",
+    "Shanghai",
+    "Shenzhen",
+    "Xi'an",
+    "Chinese Modernization",
+    "Reform and Opening-Up",
+    "Scientific and Technological Innovation"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "XINHUA"
+    ],
+    "locations": [
+      "CN-BJ",
+      "CN-SH",
+      "CN-GD-SZ",
+      "CN-SN-XA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261224-xinhua_politics-e1d7e4",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

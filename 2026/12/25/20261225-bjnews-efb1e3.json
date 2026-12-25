@@ -1,0 +1,109 @@
+{
+  "id": "20261225-bjnews-efb1e3",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1798188848129649.html",
+  "title_zh": "受贿6466万余元 青岛市委原常委孙永红一审被判十四年半",
+  "title_en": "Former Qingdao Party Standing Committee Member Sun Yonghong Sentenced to 14.5 Years for Accepting Over 64.66 Million Yuan in Bribes",
+  "summary_zh": "2026年12月25日，济南市中级人民法院一审宣判青岛市委原常委孙永红受贿案，其受贿6466万余元，被判有期徒刑十四年六个月。",
+  "summary_en": "On Dec 25, 2026, the Jinan Intermediate People's Court sentenced Sun Yonghong, former Qingdao Party Standing Committee member, to 14.5 years in prison for taking over 64.66 million yuan in bribes.",
+  "body_zh": "新京报讯 据济南市中级人民法院官微消息，2026年12月25日，济南市中级人民法院一审公开宣判青岛市委原常委、黄岛区委原书记、青岛西海岸新区党工委原书记孙永红受贿一案，对被告人孙永红以受贿罪，判处有期徒刑十四年六个月，并处罚金人民币六百万元；对孙永红受贿犯罪所得及孳息予以没收，上缴国库。\n经审理查明：2008年2月至2025年9月，被告人孙永红利用担任胶州市委常委、副市长，市委副书记、市长，市委书记，青岛市委常委、黄岛区委书记、青岛西海岸新区党工委书记、国家（青岛）军民融合创新示范区古镇口核心区党工委书记等职务上的便利，为有关单位和个人在建设工程规划许可证办理、工程承揽、工程款拨付等方面提供帮助，直接或通过他人非法收受财物，共计折合人民币6466万余元。\n济南市中级人民法院认为，被告人孙永红的行为构成受贿罪，且数额特别巨大，应依法惩处。鉴于孙永红到案后如实供述自己的罪行，主动交代办案机关尚未掌握的大部分受贿事实，自愿认罪认罚，积极退赃，受贿犯罪所得及孳息已全部追缴，依法可对其从轻处罚。法庭遂作出上述判决。",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-25",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "discipline",
+  "keywords": [
+    "反腐败",
+    "受贿罪"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "孙永红",
+      "name_en": "Sun Yonghong"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "济南市中级人民法院",
+      "name_en": "Jinan Intermediate People's Court"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-JN",
+      "name_zh": "济南",
+      "name_en": "Jinan"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-QD",
+      "name_zh": "青岛",
+      "name_en": "Qingdao"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "反腐败",
+      "name_en": "Anti-corruption"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "受贿罪",
+      "name_en": "Bribery"
+    }
+  ],
+  "tags_zh": [
+    "孙永红",
+    "济南市中级人民法院",
+    "济南",
+    "青岛",
+    "反腐败",
+    "受贿罪"
+  ],
+  "tags_en": [
+    "Sun Yonghong",
+    "Jinan Intermediate People's Court",
+    "Jinan",
+    "Qingdao",
+    "Anti-corruption",
+    "Bribery"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "孙永红"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-JN",
+      "CN-SD-QD"
+    ],
+    "companies": [
+      {
+        "name_zh": "济南市中级人民法院",
+        "name_en": "Jinan Intermediate People's Court"
+      }
+    ]
+  },
+  "sentiment": "negative",
+  "importance": 4,
+  "cluster_id": "evt-20261225-bjnews-efb1e3",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

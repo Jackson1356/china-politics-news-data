@@ -1,0 +1,132 @@
+{
+  "id": "20261205-gov_cn_yaowen-3ca797",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088042.htm",
+  "title_zh": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
+  "title_en": "Seven Departments Including CPC Central Organization Department and CMC Political Work Department Jointly Issue Revised Rules on Full-time People's Armed Forces Cadres",
+  "summary_zh": "中共中央组织部、中央军委政治工作部等7部门近日联合印发新修订的《专职人民武装干部工作规定》，共9章41条，对身份属性、任免交流、培训考核、待遇保障等作出全面规范。",
+  "summary_en": "Seven Chinese departments, including the CPC Central Organization Department and the CMC Political Work Department, jointly issued revised rules on full-time people's armed forces cadres, with 9 chapters and 41 articles covering status, appointments, training and benefits.",
+  "body_zh": "新华社北京12月5日电 近日，中共中央组织部、教育部、财政部、人力资源社会保障部、退役军人事务部、中央军委政治工作部、中央军委国防动员部联合印发新修订的《专职人民武装干部工作规定》（以下简称《规定》）。\n新修订的《规定》坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻习近平强军思想，坚持党管武装，突出问题导向，强化继承创新，注重衔接配套，对专职人民武装干部工作制度进行调整完善，为加强专职人民武装干部队伍建设提供制度支撑。\n新修订的《规定》共9章41条，主要对专职人民武装干部的身份属性、机构设置、条件来源、任免交流、培训考核、待遇保障、奖励处分等作了全面规范，对加快锻造高素质专业化专职人民武装干部队伍，推动新时代人民武装工作高质量发展，具有重要意义。",
+  "image_url": null,
+  "published_at": "2026-12-05T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-07T13:40:00Z",
+  "topic": "party",
+  "keywords": [
+    "党管武装",
+    "人民武装",
+    "干部队伍建设",
+    "国防动员"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中共中央组织部",
+      "name_en": "Organization Department of the CPC Central Committee"
+    },
+    {
+      "kind": "institution",
+      "id": "CMC-PWD",
+      "name_zh": "中央军委政治工作部",
+      "name_en": "Political Work Department of the Central Military Commission"
+    },
+    {
+      "kind": "institution",
+      "id": "CMC-NDM",
+      "name_zh": "中央军委国防动员部",
+      "name_en": "National Defense Mobilization Department of the Central Military Commission"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党管武装",
+      "name_en": "Party Leadership over Armed Forces"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人民武装",
+      "name_en": "People's Armed Forces"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "干部队伍建设",
+      "name_en": "Cadre Team Building"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国防动员",
+      "name_en": "National Defense Mobilization"
+    }
+  ],
+  "tags_zh": [
+    "中共中央组织部",
+    "中央军委政治工作部",
+    "中央军委国防动员部",
+    "北京",
+    "党管武装",
+    "人民武装",
+    "干部队伍建设",
+    "国防动员"
+  ],
+  "tags_en": [
+    "Organization Department of the CPC Central Committee",
+    "Political Work Department of the Central Military Commission",
+    "National Defense Mobilization Department of the Central Military Commission",
+    "Beijing",
+    "Party Leadership over Armed Forces",
+    "People's Armed Forces",
+    "Cadre Team Building",
+    "National Defense Mobilization"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CMC-PWD",
+      "CMC-NDM"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中共中央组织部",
+        "name_en": "Organization Department of the CPC Central Committee"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261205-chinanews_gn-1a37b8",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_ying_kou",
+      "source_tier": 4,
+      "url": "https://www.yingkou.gov.cn/001/001003/20261207/f879c38f-a147-4dfc-a555-0552c1420395.html",
+      "title_zh": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
+      "published_at": "2026-12-07T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "20261217-cpcnews-11b9c8",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1217/c64387-40852949.html",
+  "title_zh": "国务院新闻办举行2027年新年招待会",
+  "title_en": "State Council Information Office Holds 2027 New Year Reception",
+  "summary_zh": "国务院新闻办公室12月16日在北京中国国家博物馆举行2027年新年招待会，中外嘉宾近500人出席。",
+  "summary_en": "China's State Council Information Office held a 2027 New Year reception on December 16 at the National Museum of China in Beijing, with nearly 500 Chinese and foreign guests attending.",
+  "body_zh": "新华社北京12月16日电 国务院新闻办公室12月16日在中国国家博物馆举行2027年新年招待会。\n中外嘉宾认为，2026年，中国经济稳健前行、向新向优，新质生产力加快发展，改革开放不断深化，民生保障坚实有力，中国式现代化取得新的重大成就。越来越多外国友人来华亲身感受发展活力，共同见证了中国式现代化的万千气象。\n中外媒体界人士，中央和国家机关新闻发言人，部分外国驻华使节、国际组织代表，智库专家学者等近500人出席招待会。\n《 人民日报 》（ 2026年12月17日 02 版）",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "foreign",
+  "keywords": [
+    "对外交流",
+    "新年招待会"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "SCIO",
+      "name_zh": "国务院新闻办公室",
+      "name_en": "State Council Information Office"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "对外交流",
+      "name_en": "International Exchange"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新年招待会",
+      "name_en": "New Year Reception"
+    }
+  ],
+  "tags_zh": [
+    "国务院新闻办公室",
+    "北京",
+    "对外交流",
+    "新年招待会"
+  ],
+  "tags_en": [
+    "State Council Information Office",
+    "Beijing",
+    "International Exchange",
+    "New Year Reception"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "SCIO"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261217-cpcnews-11b9c8",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

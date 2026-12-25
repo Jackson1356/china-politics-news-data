@@ -1,0 +1,129 @@
+{
+  "id": "20261222-gov_cn_yaowen-bade06",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089477.htm",
+  "title_zh": "中国－中亚外长举行第七次会晤",
+  "title_en": "Wang Yi Chairs 7th China-Central Asia Foreign Ministers' Meeting",
+  "summary_zh": "12月21日，外交部长王毅在福建泉州主持召开中国－中亚外长第七次会晤，为明年举行的第三届中国－中亚峰会作全面政治准备。",
+  "summary_en": "On Dec 21, Foreign Minister Wang Yi chaired the 7th China-Central Asia Foreign Ministers' Meeting in Quanzhou, Fujian, making preparations for next year's third China-Central Asia Summit.",
+  "body_zh": "新华社福州12月21日电（记者吴梦桐、姜克红）中共中央政治局委员、外交部长王毅21日在福建泉州主持召开中国－中亚外长第七次会晤。本次会晤为将于明年举行的第三届中国－中亚峰会作了全面政治准备，并就全方位推进中国－中亚合作进行深入沟通。\n王毅表示，明年将迎来中国同中亚国家建交35周年，恰逢中国－中亚命运共同体提出5周年。中方将牵头举办第三届中国－中亚峰会。我们要以“中国－中亚精神”为引领，携手开创中国－中亚命运共同体更加美好的明天。\n王毅表示，一是坚守团结初心，要以永久睦邻友好合作条约宗旨和原则为指引，在彼此核心利益问题上坚定相互支持；二是深化务实合作，加强发展战略对接，提升中国中亚整体合作水平，让双方合作在“新赛道”上跑出“加速度”；三是拉紧人文纽带，加强教育、文化、青年等领域交流；四是共护和平安宁，合力打击“三股势力”、跨国有组织犯罪；五是加强国际协作，推动构建更加公正合理的全球治理体系。中方将一如既往支持中亚国家在国际事务中发挥更大作用。\n与会中亚国家外长积极评价中亚国家同中国各领域务实合作成果，表示中亚国家高度赞赏习近平主席提出的四大全球倡议，愿同中方坚定相互支持，携手构建更为紧密的中国－中亚命运共同体。\n各方一致同意全力筹备好第三届中国－中亚峰会。\n会议发表了联合声明。",
+  "image_url": null,
+  "published_at": "2026-12-22T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "foreign",
+  "keywords": [
+    "中国－中亚命运共同体",
+    "务实合作",
+    "人文交流",
+    "全球治理"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": "Fujian"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ-QZ",
+      "name_zh": "泉州",
+      "name_en": "Quanzhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中国－中亚命运共同体",
+      "name_en": "China-Central Asia Community with a Shared Future"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "务实合作",
+      "name_en": "Pragmatic Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人文交流",
+      "name_en": "People-to-People Exchanges"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全球治理",
+      "name_en": "Global Governance"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "外交部",
+    "福建",
+    "泉州",
+    "中国－中亚命运共同体",
+    "务实合作",
+    "人文交流",
+    "全球治理",
+    "习近平"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Ministry of Foreign Affairs",
+    "Fujian",
+    "Quanzhou",
+    "China-Central Asia Community with a Shared Future",
+    "Pragmatic Cooperation",
+    "People-to-People Exchanges",
+    "Global Governance"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "wang-yi"
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-FJ",
+      "CN-FJ-QZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261222-gov_cn_yaowen-bade06",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

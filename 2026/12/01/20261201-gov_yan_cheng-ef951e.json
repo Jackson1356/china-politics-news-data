@@ -1,0 +1,131 @@
+{
+  "id": "20261201-gov_yan_cheng-ef951e",
+  "source": "gov_yan_cheng",
+  "source_name_zh": "盐城市政府网",
+  "source_name_en": "盐城 Government Portal",
+  "source_media_id": "gov-cn-prefecture-yan_cheng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.jiangsu.gov.cn/art/2026/12/1/art_60096_11867572.html",
+  "title_zh": "南林举办首届校城融合高质量发展大会",
+  "title_en": "Nanjing Forestry University Holds First City-University Integration High-Quality Development Conference",
+  "summary_zh": "11月29日，南京林业大学首届校城融合高质量发展大会在南京举行，副省长史志军出席致辞，南林与南京市政府签署校城融合战略合作协议。",
+  "summary_en": "On Nov 29, Nanjing Forestry University held its first city-university integration conference in Nanjing. Vice Governor Shi Zhijun spoke, and the university signed a strategic cooperation agreement with the Nanjing municipal government.",
+  "body_zh": "当前位置：\n南林举办首届校城融合高质量发展大会\n11月29日，南京林业大学首届校城融合高质量发展大会在新庄校区举行。副省长史志军出席并致辞。\n史志军表示，本次大会以“校城融合 双向赋能”为主题，既是深入贯彻习近平总书记对江苏工作重大要求的具体实践，也是落实省第十五次党代会部署的务实举措。希望南京林业大学与南京市找准契合点，对接城市发展、治理与民生需求；做强转化链，深化“双高协同·校企双进”工作机制，推动学科优势与地方产业更加有效对接；共享生态圈，优化人才引育、培养和服务机制，构建以校兴城、以城促校的良性循环，努力把校城融合打造成为全省科技创新和产业创新深度融合的实践样板。\n会上，南林与南京市人民政府签署校城融合战略合作协议；联合南京市11个区组建“校城融合科技发展共同体”，搭建全域协同创新平台；与产业链、重点横向科技项目集中签约；发起成立“南京林业大学产教融合校友企业家联盟”，聘任校友企业家担任产业教授，并与深圳市优必选科技股份有限公司、南京高速齿轮制造有限公司分别共建“南京林业大学优必选学院”“南京林业大学南高齿学院”。",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "industry",
+  "keywords": [
+    "校城融合",
+    "科技创新与产业创新融合",
+    "产教融合"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "shi-zhijun-huaian",
+      "name_zh": "史志军",
+      "name_en": "Shi Zhijun"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "南京林业大学",
+      "name_en": "Nanjing Forestry University"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-NJ",
+      "name_zh": "南京",
+      "name_en": "Nanjing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS",
+      "name_zh": "江苏",
+      "name_en": "Jiangsu"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "校城融合",
+      "name_en": "City-University Integration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技创新与产业创新融合",
+      "name_en": "Integration of Sci-Tech and Industrial Innovation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产教融合",
+      "name_en": "Industry-Education Integration"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "史志军",
+    "南京林业大学",
+    "南京",
+    "江苏",
+    "校城融合",
+    "科技创新与产业创新融合",
+    "产教融合",
+    "习近平"
+  ],
+  "tags_en": [
+    "Shi Zhijun",
+    "Nanjing Forestry University",
+    "Nanjing",
+    "Jiangsu",
+    "City-University Integration",
+    "Integration of Sci-Tech and Industrial Innovation",
+    "Industry-Education Integration"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "shi-zhijun-huaian"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-NJ",
+      "CN-JS"
+    ],
+    "companies": [
+      {
+        "name_zh": "南京林业大学",
+        "name_en": "Nanjing Forestry University"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261201-gov_yan_cheng-ef951e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_chang_zhou",
+      "source_tier": 4,
+      "url": "https://www.jiangsu.gov.cn/art/2026/12/1/art_60096_11867572.html",
+      "title_zh": "江苏省人民政府 要闻关注 南林举办首届校城融合高质量发展大会",
+      "published_at": "2026-12-01T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

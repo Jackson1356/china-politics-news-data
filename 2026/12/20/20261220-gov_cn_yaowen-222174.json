@@ -1,0 +1,119 @@
+{
+  "id": "20261220-gov_cn_yaowen-222174",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089400.htm",
+  "title_zh": "王毅会见肯尼亚内阁首席部长兼外长穆达瓦迪",
+  "title_en": "Wang Yi Meets Kenyan Prime Cabinet Secretary and Foreign Minister Mudavadi",
+  "summary_zh": "12月19日，中共中央政治局委员、外交部长王毅在上海会见肯尼亚内阁首席部长兼外长穆达瓦迪，双方就深化中肯合作及人工智能等议题交换意见。",
+  "summary_en": "On December 19, Chinese Foreign Minister Wang Yi met in Shanghai with Kenyan Prime Cabinet Secretary and Foreign Minister Mudavadi to discuss deepening bilateral cooperation and global issues such as AI.",
+  "body_zh": "新华社上海12月19日电（记者吴梦桐、方喆）中共中央政治局委员、外交部长王毅19日在上海会见肯尼亚内阁首席部长兼外长穆达瓦迪。\n王毅表示，习近平主席同鲁托总统在二十国集团迈阿密峰会期间友好交流，为中肯关系发展指明方向。中方赞赏肯方积极支持和响应习近平主席提出的重大理念倡议，率先加入世界人工智能合作组织。我们要以两国元首重要共识为根本遵循，推动两国各领域合作迈上新台阶，共同实现现代化。\n穆达瓦迪表示，肯尼亚坚定支持中方在人工智能等全球性议题上的理念倡议，愿同中方共同构建更加紧密的肯中命运共同体。",
+  "image_url": null,
+  "published_at": "2026-12-20T12:00:00+00:00",
+  "event_date": "2026-12-19",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "foreign",
+  "keywords": [
+    "中肯关系",
+    "人工智能合作",
+    "命运共同体"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "穆达瓦迪",
+      "name_en": "Musalia Mudavadi"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SH",
+      "name_zh": "上海",
+      "name_en": "Shanghai"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中肯关系",
+      "name_en": "China-Kenya Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能合作",
+      "name_en": "AI Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "命运共同体",
+      "name_en": "Community with a Shared Future"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "穆达瓦迪",
+    "外交部",
+    "上海",
+    "中肯关系",
+    "人工智能合作",
+    "命运共同体",
+    "习近平"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Musalia Mudavadi",
+    "Ministry of Foreign Affairs",
+    "Shanghai",
+    "China-Kenya Relations",
+    "AI Cooperation",
+    "Community with a Shared Future"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "wang-yi"
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-SH"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261220-gov_cn_yaowen-222174",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "20261215-gov_bao_ji-d5e880",
+  "source": "gov_bao_ji",
+  "source_name_zh": "宝鸡市政府网",
+  "source_name_en": "宝鸡 Government Portal",
+  "source_media_id": "gov-cn-prefecture-bao_ji",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.baoji.gov.cn/col46/col52/202612/t20261215_1324100.html",
+  "title_zh": "宝鸡市委常委会召开会议 研究大气污染治理、乡村全面振兴等工作",
+  "title_en": "Baoji Municipal Party Standing Committee Meets on Air Pollution Control, Rural Revitalization and Other Work",
+  "summary_zh": "12月14日，宝鸡市委常委会召开会议，市委书记陈晓勇主持，学习贯彻中央经济工作会议精神，研究大气污染治理、乡村全面振兴、“十五五”人才发展等工作。",
+  "summary_en": "On December 14, the Baoji Municipal Party Standing Committee met under Secretary Chen Xiaoyong to implement the Central Economic Work Conference spirit and study air pollution control, rural revitalization and talent development plans.",
+  "body_zh": "12月14日，市委常委会召开会议，学习中央经济工作会议精神和习近平总书记近期重要讲话精神，传达学习省委常委会（扩大）会议精神，研究全市大气污染治理、乡村全面振兴、“十五五”人才发展、关心下一代等工作。市委书记陈晓勇主持会议。\n会议强调，习近平总书记在中央经济工作会议上的重要讲话，为我们做好明年和今后一个时期的经济工作提供了根本遵循。全市各级各部门要结合12月7日中共中央政治局会议和12月4日党外人士座谈会精神，落实省委常委会（扩大）会议工作要求，推动经济持续向新向优向好发展。要统筹好今年决胜收官和明年工作谋划，把准政策导向，精准施策推进培育和激发内需潜力、经济转型发展、统筹发展和安全、高水平对外开放、加强民生保障和促进共同富裕、筑牢农业农村发展基础、经济社会绿色低碳转型等各项工作。要加强党的全面领导，坚决实现稳增长等各项目标任务，压紧压实民生领域信访问题集中治理攻坚责任，全力维护群众合法权益和社会大局稳定，确保今年圆满收官、明年良好开局。\n会议指出，要深入学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话精神，抓实文化繁荣发展重点任务。要以高度的政治自觉压紧压实大气污染治理责任，推动全市生态环境质量稳步改善。\n会议要求，要把牢推进乡村全面振兴正确方向，持续做好常态化帮扶、特色产业发展、就业帮扶等工作。要抓紧抓实“十五五”人才发展工作，为高质量发展提供坚强人才保障。要站在党和国家薪火相传、后继有人的战略高度，做好关心下一代工作，助推全市青少年健康成长。\n会议还研究了其他事项。",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-14",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "party",
+  "keywords": [
+    "中央经济工作会议精神",
+    "大气污染治理",
+    "乡村全面振兴",
+    "人才发展"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-SN-BJ",
+      "name_zh": "宝鸡",
+      "name_en": "Baoji"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中央经济工作会议精神",
+      "name_en": "Central Economic Work Conference"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "大气污染治理",
+      "name_en": "Air Pollution Control"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "乡村全面振兴",
+      "name_en": "Rural Revitalization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人才发展",
+      "name_en": "Talent Development"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "宝鸡",
+    "中央经济工作会议精神",
+    "大气污染治理",
+    "乡村全面振兴",
+    "人才发展",
+    "习近平"
+  ],
+  "tags_en": [
+    "Baoji",
+    "Central Economic Work Conference",
+    "Air Pollution Control",
+    "Rural Revitalization",
+    "Talent Development"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "陈晓勇"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261215-gov_bao_ji-d5e880",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}
