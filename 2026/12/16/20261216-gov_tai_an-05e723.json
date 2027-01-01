@@ -1,0 +1,104 @@
+{
+  "id": "20261216-gov_tai_an-05e723",
+  "source": "gov_tai_an",
+  "source_name_zh": "泰安市政府网",
+  "source_name_en": "泰安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-tai_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.taian.gov.cn/art/2026/12/16/art_46736_10375606.html",
+  "title_zh": "李国强主持召开泰安市人民政府常务会议",
+  "title_en": "Li Guoqiang Chairs Executive Meeting of Tai'an Municipal Government",
+  "summary_zh": "12月15日，泰安市市长李国强主持召开市政府常务会议，学习贯彻中央经济工作会议精神，审议通过《数智泰安建设“十五五”规划》，部署冲刺年度目标与安全生产工作。",
+  "summary_en": "On December 15, Tai'an Mayor Li Guoqiang chaired an executive meeting of the municipal government to implement the Central Economic Work Conference guidelines, approve the 15th Five-Year Plan for digital-intelligent Tai'an, and set year-end and safety tasks.",
+  "body_zh": "李国强主持召开市人民政府常务会议\n发布日期：2026-12-16 09:33\n浏览次数：\n12月15日，市委副书记、市长李国强主持召开市人民政府常务会议，集体学习习近平总书记在中央经济工作会议上的重要讲话精神，研究数智泰安建设等工作。\n会议指出，要切实把思想和行动统一到习近平总书记在中央经济工作会议上的重要讲话精神上来，准确把握明年经济工作的总体要求、政策取向和重点任务，逐项对照梳理，找准泰安的结合点、着力点，推动明年工作开好局、起好步，为全年高质量发展筑牢坚实根基。要紧盯年度目标任务，逐项对账盘点，以决战决胜的姿态全力冲刺，确保今年圆满收官。要统筹好发展和安全，扎实做好安全生产、森林防灭火、民生保障、市场保供稳价和困难群众帮扶等工作，深入排查化解各类风险，坚决守住安全稳定底线。\n会议审议并原则通过《数智泰安建设“十五五”规划》，要求用足用好泰安场景和赛事资源，持续放大首届CMG世界机器人登泰山大赛效应，围绕智能机器人、具身智能、脑机接口等产业链关键环节，精准谋划招引一批优质产业项目，全力支持已落地企业做大做强，推动资源优势加快转化为产业增量，为经济社会高质量发展注入更强动能。\n会议还研究了其他事项。\n打印",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-15",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "economy",
+  "keywords": [
+    "中央经济工作会议精神",
+    "数智建设",
+    "高质量发展"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "李国强",
+      "name_en": "Li Guoqiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-TA",
+      "name_zh": "泰安",
+      "name_en": "Tai'an"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中央经济工作会议精神",
+      "name_en": "Central Economic Work Conference Guidelines"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数智建设",
+      "name_en": "Digital-Intelligent Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高质量发展",
+      "name_en": "High-Quality Development"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "李国强",
+    "泰安",
+    "中央经济工作会议精神",
+    "数智建设",
+    "高质量发展",
+    "习近平"
+  ],
+  "tags_en": [
+    "Li Guoqiang",
+    "Tai'an",
+    "Central Economic Work Conference Guidelines",
+    "Digital-Intelligent Development",
+    "High-Quality Development"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "李国强"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-TA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261216-gov_tai_an-05e723",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

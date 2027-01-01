@@ -1,0 +1,92 @@
+{
+  "id": "20261228-gov_shan_wei-ecb13b",
+  "source": "gov_shan_wei",
+  "source_name_zh": "汕尾市政府网",
+  "source_name_en": "汕尾 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shan_wei",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shanwei.gov.cn/shanwei/zwgk/jcxx/zwdt/zwyw/content/post_1321831.html",
+  "title_zh": "中国共产党汕尾市第九次代表大会举行预备会议",
+  "title_en": "Preparatory Meeting Held for 9th CPC Shanwei Municipal Congress",
+  "summary_zh": "12月27日下午，中国共产党汕尾市第九次代表大会预备会议在马思聪艺术中心举行，通过代表资格审查委员会成员、大会主席团成员、秘书长名单及大会议程。",
+  "summary_en": "On the afternoon of Dec 27, the preparatory meeting of the 9th CPC Shanwei Municipal Congress convened in Shanwei, approving the delegate credentials committee, the presidium, the secretary-general and the congress agenda.",
+  "body_zh": "12月27日下午，中国共产党汕尾市第九次代表大会预备会议在马思聪艺术中心举行。受逯峰同志委托，范德繁同志主持会议。\n预备会议应出席代表400名，实到389名，实到会代表超过应到会代表的半数，符合规定人数。出席会议的代表以举手表决方式，通过了由8人组成的大会代表资格审查委员会成员名单，通过了由30人组成的大会主席团成员名单，通过了刘星同志为大会秘书长。\n预备会议还审议通过了市第九次党代会的议程。大会议程为：一、听取和审查中国共产党汕尾市第八届委员会的报告；二、审查中国共产党汕尾市第八届纪律检查委员会的工作报告；三、选举中国共产党汕尾市第九届委员会；四、选举中国共产党汕尾市第九届纪律检查委员会。\n记者：陈晓铭　　通讯员：单伟宗",
+  "image_url": null,
+  "published_at": "2026-12-28T12:00:00+00:00",
+  "event_date": "2026-12-27",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "party",
+  "keywords": [
+    "党代会",
+    "党内选举",
+    "纪律检查"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-GD-SW",
+      "name_zh": "汕尾",
+      "name_en": "Shanwei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会",
+      "name_en": "Party Congress"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党内选举",
+      "name_en": "Intra-Party Elections"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪律检查",
+      "name_en": "Discipline Inspection"
+    },
+    {
+      "kind": "person",
+      "id": "lu-feng-shanwei",
+      "name_zh": "逯峰",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "汕尾",
+    "党代会",
+    "党内选举",
+    "纪律检查",
+    "逯峰"
+  ],
+  "tags_en": [
+    "Shanwei",
+    "Party Congress",
+    "Intra-Party Elections",
+    "Discipline Inspection"
+  ],
+  "entities": {
+    "politicians": [
+      "lu-feng-shanwei"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-SW"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261228-gov_shan_wei-ecb13b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

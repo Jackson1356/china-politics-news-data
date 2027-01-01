@@ -1,0 +1,116 @@
+{
+  "id": "20261217-beijing_daily-a2fc2b",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/17/12071225.shtml",
+  "title_zh": "外交部介绍中国—中亚外长第七次会晤主要安排和中方期待",
+  "title_en": "Foreign Ministry Briefs on Arrangements and Expectations for 7th China-Central Asia Foreign Ministers' Meeting",
+  "summary_zh": "12月17日，外交部发言人郭嘉昆在例行记者会上介绍中国—中亚外长第七次会晤主要安排，会晤将在福建泉州举行，旨在落实峰会成果并启动第三届峰会筹备。",
+  "summary_en": "On Dec 17, MFA spokesperson Guo Jiakun briefed on the 7th China-Central Asia Foreign Ministers' Meeting in Quanzhou, Fujian, which aims to implement summit outcomes and prepare for next year's third summit.",
+  "body_zh": "12月17日，外交部发言人郭嘉昆主持例行记者会。\n有记者提问，发言人刚刚宣布中方将同中亚国家在福建泉州共同举行中国—中亚外长第七次会晤。能否介绍一下会议的主要安排和中方期待？\n郭嘉昆表示，2020年7月中国—中亚外长会晤机制成立以来，迄今已成功举办6次会晤。本次外长会晤旨在推动落实此前中国—中亚峰会成果，启动明年在中国举行的第三届峰会筹备工作。六国外长还将就深化各领域合作、加快中国—中亚机制建设以及共同关心的国际和地区问题进行交流。\n他表示，中方愿以本次会晤为契机，弘扬“中国—中亚精神”，凝聚更多合作共识，确保第三届中国—中亚峰会取得圆满成功，推动中国—中亚命运共同体建设走深走实。\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "foreign",
+  "keywords": [
+    "中国—中亚合作",
+    "外长会晤机制",
+    "命运共同体",
+    "峰会筹备"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": "Fujian"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ-QZ",
+      "name_zh": "泉州",
+      "name_en": "Quanzhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中国—中亚合作",
+      "name_en": "China-Central Asia Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "外长会晤机制",
+      "name_en": "Foreign Ministers' Meeting Mechanism"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "命运共同体",
+      "name_en": "Community with a Shared Future"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "峰会筹备",
+      "name_en": "Summit Preparations"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "福建",
+    "泉州",
+    "中国—中亚合作",
+    "外长会晤机制",
+    "命运共同体",
+    "峰会筹备"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "Fujian",
+    "Quanzhou",
+    "China-Central Asia Cooperation",
+    "Foreign Ministers' Meeting Mechanism",
+    "Community with a Shared Future",
+    "Summit Preparations"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "郭嘉昆"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-FJ",
+      "CN-FJ-QZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261217-beijing_daily-a2fc2b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

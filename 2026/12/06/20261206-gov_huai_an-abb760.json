@@ -1,0 +1,105 @@
+{
+  "id": "20261206-gov_huai_an-abb760",
+  "source": "gov_huai_an",
+  "source_name_zh": "淮安市政府网",
+  "source_name_en": "淮安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaian.gov.cn/col/16655_185673/art/17960544/1796520772907rXRWd7SH.html",
+  "title_zh": "全省碳达峰碳中和工作推进会议召开",
+  "title_en": "Jiangsu Holds Provincial Meeting on Carbon Peak and Carbon Neutrality",
+  "summary_zh": "12月4日，江苏省召开全省碳达峰碳中和工作推进会议，省长刘小涛出席并讲话，研究部署能源绿色转型、产业低碳化和重点领域节能降碳等工作。",
+  "summary_en": "On Dec 4, Jiangsu province held a meeting on advancing carbon peaking and carbon neutrality, where Governor Liu Xiaotao called for green energy transition, low-carbon industries and energy-saving measures in key sectors.",
+  "body_zh": "全省碳达峰碳中和工作推进会议召开\n12月4日，全省碳达峰碳中和工作推进会议召开，深入学习贯彻习近平生态文明思想和习近平总书记对江苏工作重要讲话精神，认真落实省党代会部署要求，围绕积极稳妥推进和实现碳达峰，研究安排下一阶段重点工作，加快推动经济社会发展全面绿色转型。省长刘小涛出席会议并讲话。\n会议指出，实现碳达峰碳中和，是以习近平同志为核心的党中央经过深思熟虑作出的重大战略决策。各地各部门要完整准确全面贯彻新发展理念，深入落实碳排放总量和强度双控制度，加力推进产业和能源结构调整优化，更高水平、更高质量做好节能降碳工作，确保如期实现碳达峰目标。\n会议强调，要扎实推动能源绿色转型，大力发展非化石能源，加快构建新型电力系统，积极推广绿电直连、绿电专变等模式，稳步实现煤炭和石油消费达峰。深入推进产业绿色化低碳化，强化人工智能赋能，加快传统产业绿色低碳技术改造，培育壮大绿色新兴产业、未来产业，打造有全国影响力的绿色服务业集聚区。深化工业、建筑、交通、公共机构、算力设施等重点领域节能降碳，高标准建设零碳园区，推进新能源重卡规模化应用。强化财政、金融、科技支撑，深化碳排放权市场化交易等重点改革，开展绿色低碳全民行动，营造全社会参与“双碳”、支持“双碳”的浓厚氛围。\n省委常委、副省长沈剑荣主持。省政府秘书长赵建军，省有关部门单位负责同志，各设区市、县（市、区）负责同志，部分园区和用能企业负责人分别在主会场、分会场参加。省发展改革委通报有关工作情况，徐州市、常州市、连云港徐圩新区、盐城大丰港经济开发区、省国信集团、南京钢铁公司交流发言。\n市长杨新忠、市政府秘书长马乃骏在淮安分会场收听收看会议。",
+  "image_url": null,
+  "published_at": "2026-12-06T12:00:00+00:00",
+  "event_date": "2026-12-04",
+  "ingested_at": "2026-12-07T13:40:00Z",
+  "topic": "industry",
+  "keywords": [
+    "碳达峰碳中和",
+    "绿色转型",
+    "能源结构调整",
+    "节能降碳"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-JS",
+      "name_zh": "江苏",
+      "name_en": "Jiangsu"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "碳达峰碳中和",
+      "name_en": "Carbon Peaking and Carbon Neutrality"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "绿色转型",
+      "name_en": "Green Transition"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "能源结构调整",
+      "name_en": "Energy Mix Adjustment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "节能降碳",
+      "name_en": "Energy Saving and Carbon Reduction"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "江苏",
+    "碳达峰碳中和",
+    "绿色转型",
+    "能源结构调整",
+    "节能降碳",
+    "习近平"
+  ],
+  "tags_en": [
+    "Jiangsu",
+    "Carbon Peaking and Carbon Neutrality",
+    "Green Transition",
+    "Energy Mix Adjustment",
+    "Energy Saving and Carbon Reduction"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "沈剑荣"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261205-xinhua_js-b65767",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

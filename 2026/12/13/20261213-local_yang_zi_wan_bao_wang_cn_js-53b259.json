@@ -1,0 +1,102 @@
+{
+  "id": "20261213-local_yang_zi_wan_bao_wang_cn_js-53b259",
+  "source": "local_yang_zi_wan_bao_wang_cn_js",
+  "source_name_zh": "扬子晚报网",
+  "source_name_en": "扬子晚报网",
+  "source_media_id": "cac-cn-js-ba1e37c706",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-JS",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.yzwb.net/news/txs/202612/t20261213_421862.html",
+  "title_zh": "印尼一架军用直升机训练时坠毁 已致6人死亡",
+  "title_en": "Indonesian Army Helicopter Crashes During Training, Killing 6",
+  "summary_zh": "12月13日，印尼陆军一架直升机在西爪哇省万隆市训练时坠毁，机上7人中6人死亡、1人受伤，事故原因仍在调查。",
+  "summary_en": "On December 13, an Indonesian Army helicopter crashed during a training flight in Bandung, West Java, killing six of the seven people on board and injuring one. The cause is under investigation.",
+  "body_zh": "印尼一架军用直升机训练时坠毁 已致6人死亡\n据印尼陆军方面消息，当地时间12月13日，印尼陆军一架直升机在西爪哇省万隆市坠毁，机上7人中6人死亡、1人受伤。\n印尼陆军表示，事故原因仍在调查中。军方尚未公布事故发生的具体经过、飞行路线及事发时的天气情况。（总台记者 陶家乐）",
+  "image_url": null,
+  "published_at": "2026-12-13T12:00:00+00:00",
+  "event_date": "2026-12-13",
+  "ingested_at": "2026-12-13T18:01:34Z",
+  "topic": "foreign",
+  "keywords": [
+    "军事训练",
+    "飞行安全",
+    "事故调查"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "万隆",
+      "name_en": "Bandung"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "西爪哇省",
+      "name_en": "West Java"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "军事训练",
+      "name_en": "Military Training"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "飞行安全",
+      "name_en": "Aviation Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "事故调查",
+      "name_en": "Accident Investigation"
+    },
+    {
+      "kind": "person",
+      "id": "wan-long-shijingshan",
+      "name_zh": "万隆",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "万隆",
+    "西爪哇省",
+    "军事训练",
+    "飞行安全",
+    "事故调查",
+    "万隆"
+  ],
+  "tags_en": [
+    "Bandung",
+    "West Java",
+    "Military Training",
+    "Aviation Safety",
+    "Accident Investigation"
+  ],
+  "entities": {
+    "politicians": [
+      "wan-long-shijingshan",
+      {
+        "id": null,
+        "name_zh": "陆军"
+      }
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 2,
+  "cluster_id": "evt-20261213-local_yang_zi_wan_bao_wang_cn_js-53b259",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "20261231-gov_cn_yaowen-883585",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090295.htm",
+  "title_zh": "国家铁路元旦假期运输预计发送旅客7800万人次",
+  "title_en": "National Railway Expected to Handle 78 Million Passenger Trips Over New Year Holiday",
+  "summary_zh": "铁路元旦假期运输自2026年12月31日启动至2027年1月4日，为期5天，国家铁路预计发送旅客7800万人次，1月1日为客流最高峰。",
+  "summary_en": "China's national railway began five-day New Year holiday transport on Dec 31, 2026, expecting 78 million passenger trips, with Jan 1 the busiest day.",
+  "body_zh": "新华社北京12月31日电（记者 叶昊鸣）记者31日从中国国家铁路集团有限公司获悉，铁路元旦假期运输自2026年12月31日启动，至2027年1月4日结束，为期5天，国家铁路预计发送旅客7800万人次，其中1月1日为客流最高峰。\n据国铁集团客运部有关负责人介绍，铁路部门将加大客运能力供给，在12月28日实施2027年一季度列车运行图的基础上实行高峰运行图，日均计划开行旅客列车1.3万列，安排加开跨铁路局集团公司旅客列车518列。在热门方向和区段采取加开临时旅客列车、动车组重联运行、普速客车加挂车辆等措施增加运力供给，满足旅客出行需求。\n提升旅客出行体验方面，这位负责人表示，将用好铁路12306候补购票、在线选座（铺）、同车接续等功能，加强行程信息提示服务。协调地方交通运输部门加密公交、地铁运行频次，延长运营时间。持续丰富旅客列车餐食品类，拓展动车组预约订餐服务，提供多品种、多价位的特色美食。加大老幼病残孕重点旅客服务力度，开辟绿色通道，提升线上预约和线下响应效率。\n元旦假期运输期间，铁路部门将持续加强物流服务保障，统筹做好煤炭等国计民生重点物资运输，确保国家铁路直供电厂存煤保持在合理水平，满足假日期间重点企业原材料和产成品运输需求，并统筹做好粮油肉蛋奶果蔬等节日物资运输。开好中欧、中亚、西部陆海新通道班列和中老铁路国际货物列车，保障国际产业链供应链稳定畅通。",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "economy",
+  "keywords": [
+    "元旦假期运输",
+    "铁路客运保障",
+    "重点物资运输"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "CRG",
+      "name_zh": "中国国家铁路集团有限公司",
+      "name_en": "China State Railway Group Co., Ltd."
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "元旦假期运输",
+      "name_en": "New Year Holiday Transport"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "铁路客运保障",
+      "name_en": "Railway Passenger Capacity"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "重点物资运输",
+      "name_en": "Key Materials Logistics"
+    }
+  ],
+  "tags_zh": [
+    "中国国家铁路集团有限公司",
+    "元旦假期运输",
+    "铁路客运保障",
+    "重点物资运输"
+  ],
+  "tags_en": [
+    "China State Railway Group Co., Ltd.",
+    "New Year Holiday Transport",
+    "Railway Passenger Capacity",
+    "Key Materials Logistics"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CRG"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261231-gov_cn_yaowen-883585",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

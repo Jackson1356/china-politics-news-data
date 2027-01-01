@@ -1,0 +1,97 @@
+{
+  "id": "20261215-gov_wu_xi-6b622b",
+  "source": "gov_wu_xi",
+  "source_name_zh": "无锡市政府网",
+  "source_name_en": "无锡 Government Portal",
+  "source_media_id": "gov-cn-prefecture-wu_xi",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.wuxi.gov.cn/doc/2026/12/15/4871203.shtml",
+  "title_zh": "无锡地铁4号线二期工程开通运营",
+  "title_en": "Wuxi Metro Line 4 Phase II Opens to Traffic",
+  "summary_zh": "12月14日，无锡地铁4号线二期工程开通运营，全市轨道交通线网里程突破150公里。市委书记蒋锋、市长蔡剑峰与市民共同参加首乘活动。",
+  "summary_en": "On Dec 14, Wuxi Metro Line 4 Phase II opened, pushing the city's rail network past 150 km. Party Secretary Jiang Feng and Mayor Cai Jianfeng joined residents on the inaugural ride.",
+  "body_zh": "发布时间：2026-12-15 07:01 文字大小： [ 大 中 小 ] 浏览次数：\n12月14日，无锡地铁4号线二期工程开通运营，标志着我市轨道交通线网里程正式突破150公里。市委书记蒋锋、市长蔡剑峰与市民群众共同参加首乘活动，并向所有建设者、参与者表示衷心感谢、致以诚挚慰问。市领导刘建东、张立军，市政府秘书长陈寿彬参加活动。\n地铁4号线二期是我市地铁第三期建设规划的首条线路，于2022年6月开工，全长8.3公里，共设6座地下站。其中，线路在博览中心站与4号线一期贯通成环，并在无锡新区站与地铁3号线、沪宁城际高铁完成“三线换乘”，串联起无锡高新区、太湖新城、蠡湖新城和惠山板块。活动现场，蒋锋、蔡剑峰视频连线无锡地铁控制中心，了解地铁4号线二期工程开通准备情况。屏幕显示，地铁列车备妥待发，调度指挥在岗待命，车站保障井然有序、全部到位。各项工作准备就绪后，地铁4号线二期工程首发列车正式发车。\n自2009年启动城市轨道交通工程建设以来，我市先后建成开通地铁1号线、2号线、1号线南延线、3号线一期、4号线和S1线，“轨道上的无锡”建设迈出坚实步伐。市地铁集团主要负责人表示，面向未来将加力推进地铁5号线、6号线、锡宜S2线以及硕放机场配套工程建设，并推动“地铁+文商旅体”融合，更好促进地铁与社区、医院、学校等城市公共服务功能一体化衔接，进一步擦亮“畅心畅行”运营品牌。\n开通仪式结束后，蒋锋、蔡剑峰等与市民群众共同乘坐无锡地铁4号线二期首发列车。",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-14",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "economy",
+  "keywords": [
+    "轨道交通",
+    "基础设施建设",
+    "城市交通"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "jiang-feng-wuxi",
+      "name_zh": "蒋锋",
+      "name_en": "Jiang Feng"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-WX",
+      "name_zh": "无锡",
+      "name_en": "Wuxi"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "轨道交通",
+      "name_en": "Rail Transit"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "基础设施建设",
+      "name_en": "Infrastructure Construction"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "城市交通",
+      "name_en": "Urban Transportation"
+    }
+  ],
+  "tags_zh": [
+    "蒋锋",
+    "无锡",
+    "轨道交通",
+    "基础设施建设",
+    "城市交通"
+  ],
+  "tags_en": [
+    "Jiang Feng",
+    "Wuxi",
+    "Rail Transit",
+    "Infrastructure Construction",
+    "Urban Transportation"
+  ],
+  "entities": {
+    "politicians": [
+      "jiang-feng-wuxi",
+      {
+        "id": null,
+        "name_zh": "陈寿彬"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-WX"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261215-gov_wu_xi-6b622b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

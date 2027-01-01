@@ -1,0 +1,104 @@
+{
+  "id": "20261229-xinhua_politics-51d415",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261229/b8043eee35f547a8b71ce330378fcabc/c.html",
+  "title_zh": "元旦假期日均出入境旅客将达236万人次",
+  "title_en": "Daily Border Crossings to Reach 2.36 Million During New Year Holiday",
+  "summary_zh": "国家移民管理局12月29日预测，元旦假期全国口岸日均出入境旅客将达236万人次，同比增长7%，客流高峰集中在12月31日晚和1月1日。",
+  "summary_en": "China's National Immigration Administration forecast on Dec 29 that daily border crossings during the New Year holiday will reach 2.36 million, up 7% year on year, with peaks on Dec 31 evening and Jan 1.",
+  "body_zh": "新华社北京12月29日电（记者孙鹏程）记者12月29日从国家移民管理局获悉，据预测，元旦假期日均出入境旅客将达236万人次，较去年同期增长7%；出入境客流高峰主要集中在2026年12月31日晚间和2027年1月1日。\n随着移民管理领域改革持续深化，一系列通关便利政策落地见效，元旦假期全国口岸将迎来出入境客流高峰。大型空港口岸出入境客流将稳步增长，上海浦东、广州白云、北京首都、深圳宝安、北京大兴、成都天府等国际机场日均出入境旅客预计分别为9.6万、6万、4.6万、2万、1.8万、1.7万人次。同时，元旦期间内地与港澳地区假期重合，粤港澳三地将举办演唱会、烟花汇演等多场大型活动，毗邻港澳陆路口岸通关流量也将明显增多。",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "economy",
+  "keywords": [
+    "出入境管理",
+    "通关便利化",
+    "元旦假期客流"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "国家移民管理局",
+      "name_en": "National Immigration Administration"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "出入境管理",
+      "name_en": "Exit-Entry Administration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "通关便利化",
+      "name_en": "Customs Clearance Facilitation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "元旦假期客流",
+      "name_en": "New Year Holiday Travel Flow"
+    }
+  ],
+  "tags_zh": [
+    "国家移民管理局",
+    "北京",
+    "出入境管理",
+    "通关便利化",
+    "元旦假期客流"
+  ],
+  "tags_en": [
+    "National Immigration Administration",
+    "Beijing",
+    "Exit-Entry Administration",
+    "Customs Clearance Facilitation",
+    "New Year Holiday Travel Flow"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "国家移民管理局",
+        "name_en": "National Immigration Administration"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261229-xinhua_politics-51d415",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "paper_zhengjing",
+      "source_tier": 1,
+      "url": "https://www.thepaper.cn/newsDetail_forward_34808157",
+      "title_zh": "元旦假期日均出入境旅客将达236万人次，较去年同期增长7%",
+      "published_at": "2026-12-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

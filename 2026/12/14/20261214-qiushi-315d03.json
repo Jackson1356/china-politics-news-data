@@ -1,0 +1,101 @@
+{
+  "id": "20261214-qiushi-315d03",
+  "source": "qiushi",
+  "source_name_zh": "求是网",
+  "source_name_en": "Qiushi Theory",
+  "source_media_id": "qiushi",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://www.qstheory.cn/20261214/c3dac8e4afa641e89c4953e93baab4ce/c.html",
+  "title_zh": "习近平致电祝贺巴罗当选连任冈比亚总统",
+  "title_en": "Xi Jinping Sends Congratulatory Message to Barrow on His Re-election as Gambian President",
+  "summary_zh": "12月12日，国家主席习近平致电阿达马·巴罗，祝贺他当选连任冈比亚共和国总统，并表示愿推动中冈战略伙伴关系行稳致远。",
+  "summary_en": "On December 12, President Xi Jinping sent a message to Adama Barrow congratulating him on his re-election as President of The Gambia, pledging to advance the bilateral strategic partnership.",
+  "body_zh": "新华社北京12月14日电 12月12日，国家主席习近平致电阿达马·巴罗，祝贺他当选连任冈比亚共和国总统。\n习近平指出，中国同冈比亚是好朋友、好兄弟。复交10年来，两国关系全面快速发展，双方在涉及彼此核心利益和重大关切问题上坚定相互支持，各领域合作成果丰硕。巴罗总统领导冈比亚各界坚持一个中国原则，中方高度赞赏。我愿继续同巴罗总统一道努力，推动中冈战略伙伴关系行稳致远，更好造福两国人民。\n网站编辑 -\n汤宝兰\n张盼 审核 - 郝遥",
+  "image_url": null,
+  "published_at": "2026-12-14T12:00:00+00:00",
+  "event_date": "2026-12-12",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "foreign",
+  "keywords": [
+    "中冈关系",
+    "战略伙伴关系",
+    "一个中国原则"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中冈关系",
+      "name_en": "China-Gambia Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略伙伴关系",
+      "name_en": "Strategic Partnership"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "一个中国原则",
+      "name_en": "One-China Principle"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "北京",
+    "中冈关系",
+    "战略伙伴关系",
+    "一个中国原则"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Beijing",
+    "China-Gambia Relations",
+    "Strategic Partnership",
+    "One-China Principle"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261214-qiushi-315d03",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://tv.cctv.com/2026/12/14/VIDEnuBgMbb0kAFSoWo99b8B261214.shtml",
+      "title_zh": "[视频]习近平致电祝贺巴罗当选连任冈比亚总统",
+      "published_at": "2026-12-14T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

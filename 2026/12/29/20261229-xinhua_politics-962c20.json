@@ -1,0 +1,106 @@
+{
+  "id": "20261229-xinhua_politics-962c20",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261229/a60e9ee9e5ab45f0b37cecb0c91aaa42/c.html",
+  "title_zh": "报告显示基层诊疗人次和占比连续5年“双提升”",
+  "title_en": "Report Shows Five Consecutive Years of \"Dual Increase\" in Grassroots Medical Visits and Their Share",
+  "summary_zh": "12月29日，国务院关于促进公立医院改革和发展工作情况的报告提请十四届全国人大常委会第二十六次会议审议，报告显示2021年以来基层诊疗人次和占比连续5年“双提升”。",
+  "summary_en": "On Dec 29, the State Council's report on promoting public hospital reform and development was submitted to the 26th session of the 14th NPC Standing Committee, showing grassroots medical visits and their share both rose for five straight years since 2021.",
+  "body_zh": "新华社北京12月29日电（记者彭韵佳、李恒）国务院关于促进公立医院改革和发展工作情况的报告12月29日提请十四届全国人大常委会第二十六次会议审议。报告显示，2021年以来，基层诊疗人次和占比连续5年“双提升”，推动实现“日常疾病在基层解决”。\n近年来，我国积极发挥公立医院在分级诊疗体系中的作用，持续提升基层服务能力。根据报告，三级公立医院帮扶1000余所县级医院，推动人员和服务下沉基层。深入实施医疗卫生强基工程，超过90%的居民在15分钟内能到达最近的医疗服务点。运用人工智能赋能基层能力提升，远程医疗服务网络覆盖所有地市和县区。扩大基层药品种类，加强与上级医院用药衔接。\n同时，紧密型医联体加快建设。81个城市开展紧密型城市医疗集团试点，2199个县区推进紧密型县域医共体建设。对符合条件的紧密型县域医共体实行医保“总额付费、结余留用、合理超支分担”。2025年，超过90%的县域医共体基层单位有上级医院医务人员长期派驻，约80%的县区初步建成影像、心电、检验等资源共享中心，推动实现“一般病在市县解决”。\n报告显示，我国布局建设一批国家医学中心和国家区域医疗中心，落实群众危重症转诊会诊、基层医疗卫生机构帮扶等功能定位，带动全国和区域医疗水平整体提升，推动实现“大病不出省”。同时，转诊会诊等便民服务正在加强。以地市为单位推进二级及以上公立医院转诊会诊中心建设，加强首诊管理和转诊接续，提升医疗服务连续性。持续推进检查检验结果互认，所有地市均已实现辖区内互认项目超过300项。",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "welfare",
+  "keywords": [
+    "公立医院改革",
+    "分级诊疗",
+    "基层医疗服务"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "全国人大常委会",
+      "name_en": "NPC Standing Committee"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "公立医院改革",
+      "name_en": "Public Hospital Reform"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "分级诊疗",
+      "name_en": "Tiered Diagnosis and Treatment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "基层医疗服务",
+      "name_en": "Grassroots Healthcare Services"
+    }
+  ],
+  "tags_zh": [
+    "国务院",
+    "全国人大常委会",
+    "北京",
+    "公立医院改革",
+    "分级诊疗",
+    "基层医疗服务"
+  ],
+  "tags_en": [
+    "State Council",
+    "NPC Standing Committee",
+    "Beijing",
+    "Public Hospital Reform",
+    "Tiered Diagnosis and Treatment",
+    "Grassroots Healthcare Services"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "全国人大常委会",
+        "name_en": "NPC Standing Committee"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261229-gov_cn_yaowen-28914b",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

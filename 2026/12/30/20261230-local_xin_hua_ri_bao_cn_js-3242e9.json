@@ -1,0 +1,99 @@
+{
+  "id": "20261230-local_xin_hua_ri_bao_cn_js-3242e9",
+  "source": "local_xin_hua_ri_bao_cn_js",
+  "source_name_zh": "新华日报",
+  "source_name_en": "新华日报",
+  "source_media_id": "cac-cn-js-a7220bcc5a",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-JS",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.xhby.net/content/s6b362bdfe4b0a767a7f5903d.html",
+  "title_zh": "长三角铁路2027年元旦假期运输方案出台",
+  "title_en": "Yangtze River Delta Railway Releases 2027 New Year Holiday Transport Plan",
+  "summary_zh": "长三角铁路部门近日出台2027年元旦假期运输方案，12月31日至1月4日预计发送旅客超1650万人次，将实行高峰运行图并增开临客。",
+  "summary_en": "Railway authorities in the Yangtze River Delta released the 2027 New Year holiday transport plan, expecting over 16.5 million passenger trips from Dec 31 to Jan 4 with extra trains added.",
+  "body_zh": "长三角铁路2027年元旦假期运输方案出台\nvideo\n近日，长三角铁路2027年元旦假期运输方案出台，铁路部门将动态调整运力，保障旅客顺畅出行。\n2027年元旦假期铁路运输期限，自2026年12月31日到2027年1月4日共5天，长三角铁路预计发送旅客超1650万人次，日均超330万人次。长三角铁路部门将实行高峰运行图，计划开行旅客列车1598.5对，增开临客122.5对。\n铁路南京站预计发送旅客177万人次，较同期增长4.6%。重点增补南京往返郑州、宜昌、汉口、南昌等方向运力；加强宁启线、沪宁高铁、宁蓉线、宁杭高铁等沿线运力配置。\n（本条新闻版权归江苏省广播电视总台所有，转载请注明出处）",
+  "image_url": null,
+  "published_at": "2026-12-30T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "economy",
+  "keywords": [
+    "元旦假期运输",
+    "运力保障",
+    "铁路客运"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "长三角",
+      "name_en": "Yangtze River Delta"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-NJ",
+      "name_zh": "南京",
+      "name_en": "Nanjing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "元旦假期运输",
+      "name_en": "New Year Holiday Transport"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "运力保障",
+      "name_en": "Transport Capacity Guarantee"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "铁路客运",
+      "name_en": "Railway Passenger Services"
+    }
+  ],
+  "tags_zh": [
+    "长三角",
+    "南京",
+    "元旦假期运输",
+    "运力保障",
+    "铁路客运"
+  ],
+  "tags_en": [
+    "Yangtze River Delta",
+    "Nanjing",
+    "New Year Holiday Transport",
+    "Transport Capacity Guarantee",
+    "Railway Passenger Services"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-JS-NJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261230-local_xin_hua_ri_bao_cn_js-3242e9",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_js",
+      "source_tier": 3,
+      "url": "http://js.people.com.cn/n2/2026/1231/c360302-41794859.html",
+      "title_zh": "长三角铁路2027年元旦假期运输方案出台",
+      "published_at": "2026-12-31T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

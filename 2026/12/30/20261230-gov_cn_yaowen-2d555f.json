@@ -1,0 +1,101 @@
+{
+  "id": "20261230-gov_cn_yaowen-2d555f",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090053.htm",
+  "title_zh": "李强签署国务院令 公布《中华人民共和国反间谍法实施条例》",
+  "title_en": "Li Qiang Signs State Council Decree Publishing Implementing Regulations of the Counter-Espionage Law",
+  "summary_zh": "国务院总理李强日前签署国务院令，公布《中华人民共和国反间谍法实施条例》，共6章46条，自2027年2月1日起施行。",
+  "summary_en": "Premier Li Qiang signed a State Council decree publishing the Implementing Regulations of the Counter-Espionage Law, which take effect on February 1, 2027.",
+  "body_zh": "李强签署国务院令\n公布《中华人民共和国反间谍法实施条例》\n新华社北京12月30日电 国务院总理李强日前签署国务院令，公布《中华人民共和国反间谍法实施条例》（以下简称《条例》），自2027年2月1日起施行。《条例》共6章46条，主要规定了以下内容。\n一是明确总体要求。规定反间谍工作坚持党中央集中统一领导，坚持总体国家安全观，实行集中统一、高效权威的领导体制。明确国务院国家安全主管部门主管全国的反间谍工作，公安、保密等部门按照职责分工做好有关工作。授权国务院国家安全主管部门等根据工作需要，对间谍组织及其成员、敌对组织及其成员采取反制、限制和其他惩戒措施。细化完善涉间谍行为、间谍行为以外的危害国家安全行为的认定情形。\n三是完善调查处置措施。强化对国家安全机关工作人员工作证件、执行任务的音视频等的保密管理，细化其他关系国家安全和利益的文件、数据等的认定评估程序，明确查询相关财产信息的程序等。\n四是强化工作保障和监督。明确国家安全机关工作人员依法履行职责受法律保护，地方政府和有关部门依法提供有关工作保障。要求国家安全机关加强涉案财物管理和执法规范化建设，做到严格规范公正文明执法，依法接受监督。",
+  "image_url": null,
+  "published_at": "2026-12-30T12:00:00+00:00",
+  "event_date": "2026-12-30",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "party",
+  "keywords": [
+    "国家安全",
+    "反间谍法",
+    "法治建设"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "li-qiang",
+      "name_zh": "李强",
+      "name_en": "Li Qiang"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国家安全",
+      "name_en": "National Security"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "反间谍法",
+      "name_en": "Counter-Espionage Law"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "法治建设",
+      "name_en": "Legal System Development"
+    }
+  ],
+  "tags_zh": [
+    "李强",
+    "国务院",
+    "国家安全",
+    "反间谍法",
+    "法治建设"
+  ],
+  "tags_en": [
+    "Li Qiang",
+    "State Council",
+    "National Security",
+    "Counter-Espionage Law",
+    "Legal System Development"
+  ],
+  "entities": {
+    "politicians": [
+      "li-qiang"
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261230-gov_cn_yaowen-2d555f",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_shi_zui_shan",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090053.htm",
+      "title_zh": "李强签署国务院令 公布《中华人民共和国反间谍法实施条例》",
+      "published_at": "2026-12-30T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

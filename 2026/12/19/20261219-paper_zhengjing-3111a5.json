@@ -1,0 +1,115 @@
+{
+  "id": "20261219-paper_zhengjing-3111a5",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34739595",
+  "title_zh": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+  "title_en": "State Council Food Safety Office and Three Other Departments Summon Harbin Municipal Government Leaders Over Illegal Slaughter of Sick Pigs",
+  "summary_zh": "12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人，要求彻查并严肃追责问责。",
+  "summary_en": "On Dec 19, China's State Council Food Safety Office, Ministry of Public Security, Ministry of Agriculture and Rural Affairs and market regulator summoned Harbin's municipal government leaders over the illegal slaughter and sale of dying pigs, demanding a thorough probe and accountability.",
+  "body_zh": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人\n国家市场监督管理总局网站\n12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。\n约谈要求，哈尔滨市人民政府要严格落实“四个最严”要求，切实扛起属地责任，深挖彻查事件来龙去脉，及时回应社会关切，严惩重处违法犯罪行为，依法依规依纪对所有涉及人员严肃追责问责。并举一反三，深挖问题根源，堵塞监管漏洞，切实保障肉品质量安全。\n国务院食安办将会同相关部门对哈尔滨市整改落实情况全程跟踪督办。",
+  "image_url": null,
+  "published_at": "2026-12-19T12:00:00+00:00",
+  "event_date": "2026-12-19",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "welfare",
+  "keywords": [
+    "食品安全",
+    "追责问责",
+    "生猪屠宰监管"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MPS",
+      "name_zh": "公安部",
+      "name_en": "Ministry of Public Security"
+    },
+    {
+      "kind": "institution",
+      "id": "MARA",
+      "name_zh": "农业农村部",
+      "name_en": "Ministry of Agriculture and Rural Affairs"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "市场监管总局",
+      "name_en": "State Administration for Market Regulation"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HL-HRB",
+      "name_zh": "哈尔滨",
+      "name_en": "Harbin"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "食品安全",
+      "name_en": "Food Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "追责问责",
+      "name_en": "Accountability"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "生猪屠宰监管",
+      "name_en": "Slaughterhouse Regulation"
+    }
+  ],
+  "tags_zh": [
+    "公安部",
+    "农业农村部",
+    "市场监管总局",
+    "哈尔滨",
+    "食品安全",
+    "追责问责",
+    "生猪屠宰监管"
+  ],
+  "tags_en": [
+    "Ministry of Public Security",
+    "Ministry of Agriculture and Rural Affairs",
+    "State Administration for Market Regulation",
+    "Harbin",
+    "Food Safety",
+    "Accountability",
+    "Slaughterhouse Regulation"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MPS",
+      "MARA"
+    ],
+    "locations": [
+      "CN-HL-HRB"
+    ],
+    "companies": [
+      {
+        "name_zh": "市场监管总局",
+        "name_en": "State Administration for Market Regulation"
+      }
+    ]
+  },
+  "sentiment": "negative",
+  "importance": 4,
+  "cluster_id": "evt-20261219-paper_zhengjing-3111a5",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

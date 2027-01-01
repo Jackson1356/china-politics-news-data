@@ -1,0 +1,95 @@
+{
+  "id": "20261223-beijing_daily-812721",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/23/90096822.shtml",
+  "title_zh": "滴滴出行党委书记胡成：中国品牌新能源汽车在巴西、墨西哥平台占比超70%",
+  "title_en": "Didi Party Secretary Hu Cheng: Chinese NEV Brands Exceed 70% on Platforms in Brazil and Mexico",
+  "summary_zh": "12月22日，在北京举办的2026中国企业全球形象高峰论坛上，滴滴出行党委书记、副总裁胡成表示，中国品牌新能源汽车在巴西、墨西哥平台占比已超70%。",
+  "summary_en": "At the 2026 China Enterprise Global Image Summit in Beijing on Dec 22, Didi Party Secretary Hu Cheng said Chinese NEV brands now account for over 70% of vehicles on its Brazil and Mexico platforms.",
+  "body_zh": "12月22日在北京举办的2026中国企业全球形象高峰论坛上，滴滴出行党委书记、副总裁胡成表示，目前在巴西、墨西哥的平台上，中国品牌的新能源汽车占比已经超过了70%。\n滴滴跑出去的不只是一个APP，还有中国的车、中国的电池、中国的充电桩，提供的科技服务已成为很多拉美家庭衣食住行不可或缺的一部分。（北京日报社原创新闻作品）\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-23T12:00:00+00:00",
+  "event_date": "2026-12-22",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "industry",
+  "keywords": [
+    "新能源汽车",
+    "中国企业出海",
+    "拉美市场"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源汽车",
+      "name_en": "New Energy Vehicles"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中国企业出海",
+      "name_en": "Chinese Firms Going Global"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "拉美市场",
+      "name_en": "Latin American Market"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "胡成",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "北京",
+    "新能源汽车",
+    "中国企业出海",
+    "拉美市场",
+    "胡成"
+  ],
+  "tags_en": [
+    "Beijing",
+    "New Energy Vehicles",
+    "Chinese Firms Going Global",
+    "Latin American Market"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "胡成"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261223-beijing_daily-812721",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

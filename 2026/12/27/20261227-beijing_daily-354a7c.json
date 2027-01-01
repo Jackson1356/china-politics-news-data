@@ -1,0 +1,93 @@
+{
+  "id": "20261227-beijing_daily-354a7c",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/27/12083076.shtml",
+  "title_zh": "国家卫健委主任雷海潮解密「国家喊你来减肥」",
+  "title_en": "NHC Director Lei Haichao Explains the Origin of 'The Nation Calls on You to Lose Weight'",
+  "summary_zh": "12月26日晚，国家卫健委主任雷海潮在央视《对话》节目中回顾2025年全国两会谈体重管理引发关注的经过，并谈及慢性病防控与基层医疗。",
+  "summary_en": "On the night of Dec 26, National Health Commission Director Lei Haichao explained on CCTV's 'Dialogue' how his 2025 weight-management remarks drew nationwide attention, and discussed chronic disease prevention and primary healthcare.",
+  "body_zh": "2025年全国两会记者会上，国家卫健委主任雷海潮用7分钟谈体重管理。“国家喊你来减肥”登上全网热搜。\n12月26日晚，在央视新闻《对话》节目中，国家卫生健康委员会党组书记、主任雷海潮解密了“国家喊你来减肥”这句话的诞生过程。\n“国家喊你来减肥”的缘起是2025年3月9日，在十四届全国人大三次会议民生记者会上，雷海潮谈到体重管理时说，“有些同志体重管理得不太好，腰围也大了，体重也超了……”\n在节目中，雷海潮回应，“当时在准备这个新闻发布会的时候，我觉得还是应该通过这样的重要场合，向老百姓多传递一些健康知识，无论是心脑血管疾病、糖尿病、高血压、呼吸系统疾病，乃至于一些恶性肿瘤，其实它中间都有一个传递的环节，就是自己的体重。如果你把这个风险因素管好了，那么后期的慢性病可能就不发生了，甚至医保资金的花费也能够得到节省。”\n“我当时以为我们的居民朋友会关心，但是没有想到这么关心。当然媒体方面起到了非常好的传播，所以借这个机会，也感谢广大媒体朋友和广大居民群众的积极有效的参与。”雷海潮说。\n节目中，雷海潮还表示，基层医务工作者值得我们由衷敬佩。条件有限，却始终默默坚守。全国超一半诊疗量，都由基层医疗机构承接。正是他们扎根一线，把大量基础看病问题解决在基层，守护百姓就近就医。\n在2026年9月14日国务院新闻办公室举行的“开局起步‘十五五’”系列主题新闻发布会上，雷海潮说，“糖的摄入应该进行严格调控。国家推荐的标准是每人每天25克以内。我们也分析过，一瓶500毫升含糖饮料的含糖量就可能达到25克。所以平时在饮食摄取方面都要严格注意，特别是家长，应该提醒、教育婴幼儿和儿童青少年，要对含糖饮料的摄入进行适当调控。我们还是提倡大家要多喝白开水、淡茶水。”\n此前报道\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-27T12:00:00+00:00",
+  "event_date": "2026-12-26",
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "welfare",
+  "keywords": [
+    "体重管理",
+    "慢性病防控",
+    "基层医疗"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "lei-haichao",
+      "name_zh": "雷海潮",
+      "name_en": "Lei Haichao"
+    },
+    {
+      "kind": "institution",
+      "id": "NHC",
+      "name_zh": "国家卫生健康委员会",
+      "name_en": "National Health Commission"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "体重管理",
+      "name_en": "Weight Management"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "慢性病防控",
+      "name_en": "Chronic Disease Prevention"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "基层医疗",
+      "name_en": "Primary Healthcare"
+    }
+  ],
+  "tags_zh": [
+    "雷海潮",
+    "国家卫生健康委员会",
+    "体重管理",
+    "慢性病防控",
+    "基层医疗"
+  ],
+  "tags_en": [
+    "Lei Haichao",
+    "National Health Commission",
+    "Weight Management",
+    "Chronic Disease Prevention",
+    "Primary Healthcare"
+  ],
+  "entities": {
+    "politicians": [
+      "lei-haichao"
+    ],
+    "institutions": [
+      "NHC"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261227-beijing_daily-354a7c",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

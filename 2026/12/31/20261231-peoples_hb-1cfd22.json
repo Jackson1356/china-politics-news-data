@@ -1,0 +1,88 @@
+{
+  "id": "20261231-peoples_hb-1cfd22",
+  "source": "peoples_hb",
+  "source_name_zh": "人民网 湖北",
+  "source_name_en": "People's Daily Hubei",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://hb.people.com.cn/n2/2026/1231/c192237-41795883.html",
+  "title_zh": "湖北首条零碳公路运输通道建成投运",
+  "title_en": "Hubei's First Zero-Carbon Highway Freight Corridor Put into Operation",
+  "summary_zh": "12月30日，G4京港澳高速湖北段零碳公路运输通道建成投运，成为湖北首条零碳公路运输通道。项目建成10座电动重卡充电站，助力干线物流绿色转型。",
+  "summary_en": "On Dec 30, Hubei's first zero-carbon highway freight corridor opened on the G4 expressway, with 10 electric heavy-truck charging stations built to support green logistics.",
+  "body_zh": "湖北首条零碳公路运输通道建成投运\nG4京港澳高速湖北段零碳公路运输通道建成投运。\n12月30日，G4京港澳高速湖北段零碳公路运输通道建成投运，成为湖北首条零碳公路运输通道。通道建设不另辟新线，依托既有高速公路服务区等设施，构建覆盖连续、便捷高效的电动重卡补能网络，标志着湖北新能源重卡补能体系建设和干线物流绿色转型取得新进展。\n按照全国“5射4纵5横”零碳运输通道体系部署，G4京港澳高速湖北段纳入全国首批零碳公路运输通道建设范围。项目由湖北交投集团组织实施，聚焦电动重卡大功率补能需求，在大悟、孝感、知音、咸宁、赤壁5对服务区共建成10座电动重卡充电站，配套建设38台大功率充电桩，同步实施供配电设施升级改造。通道采用全液冷兆瓦级超充、光储充一体化智能微电网等技术，统筹光伏发电、储能调节与充电服务协同运行。\nG4京港澳高速湖北段零碳公路运输通道建成投运。\nG4京港澳高速是贯通南北的重要干线物流通道，货运车流量大。此前，湖北高速公路乘用车充电设施持续完善，但重卡专用补能设施相对滞后。此次通道投运，填补了G4京港澳高速湖北段重卡专用充电设施的空白，有助于破解电动重卡长途运输“找桩难、充电慢、等待时间长”等问题，提升干线物流通行保障能力，提高运输效率，降低车辆能源成本和碳排放。\n在咸宁服务区，湖北创嘉智能科技公司的司机马胜豫介绍，车辆电池容量400千瓦时，从20%充至90%以上约需30分钟；与400升油箱油车加满一箱油需近3000元相比，电动重卡单次补能成本可省2000多元。补能网络加密后，电动重卡长途运输半径进一步扩大。\n项目依托沿线服务区空间资源，探索光伏、储能、充电协同联动模式，持续降低公路运行碳排放。湖北交投新能源公司副总经理邱新元表示，通道投运将有效提升G4京港澳高速湖北段对新能源重卡的通行保障能力，促进绿色能源与绿色运输深度融合，为新能源重卡规模化应用提供支撑。\n湖北交投将持续完善运营服务，推进预约充电、智能调度等功能建设，提升充电服务便捷化、高效化水平；加快布局更多零碳运输通道重卡充电站，持续完善高速公路新能源补给网络，为公路货运绿色转型提供有力保障。（图/文 王翔）",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-30",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "economy",
+  "keywords": [
+    "零碳运输通道",
+    "新能源重卡",
+    "绿色交通"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-HB",
+      "name_zh": "湖北",
+      "name_en": "Hubei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "零碳运输通道",
+      "name_en": "Zero-Carbon Transport Corridor"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源重卡",
+      "name_en": "New Energy Heavy Trucks"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "绿色交通",
+      "name_en": "Green Transportation"
+    }
+  ],
+  "tags_zh": [
+    "湖北",
+    "零碳运输通道",
+    "新能源重卡",
+    "绿色交通"
+  ],
+  "tags_en": [
+    "Hubei",
+    "Zero-Carbon Transport Corridor",
+    "New Energy Heavy Trucks",
+    "Green Transportation"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "邱新元"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HB"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261231-peoples_hb-1cfd22",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

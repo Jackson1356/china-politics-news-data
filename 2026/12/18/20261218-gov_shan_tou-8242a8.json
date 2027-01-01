@@ -1,0 +1,106 @@
+{
+  "id": "20261218-gov_shan_tou-8242a8",
+  "source": "gov_shan_tou",
+  "source_name_zh": "汕头市政府网",
+  "source_name_en": "汕头 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shan_tou",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shantou.gov.cn/cnst/ywdt/styw/content/post_2593555.html",
+  "title_zh": "汕头市政府与广东省港航集团签署战略合作框架协议",
+  "title_en": "Shantou Municipal Government Signs Strategic Cooperation Framework Agreement with Guangdong Port and Shipping Group",
+  "summary_zh": "12月17日下午，汕头市人民政府与广东省港航集团有限公司签署战略合作框架协议，双方将围绕现代化海洋牧场全产业链建设开展合作。",
+  "summary_en": "On December 17, the Shantou Municipal Government and Guangdong Port and Shipping Group signed a strategic cooperation framework agreement to jointly build a modern marine ranch industry chain in eastern Guangdong.",
+  "body_zh": "您现在所在的位置 :\n12月17日下午，汕头市人民政府与广东省港航集团有限公司签署战略合作框架协议，双方将围绕现代化海洋牧场全产业链建设开展合作，合力打造粤东现代化海洋牧场产业高地和示范基地。广东省港航集团有限公司党委书记、董事长张道武，广东省港航集团有限公司党委副书记、总经理罗健，市委书记庄悦群，市委副书记赖小卫出席活动并见证签约。\n会前，双方就深化务实合作进行座谈交流。\n汕头是经济特区、省域副中心城市，广东省港航集团有限公司是省政府核定从事港口物流投资运营与管理、水上运输及航道投资建设养护的核心企业。依托汕头海洋资源、产业基础优势，立足省港航集团在现代海洋牧场领域的全产业链、技术及资本优势，双方将在打造海洋牧场养殖创新基地、水产品加工冷链销售体系建设、现代渔业种业产业基地建设、渔船及渔港经济区建设等领域开展合作。此次活动是深入贯彻落实省委“1310”具体部署和“百千万工程”高质量发展目标要求，抢抓建设“蓝色粮仓”重大政策机遇，深化地企协同，全力推进汕头现代化海洋牧场全产业链建设的重要举措。\n副市长朱朝荣，广东省港航集团有限公司党委委员、总会计师尤清阳分别代表双方签署战略协议。\n（记者 李德鹏）",
+  "image_url": null,
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "economy",
+  "keywords": [
+    "现代化海洋牧场",
+    "海洋经济",
+    "战略合作",
+    "百千万工程"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhuang-yuequn-shantou",
+      "name_zh": "庄悦群",
+      "name_en": "Zhuang Yuequn"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GD-ST",
+      "name_zh": "汕头",
+      "name_en": "Shantou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "现代化海洋牧场",
+      "name_en": "Modern Marine Ranching"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "海洋经济",
+      "name_en": "Marine Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略合作",
+      "name_en": "Strategic Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "百千万工程",
+      "name_en": "Hundred-Thousand-Ten Thousand Project"
+    }
+  ],
+  "tags_zh": [
+    "庄悦群",
+    "汕头",
+    "现代化海洋牧场",
+    "海洋经济",
+    "战略合作",
+    "百千万工程"
+  ],
+  "tags_en": [
+    "Zhuang Yuequn",
+    "Shantou",
+    "Modern Marine Ranching",
+    "Marine Economy",
+    "Strategic Cooperation",
+    "Hundred-Thousand-Ten Thousand Project"
+  ],
+  "entities": {
+    "politicians": [
+      "zhuang-yuequn-shantou",
+      {
+        "id": null,
+        "name_zh": "赖小卫"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-ST"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261218-gov_shan_tou-8242a8",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

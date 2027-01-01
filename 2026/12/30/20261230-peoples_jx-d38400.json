@@ -1,0 +1,92 @@
+{
+  "id": "20261230-peoples_jx-d38400",
+  "source": "peoples_jx",
+  "source_name_zh": "人民网 江西",
+  "source_name_en": "People's Daily Jiangxi",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://jx.people.com.cn/n2/2026/1230/c186330-41794577.html",
+  "title_zh": "南昌红谷滩区算力券（词元券）方案落地实施",
+  "title_en": "Nanchang's Honggutan District Implements Computing Power and Token Voucher Scheme",
+  "summary_zh": "南昌红谷滩区算力券（词元券）方案落地实施，年度总额不超过600万元，首批服务商名单确定，企业最高可按实际支出10%获得支持。",
+  "summary_en": "Honggutan District in Nanchang has launched its computing power and token voucher scheme, with an annual cap of 6 million yuan and a first batch of service providers confirmed, offering firms support of up to 10 percent of actual spending.",
+  "body_zh": "南昌红谷滩区算力券（词元券）方案落地实施\n红谷滩区算力券（词元券）方案已落地实施，首批服务商名单现已征集确定，算力券（词元券）正式发放。年度算力券（词元券）总额不超过600万元，其中算力券不超过200万元、词元券不超过400万元，实行年度总量控制、用完为止。企业租算力、买词元（Token），不用再自己到处找渠道、比价格，在区内就能对接稳定可靠的服务，最高可按实际支出10%获得支持。\n“以前训练一个模型，光买卡、建机房就得几百万元，还要等好几个月；现在在平台上选好算力和大模型，线上开通当天就能用，按需租用、按量付费。同样的任务，综合成本比自建低三成左右，省、市、区同类支持还能叠加，实际支出更划算。对我们这样的小团队来说，门槛降下来了，迭代速度也提上去了。”江西中仁惠恒水务有限公司总经理李伟说。\n首批服务商覆盖算力和词元两类，企业不用再自己到处找厂商、比价格；按实际支出最高10%给予支持，每家企业当年兑现起付标准为1万元、兑现上限为50万元，还可与省、市级同类支持叠加；首批服务商在本地设有团队，模型选型、调用优化、故障响应都能就近解决。\n首批服务商带来的不只是成本上的实惠，还有实打实的资源供给。算力方面，2家算力服务商可提供251P算力支撑；模型方面，4家词元服务商均建有Token聚合服务平台，已接入各类大模型152个，价格随官方价格动态调整。\n对企业来说，聚合平台解决的是“选择多、对接烦”的老问题。过去做AI应用，文本生成找一家、图像处理找一家、语音合成再找一家，开几个账号、签几份合同、对几份账单，场景一多就手忙脚乱。现在通过Token聚合服务平台，一个API接口就能调用多家模型，文本、图像、语音等不同场景的需求一次对接，用量和费用在一个后台统一查看、统一结算。过去需要N个渠道、N份合同的事，现在一个接口、一个平台就能搞定。\n据红谷滩区政数局消息，下一步，将根据企业需求和算力券（词元券）运行情况，持续优化服务商供给，扩大支持覆盖面。服务商已经就位，服务通道已经打通，有需求的企业可以抓紧对接。",
+  "image_url": null,
+  "published_at": "2026-12-30T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "industry",
+  "keywords": [
+    "算力券补贴",
+    "人工智能",
+    "数字经济",
+    "中小企业扶持"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-JX-NC",
+      "name_zh": "南昌",
+      "name_en": "Nanchang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "算力券补贴",
+      "name_en": "Computing Power Voucher Subsidy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能",
+      "name_en": "Artificial Intelligence"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数字经济",
+      "name_en": "Digital Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中小企业扶持",
+      "name_en": "SME Support"
+    }
+  ],
+  "tags_zh": [
+    "南昌",
+    "算力券补贴",
+    "人工智能",
+    "数字经济",
+    "中小企业扶持"
+  ],
+  "tags_en": [
+    "Nanchang",
+    "Computing Power Voucher Subsidy",
+    "Artificial Intelligence",
+    "Digital Economy",
+    "SME Support"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-JX-NC"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261230-peoples_jx-d38400",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

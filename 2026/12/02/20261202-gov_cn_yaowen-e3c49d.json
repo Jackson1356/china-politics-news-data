@@ -1,0 +1,93 @@
+{
+  "id": "20261202-gov_cn_yaowen-e3c49d",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087826.htm",
+  "title_zh": "中老铁路开通运营五周年 累计发送旅客超8200万人次",
+  "title_en": "China-Laos Railway Marks Five Years of Operation with Over 82 Million Passenger Trips",
+  "summary_zh": "12月2日，中老铁路开通运营满五年，累计发送旅客超8200万人次、货物超9600万吨，跨境客运与货运规模持续扩大。",
+  "summary_en": "As of Dec 2, the China-Laos Railway has operated for five years, carrying over 82 million passengers and more than 96 million tonnes of freight, with cross-border traffic continuing to expand.",
+  "body_zh": "新华社昆明12月2日电（记者浦超、邹雨沁）记者2日从中国国家铁路集团有限公司获悉，截至12月2日，中老铁路开通运营满五年。五年来，中老铁路累计发送旅客超8200万人次、货物超9600万吨，“黄金大通道”辐射带动效应日益显现，为区域经济社会发展和中老命运共同体建设注入了强劲动能。\n开通运营以来，客流量持续攀升，中老两国铁路部门根据客流变化，精准投放运力，丰富客运产品供给。目前昆明至万象每天开行4列国际旅客列车，每趟列车跨境旅客席位有420个，最快9小时36分抵达。截至12月2日，已累计开行超4000列国际旅客列车，运送来自120多个国家和地区的跨境旅客超99万人次。\n货运方面，五年来累计开行国际货物列车超2.5万列，运送跨境货物超2200万吨，进出口货值突破1000亿元，进出口货物规模年均增长超24%，货物品类由开通初期的10余种扩展至4000余种，运输范围通达全国和老挝、泰国、越南、马来西亚、新加坡等25个国家和地区。目前，常态化开行“澜湄快线”国际货物列车，昆明至万象最快26小时直达。",
+  "image_url": null,
+  "published_at": "2026-12-02T12:00:00+00:00",
+  "event_date": "2026-12-02",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "economy",
+  "keywords": [
+    "中老铁路",
+    "互联互通",
+    "跨境物流"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "CRG",
+      "name_zh": "中国国家铁路集团有限公司",
+      "name_en": "China State Railway Group"
+    },
+    {
+      "kind": "location",
+      "id": "CN-YN-KM",
+      "name_zh": "昆明",
+      "name_en": "Kunming"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中老铁路",
+      "name_en": "China-Laos Railway"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "互联互通",
+      "name_en": "Connectivity"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "跨境物流",
+      "name_en": "Cross-border Logistics"
+    }
+  ],
+  "tags_zh": [
+    "中国国家铁路集团有限公司",
+    "昆明",
+    "中老铁路",
+    "互联互通",
+    "跨境物流"
+  ],
+  "tags_en": [
+    "China State Railway Group",
+    "Kunming",
+    "China-Laos Railway",
+    "Connectivity",
+    "Cross-border Logistics"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CRG"
+    ],
+    "locations": [
+      "CN-YN-KM"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261202-gov_cn_yaowen-e3c49d",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

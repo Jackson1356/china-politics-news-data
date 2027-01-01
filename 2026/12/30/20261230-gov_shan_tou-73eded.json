@@ -1,0 +1,108 @@
+{
+  "id": "20261230-gov_shan_tou-73eded",
+  "source": "gov_shan_tou",
+  "source_name_zh": "汕头市政府网",
+  "source_name_en": "汕头 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shan_tou",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shantou.gov.cn/cnst/ywdt/qxdt/content/post_2596315.html",
+  "title_zh": "金平区召开干部大会 传达学习汕头市第十三次党代会精神",
+  "title_en": "Jinping District Holds Cadre Meeting to Study Spirit of Shantou's 13th Party Congress",
+  "summary_zh": "12月29日上午，汕头市金平区召开干部大会，传达学习市第十三次党代会精神，部署城市更新、产城融合与党建引领等落实举措。",
+  "summary_en": "On the morning of December 29, Jinping District in Shantou held a cadre meeting to convey and study the spirit of the city's 13th Party Congress, deploying measures on urban renewal, industry-city integration and Party-building.",
+  "body_zh": "12月29日上午，金平区召开干部大会，传达学习市第十三次党代会精神，研究部署学习宣传贯彻工作。\n会议指出，市第十三次党代会是在全市上下深入学习贯彻党的二十届五中全会精神、加快迎头赶上的关键时期召开的一次重要会议。要深刻认识市第十三次党代会的重要意义，切实把思想和行动统一到市委工作部署上来，奋力推动金平高质量发展，为汕头在新时代经济特区建设中迎头赶上作出新的更大贡献。\n会议强调，要全力推动市党代会精神在金平落地落实，全面对标对表市党代会赋予金平的任务使命，认真贯彻市委要求，以老城焕新为路径、以功能提质为支撑、以文化赋能为灵魂、以党建引领为保障，加快推进城市更新、产城融合、城乡协调发展，持之以恒推进全面从严治党，全力打造百载商埠文脉承载地、产城融合发展引领区、海内外潮人精神家园，奋力谱写金平高质量发展新篇章。\n会议要求，要全面兴起学习宣传贯彻热潮，把传达学习市第十三次党代会精神作为当前重要的政治任务，同深入贯彻习近平总书记视察广东、视察汕头重要讲话重要指示精神、党的二十届五中全会精神紧密结合起来，准确把握市党代会精神实质、市委“1169”工作体系的总体部署和市委对金平的发展新定位新任务新要求，结合实际进行学习研讨，把学习贯彻市党代会精神作为党员干部教育培训的重要内容，统筹用好各类宣传平台阵地，多形式、多层次开展学习活动，引导广大党员干部统一思想和行动，主动学习、学用结合，紧紧围绕未来五年的奋斗目标和总体部署，推动学习成果转化为干事创业的强大动力。\n会议要求，全区上下要深入贯彻落实市委的工作部署，主动思考谋划，拿出更多能够做实金平功能定位、发挥特色优势、推动高质量发展的思路举措，担当实干，奋勇争先，为汕头在新时代经济特区建设中迎头赶上作出新的更大贡献。（金平宣传）",
+  "image_url": null,
+  "published_at": "2026-12-30T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "party",
+  "keywords": [
+    "党代会精神学习贯彻",
+    "城市更新",
+    "党建引领",
+    "高质量发展"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-GD-ST",
+      "name_zh": "汕头",
+      "name_en": "Shantou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会精神学习贯彻",
+      "name_en": "Implementing Party Congress Spirit"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "城市更新",
+      "name_en": "Urban Renewal"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党建引领",
+      "name_en": "Party-Building Guidance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高质量发展",
+      "name_en": "High-Quality Development"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "金平区",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "汕头",
+    "党代会精神学习贯彻",
+    "城市更新",
+    "党建引领",
+    "高质量发展",
+    "金平区"
+  ],
+  "tags_en": [
+    "Shantou",
+    "Implementing Party Congress Spirit",
+    "Urban Renewal",
+    "Party-Building Guidance",
+    "High-Quality Development"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "任务新"
+      },
+      {
+        "id": null,
+        "name_zh": "金平区"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-ST"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261230-gov_shan_tou-73eded",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

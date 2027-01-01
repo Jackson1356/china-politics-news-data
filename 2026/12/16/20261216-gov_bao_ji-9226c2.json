@@ -1,0 +1,96 @@
+{
+  "id": "20261216-gov_bao_ji-9226c2",
+  "source": "gov_bao_ji",
+  "source_name_zh": "宝鸡市政府网",
+  "source_name_en": "宝鸡 Government Portal",
+  "source_media_id": "gov-cn-prefecture-bao_ji",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.baoji.gov.cn/col46/col52/202612/t20261216_1324278.html",
+  "title_zh": "宝鸡市委常委会召开会议 部署防灾减灾和党代会筹备工作",
+  "title_en": "Baoji Municipal Party Committee Holds Meeting on Disaster Prevention and Party Congress Preparations",
+  "summary_zh": "12月15日下午，宝鸡市委书记陈晓勇主持市委常委会会议，学习贯彻习近平对甘肃会宁5.8级地震重要指示精神，听取市第十四次党代会筹备汇报，部署冬季防灾与安全生产工作。",
+  "summary_en": "On Dec 15, Chen Xiaoyong chaired a Baoji municipal Party committee meeting on quake-response lessons, winter disaster prevention, safety production and preparations for the city's 14th Party congress.",
+  "body_zh": "12月15日下午，市委常委会召开会议，学习习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示精神，听取市第十四次党代会筹备情况汇报，研究有关工作。市委书记陈晓勇主持会议。\n会议强调，全市各级各部门要坚持底线思维、极限思维，层层压实责任，统筹抓好地震、雨雪、低温冰冻等灾害防范应对工作，健全监测预警、快速响应、联动处置等机制，深入开展防灾避险科普宣传和应急演练，强化抢险救援力量建设和物资储备，提高应急处置能力。要扎实做好冬季安全生产工作，聚焦道路交通、建筑施工、旅游安全、校园安全等重点领域，加强问题隐患排查，坚决遏制安全事故，切实保障人民群众生命财产安全。要做好农作物防冻、水电气暖保障和重要民生商品稳价保供工作，确保群众安心温暖过冬。\n会议指出，市第十四次党代会，是在全市上下深入学习贯彻党的二十届五中全会精神，贯通落实习近平总书记历次来陕和来宝考察重要讲话重要指示，加快建设陕甘川宁毗邻区域中心城市和高质量发展先行区关键时点召开的一次重要会议。要牢牢把握正确政治方向，精心做好市第十四次党代会筹备工作，加强统筹调度，形成工作合力，抓实会务组织各项工作，严肃会议纪律，确保大会胜利召开。\n会议还研究了其他事项。",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-15",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "party",
+  "keywords": [
+    "防灾减灾",
+    "安全生产",
+    "党代会筹备"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-SN-BJ",
+      "name_zh": "宝鸡",
+      "name_en": "Baoji"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "防灾减灾",
+      "name_en": "Disaster Prevention and Mitigation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "安全生产",
+      "name_en": "Workplace Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会筹备",
+      "name_en": "Party Congress Preparations"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "宝鸡",
+    "防灾减灾",
+    "安全生产",
+    "党代会筹备",
+    "习近平"
+  ],
+  "tags_en": [
+    "Baoji",
+    "Disaster Prevention and Mitigation",
+    "Workplace Safety",
+    "Party Congress Preparations"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "陈晓勇"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261216-gov_bao_ji-9226c2",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

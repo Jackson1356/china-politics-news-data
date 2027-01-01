@@ -1,0 +1,121 @@
+{
+  "id": "20270101-gov_xi_an-009628",
+  "source": "gov_xi_an",
+  "source_name_zh": "西安市政府网",
+  "source_name_en": "西安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-xi_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.xa.gov.cn/xw/jrgz/2138822145371885569.html",
+  "title_zh": "中华人民共和国主席令（第九十三号）",
+  "title_en": "Presidential Order No. 93 Promulgates Revised Banking Supervision and Administration Law",
+  "summary_zh": "国家主席习近平签署第九十三号主席令，公布十四届全国人大常委会第二十六次会议修订通过的《中华人民共和国银行业监督管理法》，该法自2027年4月1日起施行。",
+  "summary_en": "President Xi Jinping signed Presidential Order No. 93, promulgating the revised Banking Supervision and Administration Law passed by the 14th NPC Standing Committee, effective April 1, 2027.",
+  "body_zh": "新华社北京12月31日电\n中华人民共和国主席令\n第九十三号\n《中华人民共和国银行业监督管理法》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日修订通过，现予公布，自2027年4月1日起施行。\n中华人民共和国主席 习近平\n发布时间：2027-01-01 10:17",
+  "image_url": null,
+  "published_at": "2027-01-01T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "economy",
+  "keywords": [
+    "银行业监管",
+    "金融立法",
+    "法治建设"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "全国人民代表大会常务委员会",
+      "name_en": "Standing Committee of the National People's Congress"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "银行业监管",
+      "name_en": "Banking Supervision"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "金融立法",
+      "name_en": "Financial Legislation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "法治建设",
+      "name_en": "Rule of Law"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "全国人民代表大会常务委员会",
+    "北京",
+    "银行业监管",
+    "金融立法",
+    "法治建设"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Standing Committee of the National People's Congress",
+    "Beijing",
+    "Banking Supervision",
+    "Financial Legislation",
+    "Rule of Law"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "全国人民代表大会常务委员会",
+        "name_en": "Standing Committee of the National People's Congress"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261231-gov_cn_yaowen-961798",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_xi_an",
+      "source_tier": 4,
+      "url": "https://www.xa.gov.cn/xw/jrgz/2138822788771856386.html",
+      "title_zh": "中华人民共和国主席令（第九十五号）",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "source": "gov_xi_an",
+      "source_tier": 4,
+      "url": "https://www.xa.gov.cn/xw/jrgz/2138822542966730753.html",
+      "title_zh": "中华人民共和国主席令（第九十四号）",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "20261230-chinanews_gn-0e58db",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-30/10757440.shtml",
+  "title_zh": "福建省委原常委、省纪委原书记魏晓奎接受审查调查",
+  "title_en": "Former Fujian Provincial Standing Committee Member and Discipline Inspection Secretary Wei Xiaokui Under Investigation",
+  "summary_zh": "12月30日，中国官方通报福建省委原常委、省纪委原书记魏晓奎涉嫌严重违纪违法，正接受中央纪委国家监委审查调查。",
+  "summary_en": "On Dec 30, Chinese authorities announced that Wei Xiaokui, former Fujian Provincial Standing Committee member and provincial discipline inspection secretary, is under investigation by the CCDI and National Supervisory Commission for suspected serious violations of discipline and law.",
+  "body_zh": "福建省委原常委、省纪委原书记魏晓奎被查\n中新社北京12月30日电 中国官方30日通报，福建省委原常委、省纪委原书记魏晓奎涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。\n公开资料显示，魏晓奎生于1969年1月，江西德安人，1991年8月参加工作，1993年3月加入中国共产党。他曾长期在江西工作，担任江西省纪委副书记、省监察委员会副主任，江西省抚州市委书记，抚州军分区党委第一书记等职。\n2024年10月，魏晓奎赴福建工作，此后担任福建省人民政府党组成员、副省长，福建省委常委，省纪委书记，省监察委员会副主任、代主任等职。\n今年11月21日，福建省十四届人大常委会第二十六次会议闭幕，会议表决通过了有关人事事项，决定魏晓奎不再代理福建省监察委员会主任职务，免去其福建省监察委员会副主任职务。\n至此，2026年中央纪委国家监委已公布69名中管干部落马的消息。(完)\n国内新闻精选：\n- 2026年12月31日 16:12:24\n- 2026年12月31日 15:54:31\n- 2026年12月31日 14:24:07\n- 2026年12月31日 11:22:24\n- 2026年12月31日 09:01:37\n- 2026年12月31日 08:11:32\n- 2026年12月30日 11:22:29\n- 2026年12月30日 07:47:28\n- 2026年12月29日 16:43:03\n- 2026年12月29日 14:32:57",
+  "image_url": null,
+  "published_at": "2026-12-30T12:00:00+00:00",
+  "event_date": "2026-12-30",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "discipline",
+  "keywords": [
+    "反腐败",
+    "纪律审查"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wei-xiaokui",
+      "name_zh": "魏晓奎",
+      "name_en": "Wei Xiaokui"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中央纪委国家监委",
+      "name_en": "CCDI and National Supervisory Commission"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": "Fujian"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "反腐败",
+      "name_en": "Anti-corruption"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪律审查",
+      "name_en": "Disciplinary Investigation"
+    }
+  ],
+  "tags_zh": [
+    "魏晓奎",
+    "中央纪委国家监委",
+    "福建",
+    "反腐败",
+    "纪律审查"
+  ],
+  "tags_en": [
+    "Wei Xiaokui",
+    "CCDI and National Supervisory Commission",
+    "Fujian",
+    "Anti-corruption",
+    "Disciplinary Investigation"
+  ],
+  "entities": {
+    "politicians": [
+      "wei-xiaokui",
+      {
+        "id": null,
+        "name_zh": "方日"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-FJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中央纪委国家监委",
+        "name_en": "CCDI and National Supervisory Commission"
+      }
+    ]
+  },
+  "sentiment": "negative",
+  "importance": 4,
+  "cluster_id": "evt-20261230-chinanews_gn-0e58db",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

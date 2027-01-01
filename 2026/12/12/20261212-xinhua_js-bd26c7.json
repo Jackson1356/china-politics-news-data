@@ -1,0 +1,99 @@
+{
+  "id": "20261212-xinhua_js-bd26c7",
+  "source": "xinhua_js",
+  "source_name_zh": "新华网 江苏",
+  "source_name_en": "Xinhua Jiangsu",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://js.news.cn/20261212/4a78d79ed0414f2eb2f05395c8c10ca4/c.html",
+  "title_zh": "省政府召开专题会议 刘小涛主持",
+  "title_en": "Jiangsu Provincial Government Holds Special Meeting Chaired by Liu Xiaotao",
+  "summary_zh": "12月11日下午，江苏省省长刘小涛主持召开省政府专题会议，学习贯彻中央经济工作会议精神，研究全年经济收官、明年主要经济指标和一季度开局工作。",
+  "summary_en": "On the afternoon of Dec 11, Jiangsu Governor Liu Xiaotao chaired a special provincial government meeting to implement the Central Economic Work Conference and plan year-end economic work, 2027 targets and the first-quarter start.",
+  "body_zh": "刘小涛主持\n12月11日下午，省政府召开专题会议，深入学习贯彻中央经济工作会议精神，认真落实省委常委会会议要求，盘点经济运行和年底收官工作，研究明年主要经济指标和一季度开局，围绕补短板弱项针对性作出研究部署。省长刘小涛主持会议。\n会议指出，习近平总书记在中央经济工作会议上的重要讲话，科学回答了当前国内外经济形势怎么看、明年经济工作怎么干的重大理论和实践问题，为我们做好明年和今后一个时期的经济工作提供了根本遵循。李强总理的总结讲话，对贯彻落实习近平总书记重要讲话精神、做好明年经济工作提出明确要求。要切实把思想和行动统一到党中央对经济形势的科学判断和对经济工作的决策部署上来，认真落实省委要求，把准经济工作正确政治方向，切实增强责任感使命感，以自身工作的确定性应对形势变化的不确定性，坚决扛好经济大省挑大梁责任担当。\n会议强调，当前正处于全年工作收官的关键阶段，要锚定稳住当前、转换动能、增强后劲，扎实推进重大项目建设，着力扩大消费需求，持续为基层企业纾困解难，切实办好民生实事，兜牢基层“三保”，统筹发展和安全，努力完成全年主要目标任务、实现今年圆满收官。要科学谋划明年经济工作特别是一季度开局，把实施扩大内需战略和就业优先战略摆在突出位置，围绕扩大消费需求、建设现代化产业体系、抢拓外贸订单、开展就业服务等，研究制定针对性政策举措，推动经济持续向新向优向好发展，确保明年经济工作开好局起好步。（王拓 李嘉豪）",
+  "image_url": null,
+  "published_at": "2026-12-12T12:00:00+00:00",
+  "event_date": "2026-12-11",
+  "ingested_at": "2026-12-13T18:01:34Z",
+  "topic": "economy",
+  "keywords": [
+    "中央经济工作会议精神",
+    "扩大内需",
+    "经济稳增长"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "liu-xiaotao",
+      "name_zh": "刘小涛",
+      "name_en": "Liu Xiaotao"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中央经济工作会议精神",
+      "name_en": "Central Economic Work Conference"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "扩大内需",
+      "name_en": "Expanding Domestic Demand"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经济稳增长",
+      "name_en": "Stabilizing Economic Growth"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "刘小涛",
+    "中央经济工作会议精神",
+    "扩大内需",
+    "经济稳增长",
+    "习近平"
+  ],
+  "tags_en": [
+    "Liu Xiaotao",
+    "Central Economic Work Conference",
+    "Expanding Domestic Demand",
+    "Stabilizing Economic Growth"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "liu-xiaotao"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261212-xinhua_js-bd26c7",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_yan_cheng",
+      "source_tier": 4,
+      "url": "http://www.jiangsu.gov.cn/art/2026/12/12/art_60096_11873800.html",
+      "title_zh": "江苏省人民政府 要闻关注 省政府学习贯彻中央经济工作会议精神 专题研究年底收官和明年经济工作开局 刘小涛主持",
+      "published_at": "2026-12-12T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

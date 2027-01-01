@@ -1,0 +1,101 @@
+{
+  "id": "20261217-gov_cn_yaowen-af0a9b",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089285.htm",
+  "title_zh": "王毅将主持召开中国—中亚外长第七次会晤",
+  "title_en": "Wang Yi to Chair 7th China-Central Asia Foreign Ministers' Meeting",
+  "summary_zh": "外交部12月17日宣布，王毅将于12月20日至21日在福建泉州主持召开中国—中亚外长第七次会晤，中亚五国外长将与会。",
+  "summary_en": "The Foreign Ministry announced on Dec 17 that Wang Yi will chair the 7th China-Central Asia Foreign Ministers' Meeting in Quanzhou, Fujian on Dec 20-21, with Central Asian counterparts attending.",
+  "body_zh": "新华社北京12月17日电 外交部发言人12月17日宣布：中共中央政治局委员、外交部长王毅将于12月20日至21日在福建省泉州市主持召开中国—中亚外长第七次会晤。哈萨克斯坦外长特列乌别尔季、吉尔吉斯斯坦外长库鲁巴耶夫、塔吉克斯坦外长穆赫里丁、乌兹别克斯坦外长赛义多夫、土库曼斯坦副外长库尔班诺夫以及中国—中亚机制秘书长孙炜东将与会。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-20",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "foreign",
+  "keywords": [
+    "中国—中亚合作",
+    "外长会晤"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": ""
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ-QZ",
+      "name_zh": "泉州",
+      "name_en": ""
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中国—中亚合作",
+      "name_en": "China-Central Asia Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "外长会晤",
+      "name_en": "Foreign Ministers' Meeting"
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "外交部",
+    "福建",
+    "泉州",
+    "中国—中亚合作",
+    "外长会晤"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Ministry of Foreign Affairs",
+    "China-Central Asia Cooperation",
+    "Foreign Ministers' Meeting"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-yi"
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-FJ",
+      "CN-FJ-QZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261217-gov_cn_yaowen-af0a9b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

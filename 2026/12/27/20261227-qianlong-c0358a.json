@@ -1,0 +1,114 @@
+{
+  "id": "20261227-qianlong-c0358a",
+  "source": "qianlong",
+  "source_name_zh": "千龙网",
+  "source_name_en": "Qianlong (Beijing)",
+  "source_media_id": "qianlong",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://beijing.qianlong.com/2026/1227/8768071.shtml",
+  "title_zh": "民建北京市委十二届十一次全会召开",
+  "title_en": "Beijing Municipal Committee of the China National Democratic Construction Association Convenes 11th Plenary Session of Its 12th Committee",
+  "summary_zh": "民建北京市第十二届委员会第十一次全体会议日前召开，主委司马红作常委会工作报告，部署2027年参政议政、换届等重点工作。",
+  "summary_en": "The Beijing municipal committee of the China National Democratic Construction Association held the 11th plenary session of its 12th committee, where chairwoman Sima Hong delivered the standing committee's work report and outlined 2027 priorities.",
+  "body_zh": "日前，民建北京市第十二届委员会第十一次全体会议召开。民建市委主委司马红作常委会工作报告。\n全会指出，2026年，民建北京市委深入学习贯彻中共二十大和二十届历次全会精神，扎实开展“参政为公、实干为民”主题教育，高质量完成区级组织换届，在凝聚思想共识中把稳方向，在建强组织体系中夯实根基，在服务中心大局中履职尽责，推动重点工作落地见效，为首都“十五五”良好开局作出积极贡献。\n全会要求，2027年，民建北京市委要坚持以习近平新时代中国特色社会主义思想为指导，聚焦中共北京市委决策部署，牢牢把握北京城市战略定位，锚定率先基本实现社会主义现代化目标，紧扣“十五五”时期重大战略任务，围绕加强“四个中心”功能建设、推动京津冀协同发展、挖掘内需潜力、构建体现北京特色的现代化产业体系等重要领域，开展深度调研，积极议政建言。做好常态化精准帮扶，办好各类助企活动，提升服务社会实效。以更高标准推进全面从严治会，周密做好市委会换届工作，展现中国特色社会主义参政党新风貌。\n（本文摘自北京日报第二版）",
+  "image_url": null,
+  "published_at": "2026-12-27T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "party",
+  "keywords": [
+    "参政议政",
+    "京津冀协同发展",
+    "十五五规划"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "sima-hong",
+      "name_zh": "司马红",
+      "name_en": "Sima Hong"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "民建北京市委",
+      "name_en": "Beijing Municipal Committee of the China National Democratic Construction Association"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "参政议政",
+      "name_en": "Political Participation and Consultation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "京津冀协同发展",
+      "name_en": "Beijing-Tianjin-Hebei Coordinated Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "十五五规划",
+      "name_en": "15th Five-Year Plan"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "司马红",
+    "民建北京市委",
+    "北京",
+    "参政议政",
+    "京津冀协同发展",
+    "十五五规划",
+    "习近平"
+  ],
+  "tags_en": [
+    "Sima Hong",
+    "Beijing Municipal Committee of the China National Democratic Construction Association",
+    "Beijing",
+    "Political Participation and Consultation",
+    "Beijing-Tianjin-Hebei Coordinated Development",
+    "15th Five-Year Plan"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "sima-hong"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "民建北京市委",
+        "name_en": "Beijing Municipal Committee of the China National Democratic Construction Association"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261227-qianlong-c0358a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

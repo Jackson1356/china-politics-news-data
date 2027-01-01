@@ -1,0 +1,105 @@
+{
+  "id": "20261227-local_ji_nan_ri_bao_cn_sd-900753",
+  "source": "local_ji_nan_ri_bao_cn_sd",
+  "source_name_zh": "济南日报",
+  "source_name_en": "济南日报",
+  "source_media_id": "cac-cn-sd-0a2a8429e2",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-SD",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://news.e23.cn/shandong/2026-12-27/2026C2700027.html",
+  "title_zh": "济滨高铁正式开通运营 周乃翔出席运营首发活动",
+  "title_en": "Jibin High-Speed Railway Opens to Traffic as Shandong Governor Zhou Naixiang Attends Launch Ceremony",
+  "summary_zh": "12月26日上午，济滨高铁开通运营首发活动在滨州站举行，山东省省长周乃翔出席并宣布济滨高铁正式开通运营，山东高铁运营里程突破3500公里。",
+  "summary_en": "On Dec 26, the Jibin high-speed railway opened with a launch ceremony at Binzhou Station, attended by Shandong Governor Zhou Naixiang; the province's high-speed rail mileage now exceeds 3,500 km.",
+  "body_zh": "济滨高铁正式开通运营 周乃翔出席运营首发活动\n本报12月26日讯(记者 范俐鑫)今天上午，济滨高铁开通运营首发活动在滨州站举行。省委副书记、省长周乃翔出席并宣布济滨高铁正式开通运营。\n济滨高铁，即津潍高铁济南联络线，正线全长145.3公里，设济南东、遥墙机场、济阳、商河、惠民、滨州6座车站，设计速度350公里/小时。济滨高铁的开通，对于优化全省高速铁路网布局、推动沿线经济社会高质量发展具有重要意义。至此，全省高铁运营里程突破3500公里、重回全国第一，省会济南实现与济南都市圈所有城市高铁直达，济南市济阳区、商河县以及滨州市主城区、惠民县正式迈入“高铁时代”。\n省和济南市领导李晓龙、孙喜民参加活动。\n新闻排行\n进入新闻中心",
+  "image_url": null,
+  "published_at": "2026-12-27T12:00:00+00:00",
+  "event_date": "2026-12-26",
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "economy",
+  "keywords": [
+    "高铁建设",
+    "交通基础设施",
+    "区域协同发展"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhou-naixiang",
+      "name_zh": "周乃翔",
+      "name_en": "Zhou Naixiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-BZ",
+      "name_zh": "滨州",
+      "name_en": "Binzhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高铁建设",
+      "name_en": "High-Speed Railway Construction"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "交通基础设施",
+      "name_en": "Transport Infrastructure"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "区域协同发展",
+      "name_en": "Regional Coordinated Development"
+    }
+  ],
+  "tags_zh": [
+    "周乃翔",
+    "滨州",
+    "高铁建设",
+    "交通基础设施",
+    "区域协同发展"
+  ],
+  "tags_en": [
+    "Zhou Naixiang",
+    "Binzhou",
+    "High-Speed Railway Construction",
+    "Transport Infrastructure",
+    "Regional Coordinated Development"
+  ],
+  "entities": {
+    "politicians": [
+      "zhou-naixiang",
+      {
+        "id": null,
+        "name_zh": "孙喜民"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-BZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261227-local_ji_nan_ri_bao_cn_sd-900753",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_ji_nan",
+      "source_tier": 4,
+      "url": "https://www.jinan.gov.cn/col/col52/art/2026/art_b470d8d61ac74e1db178269ce52f8de3.html",
+      "title_zh": "济滨高铁正式开通运营",
+      "published_at": "2026-12-27T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

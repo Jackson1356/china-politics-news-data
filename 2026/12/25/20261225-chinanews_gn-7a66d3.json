@@ -1,0 +1,91 @@
+{
+  "id": "20261225-chinanews_gn-7a66d3",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
+  "title_zh": "中国成功发射遥感五十一号01-03星",
+  "title_en": "China Successfully Launches Yaogan-51 01-03 Satellites",
+  "summary_zh": "北京时间12月24日22时27分，中国在西昌卫星发射中心用长征二号丙运载火箭成功发射遥感五十一号01-03星，卫星顺利进入预定轨道。",
+  "summary_en": "At 22:27 Beijing time on December 24, China successfully launched the Yaogan-51 01-03 satellites from the Xichang Satellite Launch Center using a Long March-2C rocket, with the satellites entering their planned orbit.",
+  "body_zh": "中国成功发射遥感五十一号01-03星\n中新社北京12月24日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月24日22时27分，中国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号01-03星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。\n遥感五十一号01-03星由中国航天科技集团五院抓总研制，主要用于科学试验、电磁环境探测等领域。\n长征二号丙运载火箭由中国航天科技集团一院抓总研制，为两级常温液体运载火箭，具备一箭一星、一箭多星发射及星座部署能力。此次任务是长征系列运载火箭的第689次飞行。(完)\n国内新闻精选：\n- 2026年12月25日 13:24:54\n- 2026年12月25日 13:16:14\n- 2026年12月25日 13:15:26\n- 2026年12月25日 11:38:12\n- 2026年12月25日 10:47:34\n- 2026年12月25日 10:25:37\n- 2026年12月25日 00:03:04\n- 2026年12月24日 14:18:27\n- 2026年12月24日 10:00:15\n- 2026年12月24日 09:59:57",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "industry",
+  "keywords": [
+    "航天发射",
+    "遥感卫星",
+    "长征系列运载火箭"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "CASC",
+      "name_zh": "中国航天科技集团",
+      "name_en": "China Aerospace Science and Technology Corporation"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "西昌",
+      "name_en": "Xichang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "航天发射",
+      "name_en": "Space Launch"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "遥感卫星",
+      "name_en": "Remote Sensing Satellites"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "长征系列运载火箭",
+      "name_en": "Long March Launch Vehicles"
+    }
+  ],
+  "tags_zh": [
+    "中国航天科技集团",
+    "西昌",
+    "航天发射",
+    "遥感卫星",
+    "长征系列运载火箭"
+  ],
+  "tags_en": [
+    "China Aerospace Science and Technology Corporation",
+    "Xichang",
+    "Space Launch",
+    "Remote Sensing Satellites",
+    "Long March Launch Vehicles"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CASC"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261225-chinanews_gn-7a66d3",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

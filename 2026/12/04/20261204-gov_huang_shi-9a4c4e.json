@@ -1,0 +1,101 @@
+{
+  "id": "20261204-gov_huang_shi-9a4c4e",
+  "source": "gov_huang_shi",
+  "source_name_zh": "黄石市政府网",
+  "source_name_en": "黄石 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huang_shi",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-HB",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huangshi.gov.cn/xwdt/hsyw/202612/t20261204_1378809.html",
+  "title_zh": "深度融入武汉都市圈 争当同城化发展标杆",
+  "title_en": "Huangshi Vows Deeper Integration into Wuhan Metropolitan Area to Lead Urban Cohesion",
+  "summary_zh": "12月3日，黄石市委书记陈红辉主持召开市委常委会会议，传达学习省委书记关志鸥来黄调研时的讲话精神，部署工业强市、融入武汉都市圈及优化营商环境等工作。",
+  "summary_en": "On Dec 3, Huangshi Party Secretary Chen Honghui chaired a municipal Party committee meeting to convey Provincial Party Secretary Guan Zhiou's inspection remarks and to deploy industrial upgrading, integration into the Wuhan metropolitan area, and business-environment reforms.",
+  "body_zh": "12月3日，市委书记陈红辉主持召开市委常委会会议，传达学习省委书记关志鸥来黄调研时的讲话精神，研究我市贯彻落实措施。\n会议指出，在市第十五次党代会即将召开的关键时刻，关志鸥书记专程莅临黄石调研指导，充分体现了省委对黄石的关心和重视，让人备受鼓舞、倍增动力。我们要在深学细悟上下功夫，坚持把学习领会关志鸥书记调研讲话精神与学习贯彻党的二十届五中全会、省委十二届十二次全会精神结合起来，切实把省委对黄石的关心厚爱转化为锐意进取、转型跨越的强大动力，把省委工作要求转化为履职尽责、担当实干的具体行动，以实绩实效坚定拥护“两个确立”、坚决做到“两个维护”。\n会议强调，要坚持工业强市不动摇，以智能化、绿色化、融合化为方向，一手抓黑色金属、有色金属、绿色建材等传统优势产业数智化改造、特色化发展，一手抓光电子信息、智能网联新能源汽车等产业增资扩产、扩量倍增，不断做强做优先进制造业。要深度融入武汉都市圈，坚持规划、科技、产业、交通、生态、民生全方位融入，推动与东湖高新区合作共建电子电路产业园尽快落地落实，做实武汉离岸科创园，形成更多实质性进展和标志性成果，争当武汉都市圈同城化发展标杆。\n会议强调，要持续打造一流营商环境，用好“双千”“政企面对面”等行之有效的做法，深化“高效办成一件事”改革，让企业在黄石投资更放心、经营更安心、发展更顺心。要认真谋划明年投资和项目，制定具体可落实、可落地的项目清单，持续扩大有效投资。要树牢极限思维、底线思维，坚决守牢生产安全、生态安全、水安全、社会安全底线。\n会议要求，要大力弘扬实事求是、求真务实、真抓实干的工作作风，大力倡导解决问题的工作导向，大力提升狠抓落实的工作效能，落实好领导包保服务工作机制，以过硬作风推动今年各项工作收好官、明年开好局。（郑言实）",
+  "image_url": null,
+  "published_at": "2026-12-04T12:00:00+00:00",
+  "event_date": "2026-12-03",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "party",
+  "keywords": [
+    "武汉都市圈同城化",
+    "工业强市",
+    "营商环境"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "guan-zhiou",
+      "name_zh": "关志鸥",
+      "name_en": "Guan Zhiou"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HB-HS",
+      "name_zh": "黄石",
+      "name_en": "Huangshi"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "武汉都市圈同城化",
+      "name_en": "Wuhan Metropolitan Integration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "工业强市",
+      "name_en": "Industrial Strengthening"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "营商环境",
+      "name_en": "Business Environment"
+    }
+  ],
+  "tags_zh": [
+    "关志鸥",
+    "黄石",
+    "武汉都市圈同城化",
+    "工业强市",
+    "营商环境"
+  ],
+  "tags_en": [
+    "Guan Zhiou",
+    "Huangshi",
+    "Wuhan Metropolitan Integration",
+    "Industrial Strengthening",
+    "Business Environment"
+  ],
+  "entities": {
+    "politicians": [
+      "guan-zhiou",
+      {
+        "id": null,
+        "name_zh": "黄石"
+      },
+      {
+        "id": null,
+        "name_zh": "陈红辉"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HB-HS"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261204-gov_huang_shi-9a4c4e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

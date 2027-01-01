@@ -1,0 +1,82 @@
+{
+  "id": "20261221-chinanews_gn-9682f4",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-21/10752356.shtml",
+  "title_zh": "海军辽宁舰编队完成远海实战化训练",
+  "title_en": "PLA Navy Liaoning Carrier Formation Completes Far-Seas Combat Training",
+  "summary_zh": "12月21日，海军辽宁舰编队完成历时2个多月的远海实战化训练，返回山东青岛母港，完成30项演练科目并创下长周期海上部署纪录。",
+  "summary_en": "On Dec 21, the PLA Navy's Liaoning carrier formation returned to its home port in Qingdao, Shandong, after more than two months of far-seas combat training, completing 30 drill subjects and setting a long-duration deployment record.",
+  "body_zh": "海军辽宁舰编队完成远海实战化训练\n新华社青岛12月21日电(孙鲁明、孙飞)海军辽宁舰编队12月21日圆满完成远海实战化训练，顺利返回山东青岛母港。2个多月的训练中，编队坚持立足复杂条件实战实训、拿敌练兵，圆满完成30项既定演练科目，创造长周期海上部署纪录，航母编队远海持续作战、广域机动、远海保障能力实现新跃升。\n出航以来，辽宁舰编队聚焦体系练兵，全程不靠港，多次转战南海、苏禄海、苏拉威西海、西太平洋等海域，在实战背景下持续开展制空防空、对海突击等体系攻防演练，与远海战巡兵力临机协同进行联合火力打击、空海体系对抗、实际使用武器、远海综合救援等训练，最大限度检验提升航母编队体系作战能力。面对复杂严峻的海上态势，编队因情因势精准指挥控制，严密构建海空立体侦察预警体系，驱护舰依令而动、抢占有利阵位，战机迅速夺控空中制权，编队远海实战化运用取得多项创新突破。\n此次远海训练部署时间长、人装高负荷运转，编队全体官兵始终保持昂扬战斗热情，母舰、属舰、航空联队等兵力协调顺畅，装备状态良好，战备执勤、装备检修、各类保障严密有序进行。\n任务期间，外方舰机频繁抵近侦察、跟踪监视，编队全程保持高度戒备状态，迅速组织舰载机战斗起飞，高效处置应对危险行径。\n国内新闻精选：\n- 2026年12月21日 11:32:47\n- 2026年12月21日 10:37:55\n- 2026年12月20日 12:06:30\n- 2026年12月19日 19:07:44\n- 2026年12月19日 17:42:14\n- 2026年12月19日 16:49:11\n- 2026年12月19日 16:35:26\n- 2026年12月19日 16:32:54\n- 2026年12月19日 13:40:51\n- 2026年12月19日 11:55:31",
+  "image_url": null,
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "foreign",
+  "keywords": [
+    "远海实战化训练",
+    "航母编队体系作战"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-SD-QD",
+      "name_zh": "青岛",
+      "name_en": "Qingdao"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "远海实战化训练",
+      "name_en": "Far-Seas Combat Training"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "航母编队体系作战",
+      "name_en": "Carrier Formation System-of-Systems Operations"
+    }
+  ],
+  "tags_zh": [
+    "青岛",
+    "远海实战化训练",
+    "航母编队体系作战"
+  ],
+  "tags_en": [
+    "Qingdao",
+    "Far-Seas Combat Training",
+    "Carrier Formation System-of-Systems Operations"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-SD-QD"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261221-chinanews_gn-9682f4",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "chinanews_gn",
+      "source_tier": 1,
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752359.shtml",
+      "title_zh": "海军辽宁舰编队完成远海实战化训练",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

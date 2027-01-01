@@ -1,0 +1,114 @@
+{
+  "id": "20261220-local_si_chuan_zai_xian_cn_sc-2a3c86",
+  "source": "local_si_chuan_zai_xian_cn_sc",
+  "source_name_zh": "四川在线",
+  "source_name_en": "四川在线",
+  "source_media_id": "cac-cn-sc-41f549a4b1",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-SC",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://focus.scol.com.cn/gcdt/202612/83378158.html",
+  "title_zh": "习近平赴美国迈阿密出席二十国集团领导人第二十一次峰会",
+  "title_en": "Xi Jinping Attends 21st G20 Leaders' Summit in Miami",
+  "summary_zh": "12月13日至16日，习近平主席应邀赴美国迈阿密出席二十国集团领导人第二十一次峰会，密集出席多双边活动，共商全球治理、共谋发展合作。",
+  "summary_en": "From December 13 to 16, President Xi Jinping attended the 21st G20 Leaders' Summit in Miami, where he held a dense series of bilateral and multilateral events on global governance and development cooperation.",
+  "body_zh": "12月13日至16日，习近平主席应邀赴美国迈阿密出席二十国集团领导人第二十一次峰会。其间，习近平主席密集出席一系列重要多双边活动，把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，充分彰显以人类前途为怀、以人民福祉为念的世界级领袖担当。\n统筹：邱红杰、杨依军\n编导：武思宇、张侨、赵瀚泽\n记者：温馨\n视觉：金小茜、张惠慧\n新华社国内部制作\n新华社第一工作室出品",
+  "image_url": null,
+  "published_at": "2026-12-20T12:00:00+00:00",
+  "event_date": "2026-12-13",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "foreign",
+  "keywords": [
+    "全球治理",
+    "发展合作",
+    "大国外交"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "美国",
+      "name_en": "United States"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "迈阿密",
+      "name_en": "Miami"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全球治理",
+      "name_en": "Global Governance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "发展合作",
+      "name_en": "Development Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "大国外交",
+      "name_en": "Major-Country Diplomacy"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "美国",
+    "迈阿密",
+    "全球治理",
+    "发展合作",
+    "大国外交"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "United States",
+    "Miami",
+    "Global Governance",
+    "Development Cooperation",
+    "Major-Country Diplomacy"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261219-xinhua_leaders-6b499f",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "qingdaonews",
+      "source_tier": 4,
+      "url": "https://news.qingdaonews.com/zonghe/2026-12/20/content_23773169.htm",
+      "title_zh": "近镜头｜共商全球治理 共谋发展合作",
+      "published_at": "2026-12-20T12:00:00+00:00"
+    },
+    {
+      "source": "local_hong_wang_cn_hn",
+      "source_tier": 3,
+      "url": "https://news.rednet.cn/nograb/646056/64/16589974.html",
+      "title_zh": "习主席的迈阿密时间",
+      "published_at": "2026-12-20T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

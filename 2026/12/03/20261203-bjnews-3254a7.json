@@ -1,0 +1,110 @@
+{
+  "id": "20261203-bjnews-3254a7",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1796302131129456.html",
+  "title_zh": "60秒回顾金正恩对中国进行国事访问",
+  "title_en": "A 60-Second Look Back at Kim Jong Un's State Visit to China",
+  "summary_zh": "应习近平邀请，金正恩近日对中国进行国事访问。12月1日习近平在北京人民大会堂同金正恩会谈并举行欢迎仪式和宴会，12月2日在中南海茶叙。",
+  "summary_en": "At Xi Jinping's invitation, Kim Jong Un made a state visit to China. On Dec 1 they held talks and a welcome ceremony and banquet at the Great Hall of the People in Beijing, and on Dec 2 held a tea meeting at Zhongnanhai.",
+  "body_zh": "据央视新闻消息，应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩近日对中国进行国事访问。\n12月1日下午，习近平在北京人民大会堂同金正恩举行会谈。会谈前，习近平和夫人彭丽媛在人民大会堂北大厅为金正恩和夫人李雪主举行欢迎仪式。当晚，习近平和彭丽媛在人民大会堂金色大厅为金正恩夫妇举行欢迎宴会，并共同观看文艺演出。\n12月2日，习近平和夫人彭丽媛同金正恩和夫人李雪主在中南海举行茶叙。\n访问期间，金正恩参访中共中央党校，并赴天津参观考察了天津市规划展览馆、天津港、古文化街和有关企业。",
+  "image_url": null,
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "event_date": "2026-12-01",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "foreign",
+  "keywords": [
+    "国事访问",
+    "中朝关系",
+    "元首外交"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "金正恩",
+      "name_en": "Kim Jong Un"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-TJ",
+      "name_zh": "天津",
+      "name_en": "Tianjin"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国事访问",
+      "name_en": "State Visit"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中朝关系",
+      "name_en": "China-DPRK Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "元首外交",
+      "name_en": "Head-of-State Diplomacy"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "金正恩",
+    "北京",
+    "天津",
+    "国事访问",
+    "中朝关系",
+    "元首外交"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Kim Jong Un",
+    "Beijing",
+    "Tianjin",
+    "State Visit",
+    "China-DPRK Relations",
+    "Head-of-State Diplomacy"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ",
+      "CN-TJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261201-xinhua_leaders-36858a",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

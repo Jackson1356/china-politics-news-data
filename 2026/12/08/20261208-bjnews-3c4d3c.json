@@ -1,0 +1,112 @@
+{
+  "id": "20261208-bjnews-3c4d3c",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1796712456129494.html",
+  "title_zh": "最高检挂牌督办福建宁德吉坑隧道火灾事故案",
+  "title_en": "Supreme People's Procuratorate Places Listed Supervision on Ningde Jikeng Tunnel Fire Case in Fujian",
+  "summary_zh": "最高人民检察院决定对福建宁德吉坑隧道火灾事故案挂牌督办，要求福建省检察机关协同公安机关查清事故原因、全面审查证据，对罪责严重的责任人员依法从严惩处。",
+  "summary_en": "The Supreme People's Procuratorate has placed the Jikeng tunnel fire case in Ningde, Fujian, under listed supervision, ordering Fujian prosecutors to work with police to establish the cause and punish those bearing serious responsibility.",
+  "body_zh": "新京报讯 据最高检消息，为依法从严惩治危害生产安全刑事犯罪，保护人民群众生命财产安全，最高人民检察院决定对福建宁德吉坑隧道火灾事故案予以挂牌督办。\n最高检要求福建省检察机关充分履行检察职能，协同公安机关及有关部门，依法查清事故原因、全面审查案件事实、证据，准确区分涉案人员罪责程度，对于罪责严重的责任人员，依法从严惩处。\n最高检有关负责人表示，检察机关要在依法严厉打击危害生产安全刑事犯罪的同时，注重分析案件暴露出的在生产、作业风险防范等方面的突出问题，协同有关部门持续落实最高检“八号检察建议”，促进压实安全生产责任，推动重点行业领域风险排查整治，切实维护人民群众生命财产安全和社会大局稳定。",
+  "image_url": null,
+  "published_at": "2026-12-08T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "discipline",
+  "keywords": [
+    "挂牌督办",
+    "安全生产",
+    "检察监督"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "SPP",
+      "name_zh": "最高人民检察院",
+      "name_en": "Supreme People's Procuratorate"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ",
+      "name_zh": "福建",
+      "name_en": ""
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ-ND",
+      "name_zh": "宁德",
+      "name_en": ""
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "挂牌督办",
+      "name_en": "Listed Supervision"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "安全生产",
+      "name_en": "Work Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "检察监督",
+      "name_en": "Procuratorial Oversight"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "高检",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "最高人民检察院",
+    "福建",
+    "宁德",
+    "挂牌督办",
+    "安全生产",
+    "检察监督",
+    "高检"
+  ],
+  "tags_en": [
+    "Supreme People's Procuratorate",
+    "Listed Supervision",
+    "Work Safety",
+    "Procuratorial Oversight"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "高检"
+      }
+    ],
+    "institutions": [
+      "SPP"
+    ],
+    "locations": [
+      "CN-FJ",
+      "CN-FJ-ND"
+    ],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 4,
+  "cluster_id": "evt-20261208-bjnews-3c4d3c",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

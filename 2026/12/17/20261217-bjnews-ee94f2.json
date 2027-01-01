@@ -1,0 +1,83 @@
+{
+  "id": "20261217-bjnews-ee94f2",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1797497101129558.html",
+  "title_zh": "商务部：近期对三家欧盟企业在华实体开展外国补贴影响初步调查",
+  "title_en": "MOFCOM Launches Preliminary Foreign Subsidy Probe into Three EU Firms' China Entities",
+  "summary_zh": "2026年12月17日，商务部例行新闻发布会上发言人黄玲介绍，商务部近期对三家欧盟企业在华实体开展外国补贴影响初步调查，并已发放调查问题单。",
+  "summary_en": "At a regular press conference on December 17, 2026, MOFCOM spokesperson Huang Ling said the ministry has launched a preliminary foreign subsidy investigation into the China-based entities of three EU companies and issued questionnaires.",
+  "body_zh": "据央视新闻消息，在今天举行的商务部例行新闻发布会上，新闻发言人介绍，欧盟为维持并扩大其制造业，对特定工业部门提供了大量的出口信贷和优惠贷款等支持。商务部近期对三家欧盟企业在华实体开展外国补贴影响初步调查。\n商务部新闻发言人 黄玲：从前期商务部了解情况看，部分欧盟企业收到欧盟及成员国的相关补贴，可能在一定程度上传导至在华实体，对中国对外贸易秩序或公平竞争环境，造成实际或潜在的负面影响。据此，商务部近期对三家欧盟企业在华实体开展外国补贴影响初步调查，并发放了调查问题单。下一步，我们将根据初步调查情况，决定是否发布公告，正式启动调查，这就是目前的进展情况。\n（总台央视记者 丁雅妮 陈茜）",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "economy",
+  "keywords": [
+    "外国补贴调查",
+    "中欧经贸关系",
+    "公平竞争"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MOFCOM",
+      "name_zh": "商务部",
+      "name_en": "Ministry of Commerce"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "外国补贴调查",
+      "name_en": "Foreign Subsidy Investigation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中欧经贸关系",
+      "name_en": "China-EU Economic and Trade Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "公平竞争",
+      "name_en": "Fair Competition"
+    }
+  ],
+  "tags_zh": [
+    "商务部",
+    "外国补贴调查",
+    "中欧经贸关系",
+    "公平竞争"
+  ],
+  "tags_en": [
+    "Ministry of Commerce",
+    "Foreign Subsidy Investigation",
+    "China-EU Economic and Trade Relations",
+    "Fair Competition"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MOFCOM"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261217-bjnews-ee94f2",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

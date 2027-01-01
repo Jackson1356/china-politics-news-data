@@ -1,0 +1,92 @@
+{
+  "id": "20261231-gov_shan_wei-4b1a30",
+  "source": "gov_shan_wei",
+  "source_name_zh": "汕尾市政府网",
+  "source_name_en": "汕尾 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shan_wei",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shanwei.gov.cn/shanwei/zwgk/jcxx/zwdt/zwyw/content/post_1323309.html",
+  "title_zh": "汕尾市政府党组会议、常务会议召开 研究部署养老服务、安全生产等工作",
+  "title_en": "Shanwei Municipal Government Party Group and Executive Meetings Deploy Elderly Care Services and Work Safety",
+  "summary_zh": "12月31日，汕尾市市长范德繁主持召开市政府党组会议、常务会议，研究部署养老服务体系建设、银发经济发展及岁末年初安全生产等工作。",
+  "summary_en": "On Dec 31, Shanwei Mayor Fan Defan chaired municipal government Party group and executive meetings to deploy elderly care service improvements, the silver economy, and year-end work safety measures.",
+  "body_zh": "市政府党组会议、常务会议召开\n认真学习贯彻习近平总书记重要指示精神\n研究部署养老服务、安全生产等工作\n12月31日，市委副书记，市政府党组书记、市长范德繁主持召开市政府党组会议、常务会议，传达学习习近平总书记重要指示精神，研究部署养老服务、安全生产等工作。\n会议强调\n要深入学习习近平总书记对老龄工作作出的重要指示及全国老龄工作会议精神，持续优化养老服务供给，稳步提升医疗、康复、护理、照护保障服务水平，加快完善县镇村三级养老服务网络，推进适老化设施改造、补齐养老设施短板，因地制宜构建居家养老为主、医养结合为辅的养老服务体系，更好满足老年人多样化养老需求。要积极培育银发经济，大力发展适老产业，引导社会资本参与养老、康复护理机构建设，拓展滨海度假、冬休养生、森林康养、温泉休闲和文化体验等旅居业态，丰富消费场景。\n会议同时套开市安委会会议，传达学习习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示和上级有关文件精神，研究部署岁末年初安全生产工作。\n会议强调\n◆要深入学习贯彻习近平总书记关于安全生产的重要指示批示精神，以“时时放心不下”的责任感，严格落实“党政同责、一岗双责、齐抓共管、失职追责”和“三管三必须”要求，统筹推进风险排查和隐患排除，聚焦道路交通、建筑施工、消防安全、水上交通和渔业船舶、城镇燃气、烟花爆竹等重点领域，组织开展岁末年初安全生产明查暗访，持续强化隐患排查整治，加大典型案例警示曝光力度，抓紧抓实防灾减灾救灾各项工作，全力保障人民群众生命财产安全和社会大局稳定。\n◆要不折不扣抓好安全生产考核巡查发现问题整改落实，举一反三延伸开展自查自纠，持续夯实安全基层基础，全面提升本质安全水平。\n◆要统筹做好市场保供稳价、水电油气运保障，精心组织假日文旅消费活动，营造舒适舒心的环境，让市民游客出行顺心、玩得开心、购得放心。\n会议还研究了其他事项。\n记者：吴越",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "welfare",
+  "keywords": [
+    "养老服务",
+    "安全生产",
+    "银发经济"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-GD-SW",
+      "name_zh": "汕尾",
+      "name_en": "Shanwei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "养老服务",
+      "name_en": "Elderly Care Services"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "安全生产",
+      "name_en": "Work Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "银发经济",
+      "name_en": "Silver Economy"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "汕尾",
+    "养老服务",
+    "安全生产",
+    "银发经济",
+    "习近平"
+  ],
+  "tags_en": [
+    "Shanwei",
+    "Elderly Care Services",
+    "Work Safety",
+    "Silver Economy"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-SW"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261231-gov_shan_wei-4b1a30",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

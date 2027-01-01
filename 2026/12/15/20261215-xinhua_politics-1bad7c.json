@@ -1,0 +1,106 @@
+{
+  "id": "20261215-xinhua_politics-1bad7c",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261215/84312b2887894c39bba282d5f7d3a871/c.html",
+  "title_zh": "国家航天局启动航天应急响应机制 保障会宁抗震救灾工作",
+  "title_en": "China National Space Administration Launches Space Emergency Response to Support Huining Earthquake Relief",
+  "summary_zh": "12月14日，针对甘肃会宁5.8级地震，国家航天局启动航天应急响应机制，统筹多型卫星对灾区应急成像，向应急管理部等推送灾前灾后影像数据。",
+  "summary_en": "On Dec 14, China's National Space Administration activated a space emergency response to the 5.8-magnitude Huining earthquake in Gansu, tasking satellites to image the disaster zone and delivering images to relief agencies.",
+  "body_zh": "新华社北京12月14日电 记者12月14日从国家航天局获悉，针对会宁5.8级地震，国家航天局第一时间启动航天应急响应机制，统筹协调高分、陆探、吉林一号等系列卫星对地震受灾区域进行应急成像，并同步查询灾区历史影像。自14日10时14分完成首批数据影像紧急推送以来，截至16时，已分批将6景灾前影像、3景灾后影像推送至应急管理部国家减灾中心、中国地震局地震预测研究所以及高分甘肃省级数据与应用中心，为灾情研判和减灾救灾提供及时有效的卫星数据保障。",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-14",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "welfare",
+  "keywords": [
+    "抗震救灾",
+    "应急响应",
+    "卫星遥感"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "国家航天局",
+      "name_en": "China National Space Administration"
+    },
+    {
+      "kind": "institution",
+      "id": "MEM",
+      "name_zh": "应急管理部",
+      "name_en": "Ministry of Emergency Management"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GS",
+      "name_zh": "甘肃",
+      "name_en": "Gansu"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "抗震救灾",
+      "name_en": "Earthquake Relief"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "应急响应",
+      "name_en": "Emergency Response"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "卫星遥感",
+      "name_en": "Satellite Remote Sensing"
+    }
+  ],
+  "tags_zh": [
+    "国家航天局",
+    "应急管理部",
+    "甘肃",
+    "抗震救灾",
+    "应急响应",
+    "卫星遥感"
+  ],
+  "tags_en": [
+    "China National Space Administration",
+    "Ministry of Emergency Management",
+    "Gansu",
+    "Earthquake Relief",
+    "Emergency Response",
+    "Satellite Remote Sensing"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MEM"
+    ],
+    "locations": [
+      "CN-GS"
+    ],
+    "companies": [
+      {
+        "name_zh": "国家航天局",
+        "name_en": "China National Space Administration"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261215-xinhua_politics-1bad7c",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

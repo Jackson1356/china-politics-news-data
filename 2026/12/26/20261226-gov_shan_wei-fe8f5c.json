@@ -1,0 +1,110 @@
+{
+  "id": "20261226-gov_shan_wei-fe8f5c",
+  "source": "gov_shan_wei",
+  "source_name_zh": "汕尾市政府网",
+  "source_name_en": "汕尾 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shan_wei",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shanwei.gov.cn/shanwei/zwgk/jcxx/zwdt/zwyw/content/post_1321798.html",
+  "title_zh": "汕尾市八届人大常委会第五十四次会议召开 决定市九届人大一次会议于2027年1月17日至19日召开",
+  "title_en": "Shanwei Municipal People's Congress Standing Committee Holds 54th Session, Sets 9th People's Congress First Session for Jan 17-19, 2027",
+  "summary_zh": "12月25日，汕尾市八届人大常委会召开第五十四次会议，由林军主持，通过两部地方性法规、批准市级财政预算第二次调整方案，并决定市九届人大一次会议于2027年1月17日至19日召开。",
+  "summary_en": "On December 25, Shanwei's 8th Municipal People's Congress Standing Committee held its 54th session, chaired by Lin Jun, approving two local regulations, a second budget adjustment, and setting the 9th People's Congress first session for January 17-19, 2027.",
+  "body_zh": "12月25日，市八届人大常委会召开第五十四次会议。受市委书记，市人大常委会党组书记、主任逯峰委托，市人大常委会党组副书记、副主任林军主持会议。\n会议听取和审议市政府关于市八届人大七次会议代表建议办理情况报告、关于汕尾市2026年十件民生实事项目完成情况的报告、关于汕尾市2026年市级财政预算第二次调整方案的报告，决定批准汕尾市2026年市级财政预算第二次调整方案。\n会议审议并表决通过《汕尾市海岸线保护和利用条例》、《汕尾市农村集体财产管理条例》，报请省人大常委会批准。会议还进行了人事事项。\n会议审议并表决通过《汕尾市人民代表大会常务委员会关于召开汕尾市第九届人民代表大会第一次会议的决定》、《汕尾市人民代表大会常务委员会关于列席和邀请列席汕尾市第九届人民代表大会第一次会议人员的决定》。会议决定市九届人大一次会议于2027年1月17日至19日在汕尾市区召开。（记者 许婷）",
+  "image_url": null,
+  "published_at": "2026-12-26T12:00:00+00:00",
+  "event_date": "2026-12-25",
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "party",
+  "keywords": [
+    "地方立法",
+    "人大会议",
+    "财政预算",
+    "民生实事"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "lu-feng-shanwei",
+      "name_zh": "逯峰",
+      "name_en": "Lu Feng"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GD-SW",
+      "name_zh": "汕尾",
+      "name_en": "Shanwei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "地方立法",
+      "name_en": "Local Legislation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人大会议",
+      "name_en": "People's Congress Session"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "财政预算",
+      "name_en": "Fiscal Budget"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民生实事",
+      "name_en": "Livelihood Projects"
+    }
+  ],
+  "tags_zh": [
+    "逯峰",
+    "汕尾",
+    "地方立法",
+    "人大会议",
+    "财政预算",
+    "民生实事"
+  ],
+  "tags_en": [
+    "Lu Feng",
+    "Shanwei",
+    "Local Legislation",
+    "People's Congress Session",
+    "Fiscal Budget",
+    "Livelihood Projects"
+  ],
+  "entities": {
+    "politicians": [
+      "lu-feng-shanwei",
+      {
+        "id": null,
+        "name_zh": "林军"
+      },
+      {
+        "id": null,
+        "name_zh": "任林军"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-SW"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261226-gov_shan_wei-fe8f5c",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "20261223-bjnews-22b0e2",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1797946833129758.html",
+  "title_zh": "外交部：中方支持通过谈判达成公平持久的和平协议",
+  "title_en": "Foreign Ministry: China Supports Reaching a Fair and Durable Peace Agreement Through Negotiation",
+  "summary_zh": "12月23日，外交部发言人郭嘉昆在例行记者会上表示，黑海局势动荡是乌克兰危机外溢所致，中方支持通过谈判达成公正持久、各方都能接受的和平协议。",
+  "summary_en": "On December 23, Foreign Ministry spokesperson Guo Jiakun said at a regular briefing that turbulence in the Black Sea stems from the spillover of the Ukraine crisis, and that China supports reaching a fair, durable peace agreement acceptable to all parties through negotiation.",
+  "body_zh": "据央视新闻消息，12月23日，外交部发言人郭嘉昆主持例行记者会。有记者提问：欧盟外交与安全政策高级代表卡拉斯在同王毅外长的谈话中讨论了关于黑海航行自由的问题。请问中方能否进一步介绍情况？\n对此，郭嘉昆表示，黑海局势动荡实质上是乌克兰危机外溢影响所致。中方支持通过谈判达成一份公正、持久，各方都能接受的和平协议。中方愿同国际社会一道，共同维护全球产供链稳定畅通。\n（总台央视记者 王晨 赵晶）",
+  "image_url": null,
+  "published_at": "2026-12-23T12:00:00+00:00",
+  "event_date": "2026-12-23",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "foreign",
+  "keywords": [
+    "乌克兰危机",
+    "和平谈判",
+    "黑海航行自由"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "乌克兰危机",
+      "name_en": "Ukraine Crisis"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "和平谈判",
+      "name_en": "Peace Negotiation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "黑海航行自由",
+      "name_en": "Black Sea Navigation Freedom"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "乌克兰危机",
+    "和平谈判",
+    "黑海航行自由"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "Ukraine Crisis",
+    "Peace Negotiation",
+    "Black Sea Navigation Freedom"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "郭嘉昆"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261223-bjnews-22b0e2",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

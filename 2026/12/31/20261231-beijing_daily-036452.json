@@ -1,0 +1,102 @@
+{
+  "id": "20261231-beijing_daily-036452",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/31/12089068.shtml",
+  "title_zh": "吉林省委常委连茂君当选长春市委书记",
+  "title_en": "Jilin Provincial Standing Committee Member Lian Maojun Elected Changchun Party Secretary",
+  "summary_zh": "12月30日，中国共产党长春市第十五届委员会第一次全体会议选举连茂君为长春市委书记。连茂君为第二十届中央候补委员。",
+  "summary_en": "On December 30, the first plenary session of the 15th Changchun Municipal Party Committee elected Lian Maojun as Changchun Party Secretary. Lian is an alternate member of the 20th CPC Central Committee.",
+  "body_zh": "据新华社消息，中国共产党长春市第十五届委员会第一次全体会议12月30日选举连茂君为长春市委书记。\n官方简历显示，连茂君，男，汉族，1970年11月生，研究生，博士学位，中共党员。他是第二十届中央候补委员。\n连茂君曾任天津市政府党组成员、副市长，天津市委常委、滨海新区区委书记等职。今年11月，他跨省履新，出任吉林省委常委、长春市委书记，至此次在长春市委换届中当选市委书记。\n此前报道\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-30",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "personnel",
+  "keywords": [
+    "人事选举",
+    "党委换届",
+    "地方党委"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "lian-maojun",
+      "name_zh": "连茂君",
+      "name_en": "Lian Maojun"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL",
+      "name_zh": "吉林",
+      "name_en": "Jilin"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL-CC",
+      "name_zh": "长春",
+      "name_en": "Changchun"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事选举",
+      "name_en": "Personnel Election"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党委换届",
+      "name_en": "Party Committee Transition"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "地方党委",
+      "name_en": "Local Party Committee"
+    }
+  ],
+  "tags_zh": [
+    "连茂君",
+    "吉林",
+    "长春",
+    "人事选举",
+    "党委换届",
+    "地方党委"
+  ],
+  "tags_en": [
+    "Lian Maojun",
+    "Jilin",
+    "Changchun",
+    "Personnel Election",
+    "Party Committee Transition",
+    "Local Party Committee"
+  ],
+  "entities": {
+    "politicians": [
+      "lian-maojun"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JL",
+      "CN-JL-CC"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261231-beijing_daily-036452",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

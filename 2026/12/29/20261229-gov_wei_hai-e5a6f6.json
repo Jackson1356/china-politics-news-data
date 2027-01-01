@@ -1,0 +1,123 @@
+{
+  "id": "20261229-gov_wei_hai-e5a6f6",
+  "source": "gov_wei_hai",
+  "source_name_zh": "威海市政府网",
+  "source_name_en": "威海 Government Portal",
+  "source_media_id": "gov-cn-prefecture-wei_hai",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.weihai.gov.cn/art/2026/12/29/art_58817_6845286.html",
+  "title_zh": "威海市委书记张海波会见国家电力投资集团客人",
+  "title_en": "Weihai Party Secretary Zhang Haibo Meets State Power Investment Corp Delegation",
+  "summary_zh": "12月28日，威海市委书记张海波会见国家电力投资集团副总经理卢洪早一行，就国核示范电站安全稳定运行和深化新能源合作进行交流。",
+  "summary_en": "On Dec 28, Weihai Party Secretary Zhang Haibo met State Power Investment Corp's Lu Hongzao to discuss safe operation of the Guohe nuclear demonstration plant and deeper new-energy cooperation.",
+  "body_zh": "时间：\n点击次数：\n威海新闻网讯 12月28日，市委书记张海波会见国家电力投资集团有限公司党组成员、副总经理卢洪早一行，就国核示范电站安全稳定运行、深化合作发展进行了深入交流。市领导于宁、刘海彬参加会见。\n全媒体新闻中心记者 王彦博/图\n张海波对客人的到来表示欢迎，对国家电力投资集团长期以来给予威海发展的支持帮助表示感谢。他表示，威海新能源资源富集，正在加快发展新能源产业，与国家电力投资集团产业布局高度契合。希望集团充分发挥央企在技术、资源等方面的优势，在威海布局更多产业项目，积极探索核能综合利用，支持更多威海企业融入产业链发展，促进双方合作向更广空间、更深层次迈进。威海将持续优化营商环境，做实做细服务保障，为企业在威发展创造良好条件。\n卢洪早表示，威海区位优势突出，新能源产业发展潜力巨大。国家电力投资集团将依托自身优势，高水平保障在运项目安全稳定运行，高标准推进在建项目建设，同时持续加大投资力度，推动更多产业链配套项目落户威海，进一步巩固扩大合作成果，为威海经济发展、民生建设多作贡献。（全媒体新闻中心记者 沈道远）",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-28",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "economy",
+  "keywords": [
+    "新能源产业",
+    "核能综合利用",
+    "央地合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhang-haibo",
+      "name_zh": "张海波",
+      "name_en": "Zhang Haibo"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-WH",
+      "name_zh": "威海",
+      "name_en": "Weihai"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源产业",
+      "name_en": "New Energy Industry"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "核能综合利用",
+      "name_en": "Comprehensive Nuclear Energy Utilization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "央地合作",
+      "name_en": "Central-Local Cooperation"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "卢洪早",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "洪早",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "张海波",
+    "威海",
+    "新能源产业",
+    "核能综合利用",
+    "央地合作",
+    "卢洪早",
+    "洪早"
+  ],
+  "tags_en": [
+    "Zhang Haibo",
+    "Weihai",
+    "New Energy Industry",
+    "Comprehensive Nuclear Energy Utilization",
+    "Central-Local Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "zhang-haibo",
+      {
+        "id": null,
+        "name_zh": "洪早"
+      },
+      {
+        "id": null,
+        "name_zh": "卢洪早"
+      },
+      {
+        "id": null,
+        "name_zh": "刘海彬"
+      },
+      {
+        "id": null,
+        "name_zh": "谢他"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-WH"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261229-gov_wei_hai-e5a6f6",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "20261204-cpcnews-b8ed53",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1204/c64387-40845607.html",
+  "title_zh": "中央军委印发《关于加强和改进选人用人工作的若干措施》",
+  "title_en": "Central Military Commission Issues Measures on Improving Personnel Selection and Appointment",
+  "summary_zh": "中央军委近日印发《关于加强和改进选人用人工作的若干措施》，明确军队选人用人的重大问题和程序机制，旨在坚持党管干部、纯正选人用人政治生态。",
+  "summary_en": "The Central Military Commission issued measures to improve personnel selection and appointment in the military, clarifying key procedures and oversight to uphold Party control over cadres and foster a clean political environment.",
+  "body_zh": "新华社北京12月3日电 中央军委日前印发《关于加强和改进选人用人工作的若干措施》（以下简称《若干措施》）。\n《若干措施》坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻习近平党建思想，深入贯彻习近平强军思想，贯彻持之以恒推进全面从严治党战略部署，贯彻新时代党的组织路线，落实军队好干部标准，适应新的形势任务要求，进一步明确军队选人用人工作重大问题和相关程序机制办法，旨在强化党管干部、组织选人，坚持为党选人、为战育人指向，持续纯正选人用人政治生态，大力选拔任用对党忠诚、表里如一、担当尽责、实绩突出、清正廉洁的干部，为强军事业发展提供坚强组织保证。\n《若干措施》围绕加强和改进选人用人工作，突出政治引领、坚持体系施策、注重务实管用，从立牢根本遵循、改进考核工作、规范晋升任用、正规交流秩序、强化监督制约等方面提出一系列举措，赓续传承我党我军干部工作优良传统，着力严肃纪律规矩、规范权力运行、树牢用人导向，提高选人用人科学性公信力，努力建设一支政治过硬、本领高强、作风优良、纪律严明的高素质干部队伍。\n《 人民日报 》（ 2026年12月04日 01 版）",
+  "image_url": null,
+  "published_at": "2026-12-04T12:00:00+00:00",
+  "event_date": "2026-12-03",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "personnel",
+  "keywords": [
+    "选人用人",
+    "党管干部",
+    "全面从严治党",
+    "军队干部队伍建设"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中央军委",
+      "name_en": "Central Military Commission"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "选人用人",
+      "name_en": "Personnel Selection and Appointment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党管干部",
+      "name_en": "Party Control over Cadres"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全面从严治党",
+      "name_en": "Full and Rigorous Party Governance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "军队干部队伍建设",
+      "name_en": "Military Officer Corps Development"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "中央军委",
+    "选人用人",
+    "党管干部",
+    "全面从严治党",
+    "军队干部队伍建设",
+    "习近平"
+  ],
+  "tags_en": [
+    "Central Military Commission",
+    "Personnel Selection and Appointment",
+    "Party Control over Cadres",
+    "Full and Rigorous Party Governance",
+    "Military Officer Corps Development"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "方面"
+      },
+      {
+        "id": null,
+        "name_zh": "任务"
+      }
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": [
+      {
+        "name_zh": "中央军委",
+        "name_en": "Central Military Commission"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261204-cpcnews-b8ed53",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "qiushi",
+      "source_tier": 1,
+      "url": "http://www.qstheory.cn/20261204/08c172d08f9a4ebf907b0b2bc20d24bb/c.html",
+      "title_zh": "中央军委印发《关于加强和改进选人用人工作的若干措施》",
+      "published_at": "2026-12-04T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "20261229-beijing_daily-91a0b8",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/29/12085539.shtml",
+  "title_zh": "外交部：美方应立即停止对古巴的军事行动，停止一切形式的胁迫施压",
+  "title_en": "Foreign Ministry: US Must Immediately Stop Military Actions Against Cuba and All Forms of Coercion and Pressure",
+  "summary_zh": "12月29日，外交部发言人毛宁在例行记者会上表示，中方反对美国任意对古巴使用武力，要求美方立即停止军事行动和一切形式的胁迫施压。",
+  "summary_en": "On December 29, Foreign Ministry spokesperson Mao Ning told a regular press briefing that China opposes any arbitrary use of force by the US against Cuba and urged Washington to immediately halt military actions and all forms of coercion and pressure.",
+  "body_zh": "12月29日，外交部发言人毛宁主持例行记者会。\n“针对美国对古巴发动打击，中方昨天已经第一时间阐明了严正立场。”毛宁表示，王毅外长今天上午在出席2026年国际形势与中国外交研讨会开幕式时表示，中方反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严。\n毛宁指出，包括拉美国家在内的许多国家都公开谴责美国动武，美方应当立即停止对古巴的军事行动，停止一切形式的胁迫施压，避免将局势推向更加危险的境地、损害拉美和加勒比的和平区地位。\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "foreign",
+  "keywords": [
+    "国际法",
+    "国家主权",
+    "胁迫施压"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "古巴",
+      "name_en": "Cuba"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国际法",
+      "name_en": "International Law"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国家主权",
+      "name_en": "National Sovereignty"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "胁迫施压",
+      "name_en": "Coercion and Pressure"
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "外交部",
+    "古巴",
+    "国际法",
+    "国家主权",
+    "胁迫施压"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Ministry of Foreign Affairs",
+    "Cuba",
+    "International Law",
+    "National Sovereignty",
+    "Coercion and Pressure"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-yi",
+      {
+        "id": null,
+        "name_zh": "毛宁"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 3,
+  "cluster_id": "evt-20261229-beijing_daily-91a0b8",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

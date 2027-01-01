@@ -1,0 +1,92 @@
+{
+  "id": "20261231-peoples_cq-7bda02",
+  "source": "peoples_cq",
+  "source_name_zh": "人民网 重庆",
+  "source_name_en": "People's Daily Chongqing",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cq.people.com.cn/n2/2026/1231/c365401-41795723.html",
+  "title_zh": "黔江至吉首铁路开工",
+  "title_en": "Construction Begins on the Qianjiang-Jishou High-Speed Railway",
+  "summary_zh": "12月31日上午，重庆市、湖南省与国铁集团共同举行黔江至吉首高铁开工活动，项目全长约220公里、设计时速350公里，计划工期五年。",
+  "summary_en": "On the morning of December 31, Chongqing, Hunan Province and China Railway held a joint groundbreaking ceremony for the 220-km Qianjiang-Jishou high-speed railway, designed for 350 km/h with a five-year construction period.",
+  "body_zh": "黔江至吉首铁路开工\n人民网重庆12月31日电（胡虹、刘敏）重庆市交通运输委消息，12月31日上午，重庆市、湖南省、国铁集团共同举行黔江至吉首高铁开工活动，黔江至吉首高铁（下称黔吉高铁）迈入施工建设阶段。黔吉高铁开工，是交通强国战略在武陵山区的又一次落子，为重庆“米”字型高铁网补上东南向最要紧的一笔，也为成渝地区双城经济圈通往粤港澳大湾区架起一条新的快速通道。\n黔吉高铁是国家综合立体交通网成渝双城经济圈至粤港澳大湾区主轴和国家“八纵八横”高铁主通道厦渝通道的重要组成部分。黔吉高铁设计时速350公里，全线约220公里，线路自渝厦高铁黔江站引出，途经重庆市黔江区、酉阳县、秀山县，进入湖南省湘西州花垣县、保靖县、吉首市，最终接入既有张吉怀铁路吉首东站。全线设黔江站（既有）、酉阳西站、秀山北站、花垣站、吉首东站（既有）5座车站，其中重庆境内约149公里，计划工期五年。\n黔吉高铁在黔江站与渝厦高铁重庆至黔江段相接，在吉首站与规划吉益（阳）铁路相连，通过长（沙）益（阳）常（德）高铁抵长沙后，向东经沪昆高铁可达南昌、杭州、上海等地，连接长株潭、长三角城市群；向南经怀（化）邵（阳）衡（阳）、邵永（州）、广清永高铁可达广州、深圳、珠海等地，连接粤港澳大湾区；通过在建的长沙至赣州高铁、既有赣龙铁路、龙厦铁路可通厦门、福州、汕头等地，衔接海西经济区。\n项目建成后，重庆至长沙铁路运行时间有望缩短至4小时以内，进一步畅通西南与东南、华南地区的经济联动通道，有效激活武陵山区生态、文旅、特色产业资源，助力沿线区县持续巩固脱贫攻坚成果、全面推进乡村振兴，提质“2小时重庆”交通圈建设，全力支撑“六区一高地”建设。",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "economy",
+  "keywords": [
+    "交通强国",
+    "高铁建设",
+    "成渝地区双城经济圈"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-CQ",
+      "name_zh": "重庆",
+      "name_en": "Chongqing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HN",
+      "name_zh": "湖南",
+      "name_en": "Hunan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "交通强国",
+      "name_en": "Transportation Powerhouse Strategy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高铁建设",
+      "name_en": "High-Speed Rail Construction"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "成渝地区双城经济圈",
+      "name_en": "Chengdu-Chongqing Economic Circle"
+    }
+  ],
+  "tags_zh": [
+    "重庆",
+    "湖南",
+    "交通强国",
+    "高铁建设",
+    "成渝地区双城经济圈"
+  ],
+  "tags_en": [
+    "Chongqing",
+    "Hunan",
+    "Transportation Powerhouse Strategy",
+    "High-Speed Rail Construction",
+    "Chengdu-Chongqing Economic Circle"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-CQ",
+      "CN-HN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261231-peoples_cq-7bda02",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

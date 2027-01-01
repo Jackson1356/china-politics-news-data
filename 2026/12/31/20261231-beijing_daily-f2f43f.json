@@ -1,0 +1,88 @@
+{
+  "id": "20261231-beijing_daily-f2f43f",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/31/12088260.shtml",
+  "title_zh": "外交部：中俄在航天领域保持密切合作",
+  "title_en": "Foreign Ministry: China and Russia Maintain Close Cooperation in Space",
+  "summary_zh": "12月31日，外交部发言人毛宁在例行记者会上表示，中俄两国在航天领域保持密切合作，并愿在平等互利基础上同各国开展航天合作。",
+  "summary_en": "On December 31, Foreign Ministry spokesperson Mao Ning said at a regular press briefing that China and Russia maintain close space cooperation and that China is willing to cooperate with all countries on an equal and mutually beneficial basis.",
+  "body_zh": "12月31日，外交部发言人毛宁主持例行记者会。\n俄通塔斯社记者提问，俄罗斯和中国最近在航天领域开展了积极合作，请问从国家和民间外交的角度来看，中俄在这个领域的联合项目前景如何？两国的这些努力能否有助于维护和平与安全、推进在2027年及可预见的未来在外空国际多边合作？\n毛宁表示，中俄两国在航天领域保持着密切的合作，为国际航天事业作出积极贡献。探索浩瀚宇宙是人类共同的事业和梦想，中方愿在平等互利、和平利用、包容发展的基础上，同包括俄罗斯在内的各国开展航天合作。\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "foreign",
+  "keywords": [
+    "中俄合作",
+    "航天合作",
+    "和平利用外空"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中俄合作",
+      "name_en": "China-Russia Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "航天合作",
+      "name_en": "Space Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "和平利用外空",
+      "name_en": "Peaceful Use of Outer Space"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "中俄合作",
+    "航天合作",
+    "和平利用外空"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "China-Russia Cooperation",
+    "Space Cooperation",
+    "Peaceful Use of Outer Space"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "毛宁"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261231-beijing_daily-f2f43f",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

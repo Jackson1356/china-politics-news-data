@@ -1,0 +1,96 @@
+{
+  "id": "20261214-gov_shi_zui_shan-7e7378",
+  "source": "gov_shi_zui_shan",
+  "source_name_zh": "石嘴山市政府网",
+  "source_name_en": "石嘴山 Government Portal",
+  "source_media_id": "gov-cn-prefecture-shi_zui_shan",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-NX",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shizuishan.gov.cn/xwzx/zwxx/szfxx/202612/t20261214_5434527.html",
+  "title_zh": "石嘴山市委理论学习中心组召开学习会 深入学习贯彻习近平文化思想",
+  "title_en": "Shizuishan Municipal Party Committee Holds Study Session on Xi Jinping Thought on Culture",
+  "summary_zh": "12月10日，石嘴山市委理论学习中心组召开学习会，市委书记杨青龙主持并讲话，传达学习《习近平文化文选》等，部署宣传思想文化工作。",
+  "summary_en": "On Dec 10, Shizuishan Municipal Party Committee held a study session chaired by Party Secretary Yang Qinglong, studying Xi Jinping's writings on culture and deploying ideological and cultural work.",
+  "body_zh": "深入学习贯彻习近平文化思想\n推动宣传思想文化工作高质量发展\n12月10日，市委理论学习中心组召开学习会，传达学习《习近平文化文选》第一卷、第二卷，《中国共产党思想政治工作条例》等，深入学习贯彻习近平文化思想，推动宣传思想文化工作守正创新，为加快转型发展高质量发展提供坚强思想保证和强大精神力量。市委书记杨青龙主持会议并讲话。\n会议指出，习近平文化思想是坚持“两个结合”、推进马克思主义文化理论创新的重大成果，是习近平新时代中国特色社会主义思想的文化篇，为做好新时代宣传思想文化工作提供了科学行动指南。要坚持读原著、学原文、悟原理，把学习成效转化为推动文化建设的实际行动，做到学思用贯通、知信行统一。深刻把握地域文化对改革发展的深层影响，大力弘扬“五湖四海、自强不息”的城市品格，以文化人、以文聚力，持续增强党的政治领导力、思想引领力、群众组织力、社会号召力。\n会议要求，要筑牢思想政治根基。坚持马克思主义在意识形态领域的指导地位，坚持用习近平新时代中国特色社会主义思想凝心铸魂。把思想政治工作做到群众心坎上，让群众在共建共治共享中感受到党的关怀和社会的温暖。要守好意识形态阵地。大力开展对象化、分众化宣讲，切实把鲜活的思想讲鲜活，把彻底的理论讲彻底，让群众听得进、记得住、能内化。做大做强正面宣传，稳定社会预期、增强发展信心。增强政治敏锐性，敢于斗争、善于斗争，及时发现和纠正苗头性倾向性问题，坚决守住意识形态安全底线。要繁荣发展文化事业。坚持以人民为中心，创作一批精品力作。把精神文明建设与解决群众实际问题紧密结合起来，让文明之光照亮精神家园，滋养美好生活。推动文旅体健商融合发展，丰富消费场景，增强扩大内需实效，把文化资源优势转化为发展优势，为全市经济社会高质量发展注入新动能。",
+  "image_url": null,
+  "published_at": "2026-12-14T12:00:00+00:00",
+  "event_date": "2026-12-10",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "party",
+  "keywords": [
+    "习近平文化思想",
+    "宣传思想文化工作",
+    "文旅融合"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-NX-SZ",
+      "name_zh": "石嘴山",
+      "name_en": "Shizuishan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "习近平文化思想",
+      "name_en": "Xi Jinping Thought on Culture"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "宣传思想文化工作",
+      "name_en": "Ideological and Cultural Work"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文旅融合",
+      "name_en": "Cultural-Tourism Integration"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "石嘴山",
+    "习近平文化思想",
+    "宣传思想文化工作",
+    "文旅融合",
+    "习近平"
+  ],
+  "tags_en": [
+    "Shizuishan",
+    "Xi Jinping Thought on Culture",
+    "Ideological and Cultural Work",
+    "Cultural-Tourism Integration"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "杨青龙"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-NX-SZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261214-gov_shi_zui_shan-7e7378",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

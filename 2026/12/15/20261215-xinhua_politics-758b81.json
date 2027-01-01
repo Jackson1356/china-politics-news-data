@@ -1,0 +1,118 @@
+{
+  "id": "20261215-xinhua_politics-758b81",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261215/3b6b7586a72d484dadec63fdecb54e68/c.html",
+  "title_zh": "我国\"深海勇士\"号载人潜水器完成1000次下潜",
+  "title_en": "China's \"Deep Sea Warrior\" Manned Submersible Completes 1,000 Dives",
+  "summary_zh": "12月14日，中国科学院深海科学与工程研究所在浙江宁波发布，\"深海勇士\"号载人潜水器自2017年进入海试以来，累计下潜1000次，为108家单位的458名科研人员提供支持。",
+  "summary_en": "On Dec 14 in Ningbo, the Chinese Academy of Sciences' Institute of Deep-sea Science and Engineering said the \"Deep Sea Warrior\" submersible has completed 1,000 dives since 2017, serving 458 researchers from 108 institutions.",
+  "body_zh": "记者12月14日从中国科学院深海科学与工程研究所获悉，自2017年入海试验以来，我国“深海勇士”号载人潜水器已累计下潜1000次，共有108家单位的458名科研人员搭乘其开展深海原位观测与海底作业。\n“深海勇士”号载人潜水器。\n“深海勇士”号载人潜水器是我国第二台大深度载人潜水器，作业能力达到4500米级，于2017年完成海试并正式交付，落户中国科学院深海科学与工程研究所。其载人舱、固体浮力材料、锂电池、推进器等十大关键部件全部实现自主研制。交付后，它向全国开放共享，海试中最大下潜深度4534米，承担了深海科考、深海考古等重要任务。\n12月14日，中国科学院重大科技基础设施“载人潜水器与海上作业母船”用户委员会2026年度会议在浙江宁波召开。会上，中国科学院深海科学与工程研究所发布了“深海勇士”号载人潜水器、“奋斗者”号载人潜水器及“探索”系列支持母船2026年度运行应用进展。\n发布信息显示，2026年“深海勇士”号载人潜水器已完成113个潜次，平均下潜深度2266.6米。截至12月14日，“深海勇士”号载人潜水器累计下潜1000次。此外，“奋斗者”号载人潜水器自2020年海试以来已累计下潜575次，累计服务国内外75家单位、264名科研人员。（记者赵颖全、陈凯姿）",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-14",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "industry",
+  "keywords": [
+    "深海科考",
+    "载人潜水器",
+    "科技创新"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "CAS",
+      "name_zh": "中国科学院",
+      "name_en": "Chinese Academy of Sciences"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中国科学院深海科学与工程研究所",
+      "name_en": "Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences"
+    },
+    {
+      "kind": "location",
+      "id": "CN-ZJ",
+      "name_zh": "浙江",
+      "name_en": ""
+    },
+    {
+      "kind": "location",
+      "id": "CN-ZJ-NB",
+      "name_zh": "宁波",
+      "name_en": ""
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "深海科考",
+      "name_en": "Deep-sea Scientific Research"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "载人潜水器",
+      "name_en": "Manned Submersible"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技创新",
+      "name_en": "Scientific and Technological Innovation"
+    }
+  ],
+  "tags_zh": [
+    "中国科学院",
+    "中国科学院深海科学与工程研究所",
+    "浙江",
+    "宁波",
+    "深海科考",
+    "载人潜水器",
+    "科技创新"
+  ],
+  "tags_en": [
+    "Chinese Academy of Sciences",
+    "Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences",
+    "Deep-sea Scientific Research",
+    "Manned Submersible",
+    "Scientific and Technological Innovation"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "江宁波"
+      }
+    ],
+    "institutions": [
+      "CAS"
+    ],
+    "locations": [
+      "CN-ZJ",
+      "CN-ZJ-NB"
+    ],
+    "companies": [
+      {
+        "name_zh": "中国科学院深海科学与工程研究所",
+        "name_en": "Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261215-xinhua_politics-758b81",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

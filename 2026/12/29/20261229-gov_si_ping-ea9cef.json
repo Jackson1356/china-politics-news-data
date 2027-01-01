@@ -1,0 +1,116 @@
+{
+  "id": "20261229-gov_si_ping-ea9cef",
+  "source": "gov_si_ping",
+  "source_name_zh": "四平市政府网",
+  "source_name_en": "四平 Government Portal",
+  "source_media_id": "gov-cn-prefecture-si_ping",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.siping.gov.cn/szf/sz/wdgz/202612/t20261229_784228.html",
+  "title_zh": "四平市代市长赵光辉主持供热提质增效专题推进会议并调研市区供热保障",
+  "title_en": "Siping Acting Mayor Zhao Guanghui Chairs Meeting on Heating Quality and Efficiency, Inspects Urban Heating Supply",
+  "summary_zh": "12月28日，四平市委副书记、代市长赵光辉主持召开供热提质增效专题推进会议，并赴热源厂和供热指挥中心调研，部署保障群众温暖过冬。",
+  "summary_en": "On December 28, Siping Acting Mayor Zhao Guanghui chaired a meeting on improving heating quality and efficiency and inspected a heating plant and the city's heating command center to ensure residents stay warm through winter.",
+  "body_zh": "2026-12-29\n12月28日，市委副书记、代市长赵光辉主持召开供热提质增效专题推进会议，并调研市区供热保障工作，对下一阶段供热工作进行再动员、再部署、再压实。他强调，要深入贯彻习近平总书记关于民生工作的重要指示批示精神，不折不扣落实省委副书记、省长胡玉亭来平督导供热工作部署要求，锚定主城区室温22℃目标，巩固拓展供热提质增效成果，用心用情守护群众温暖过冬。\n会上，市直相关部门、四平热力公司和铁东区、铁西区分别汇报供热提质增效情况。\n会前，赵光辉来到四平热力热源厂和市住建局供热指挥中心，实地察看热源运行、管网调度和智慧供热平台运行情况，详细了解供热能力和室温动态监测等情况。\n窦明珠、郭志强参加活动。",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-28",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "welfare",
+  "keywords": [
+    "供热保障",
+    "民生工作",
+    "温暖过冬"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "赵光辉",
+      "name_en": "Zhao Guanghui"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL-SP",
+      "name_zh": "四平",
+      "name_en": "Siping"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "供热保障",
+      "name_en": "Heating Supply"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民生工作",
+      "name_en": "People's Livelihood"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "温暖过冬",
+      "name_en": "Winter Heating for Residents"
+    },
+    {
+      "kind": "person",
+      "id": "hu-yuting",
+      "name_zh": "胡玉亭",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "赵光辉",
+    "四平",
+    "供热保障",
+    "民生工作",
+    "温暖过冬",
+    "胡玉亭"
+  ],
+  "tags_en": [
+    "Zhao Guanghui",
+    "Siping",
+    "Heating Supply",
+    "People's Livelihood",
+    "Winter Heating for Residents"
+  ],
+  "entities": {
+    "politicians": [
+      "hu-yuting",
+      {
+        "id": null,
+        "name_zh": "赵光辉"
+      },
+      {
+        "id": null,
+        "name_zh": "郭志强"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JL-SP"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261229-gov_si_ping-ea9cef",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_si_ping",
+      "source_tier": 4,
+      "url": "http://www.siping.gov.cn/zw/spdt/202612/t20261229_784226.html",
+      "title_zh": "四平市人民政府",
+      "published_at": "2026-12-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

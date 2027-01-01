@@ -1,0 +1,121 @@
+{
+  "id": "20261201-xinhua_ha-7728e5",
+  "source": "xinhua_ha",
+  "source_name_zh": "新华网 河南",
+  "source_name_en": "Xinhua Henan",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://ha.news.cn/20261201/7a76081ff9764213a9d399a5be08501f/c.html",
+  "title_zh": "王陆进主持召开省政府常务会议 研究生态、教育、安全发展等工作",
+  "title_en": "Wang Lujin Chairs Provincial Government Executive Meeting on Ecology, Education and Safety",
+  "summary_zh": "11月30日，河南省委副书记、代省长王陆进主持召开省政府常务会议，审议生态、教育、安全等领域“十五五”规划。",
+  "summary_en": "Acting Governor Wang Lujin chaired Henan's provincial government executive meeting on Nov 30, reviewing 15th Five-Year Plans on ecology, education and emergency response.",
+  "body_zh": "11月30日，省委副书记、代省长王陆进主持召开省政府常务会议，传达学习习近平总书记重要讲话精神，审议省“十五五”有关规划。\n会议集体学习习近平总书记关于生态文明建设、大运河生态环境保护和文化保护传承利用的重要讲话精神，审议《美丽河南建设“十五五”规划》《河南省水安全保障“十五五”规划》，强调要牢固树立和践行绿水青山就是金山银山理念，坚持生态优先、绿色发展，协同推进降碳、减污、扩绿、增长，持续调整优化产业、能源、交通运输结构，深入打好蓝天、碧水、净土保卫战，不断擦亮绿色发展底色，扎实推进美丽河南建设，以高水平保护促进高质量发展。\n会议审议《河南省“十五五”教育发展规划》，强调要全面贯彻党的教育方针，聚焦科教强省建设，加强教育资源前瞻性布局、教育体系结构性优化，全面推进基础教育公平优质发展，统筹职业教育、高等教育、继续教育协同创新，一体推进教育科技人才发展，促进创新链产业链资金链人才链深度融合，推动科技成果高效转化应用，为现代化河南建设提供坚实支撑。\n会议审议《河南省“十五五”现代化应急体系建设规划》《河南省气象发展“十五五”规划》，强调要深入贯彻总体国家安全观，加强安全体系和能力建设，强化法治支撑、科技赋能，聚焦洪涝、干旱、极端强对流天气等重点灾害类型，补齐基层应急能力短板，一体提升减灾预防、抗灾设防、救灾保障能力，提高应急管理的科学化、专业化、智能化、精细化水平，坚决维护人民群众生命财产安全和社会大局稳定。\n会议还研究了其他事项。（全媒体记者 归欣）",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "welfare",
+  "keywords": [
+    "生态文明建设",
+    "十五五规划",
+    "教育发展",
+    "应急体系建设"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-lujin",
+      "name_zh": "王陆进",
+      "name_en": "Wang Lujin"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HA",
+      "name_zh": "河南",
+      "name_en": "Henan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "生态文明建设",
+      "name_en": "Ecological Conservation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "十五五规划",
+      "name_en": "15th Five-Year Plan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "教育发展",
+      "name_en": "Education Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "应急体系建设",
+      "name_en": "Emergency Response System"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "陆进",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "王陆进",
+    "河南",
+    "生态文明建设",
+    "十五五规划",
+    "教育发展",
+    "应急体系建设",
+    "陆进"
+  ],
+  "tags_en": [
+    "Wang Lujin",
+    "Henan",
+    "Ecological Conservation",
+    "15th Five-Year Plan",
+    "Education Development",
+    "Emergency Response System"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-lujin",
+      {
+        "id": null,
+        "name_zh": "陆进"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261201-xinhua_ha-7728e5",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_ha",
+      "source_tier": 3,
+      "url": "http://ha.people.com.cn/n2/2026/1201/c351638-41765679.html",
+      "title_zh": "研究生态、教育、安全发展等工作",
+      "published_at": "2026-12-01T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

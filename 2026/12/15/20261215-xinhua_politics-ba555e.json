@@ -1,0 +1,111 @@
+{
+  "id": "20261215-xinhua_politics-ba555e",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261215/871c2b57374b4e69be5e176399a78e73/c.html",
+  "title_zh": "《认证认可检验检测优质高效发展“十五五”规划》发布",
+  "title_en": "China Releases 15th Five-Year Plan for High-Quality Development of Certification, Accreditation, Inspection and Testing",
+  "summary_zh": "12月15日，国家市场监管总局发布认证认可检验检测“十五五”规划，提出面向集成电路、新能源等新兴产业开发检测认证制度，新建国家质检中心不少于30家。",
+  "summary_en": "On Dec 15, China's market regulator released a 15th Five-Year Plan for certification, accreditation and testing, pledging at least 30 new national quality inspection centers for emerging industries.",
+  "body_zh": "新华社北京12月15日电（记者张钟仁、王悦阳）《认证认可检验检测优质高效发展“十五五”规划》15日对外发布。国家市场监督管理总局表示，这一规划旨在提升我国认证认可检验检测专业化水平和服务能力。\n认证认可检验检测是国家质量基础设施和生产性服务业的重要组成部分，是守护产品质量安全的重要工具。\n市场监管总局认可检测司司长况旭介绍，围绕“服务支撑”这一定位，规划提出面向集成电路、新能源、生物医药、低空经济等战略性新兴产业，开发适配的检测方法和认证制度；新建国家质检中心不少于30家、检验检测公共服务平台不少于300个，“十五五”时期面向战略性新兴产业的国家质检中心占比提高到40%以上，攻克一批关键技术和共性难题。\n“‘十五五’时期，我们将按照规划部署，既抓能力建设，把检验检测公共服务平台建到产业急需的地方；也抓结果采信，让证书报告在监管、采购、招投标中真正管用。同时加强部门协同和地方联动，及时解决落实中的具体问题，使认证认可检验检测真正成为高质量发展的基础支撑。”况旭说。\n在支撑机构提升专业化能力方面，中国合格评定国家认可中心主任陈建良表示，将持续加大认可制度供给，引导认证检验检测机构找准专业化发展方向。比如，将围绕国家重大科技项目和关键核心技术攻关，加强认可在科研实验室、实验动物机构、生物安全实验室、生物样品库等领域能力评价中的应用，加快智能机器人、集成电路、航空航天、生物医药等领域认可技术创新和制度研发。\n认证认可检验检测具有鲜明国际化属性。市场监管总局认证监管司司长周智高表示，“十五五”时期，市场监管总局将积极推动深化认证认可检验检测国际合作互认，支持地方和企业更多参与合格评定国际规则标准制定，鼓励从业机构拓展国际化业务，扩大合作互认“朋友圈”，帮助地方和出口企业“解难题”，培育更多“中国认证”服务品牌。",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-15",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "industry",
+  "keywords": [
+    "认证认可",
+    "检验检测",
+    "质量基础设施",
+    "战略性新兴产业"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "SAMR",
+      "name_zh": "国家市场监督管理总局",
+      "name_en": "State Administration for Market Regulation"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "认证认可",
+      "name_en": "Certification and Accreditation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "检验检测",
+      "name_en": "Inspection and Testing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "质量基础设施",
+      "name_en": "Quality Infrastructure"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略性新兴产业",
+      "name_en": "Strategic Emerging Industries"
+    }
+  ],
+  "tags_zh": [
+    "国家市场监督管理总局",
+    "北京",
+    "认证认可",
+    "检验检测",
+    "质量基础设施",
+    "战略性新兴产业"
+  ],
+  "tags_en": [
+    "State Administration for Market Regulation",
+    "Beijing",
+    "Certification and Accreditation",
+    "Inspection and Testing",
+    "Quality Infrastructure",
+    "Strategic Emerging Industries"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "陈建良"
+      },
+      {
+        "id": null,
+        "name_zh": "周智高"
+      }
+    ],
+    "institutions": [
+      "SAMR"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261215-xinhua_politics-ba555e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "20261209-local_ji_nan_ri_bao_cn_sd-85db72",
+  "source": "local_ji_nan_ri_bao_cn_sd",
+  "source_name_zh": "济南日报",
+  "source_name_en": "济南日报",
+  "source_media_id": "cac-cn-sd-0a2a8429e2",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-SD",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://news.e23.cn/jnnews/2026-12-09/2026C0900021.html",
+  "title_zh": "刘强调研集中供热工作时强调：抓实抓细供热保障工作 确保群众安心温暖过冬",
+  "title_en": "Liu Qiang Inspects Central Heating Work, Urges Solid Guarantees So Residents Stay Warm Through Winter",
+  "summary_zh": "12月8日，济南市委书记刘强到济南热力集团调度中心调研集中供热工作，要求抓实供热保障、守牢安全底线，确保群众温暖过冬。",
+  "summary_en": "On Dec 8, Jinan Party Secretary Liu Qiang inspected the Jinan Heating Group's dispatch center, urging solid heating guarantees, safety safeguards and rapid response so residents stay warm through winter.",
+  "body_zh": "本报12月8日讯(记者 王端鹏 邢晓然)今天，市委书记刘强调研集中供热工作时强调，要深入学习贯彻党的二十届五中全会精神，全面落实习近平总书记关于保障和改善民生的重要论述，时刻把群众冷暖放在心上，按照省委、省人民政府部署，抓实抓细供热保障工作，用心用情守护广大群众温暖过冬。\n济南热力集团调度中心依托ERP智慧平台，统筹热源、管网、换热站等各类供热资源，实现供热全过程可视化、智能化、均衡化智慧调度。刘强察看调度中心安全运行情况，了解智能化技术在供热领域的应用推广情况，强调要用好智慧供热平台，加强系统运行监测，强化热源统筹调度，确保热源稳定、管网安全、末端达标。\n刘强指出，冬季供热事关千家万户冷暖，是必须抓实抓细抓好的民生实事。各级各有关部门和供热企业要时刻把群众冷暖放在心上，坚决扛起责任，守牢安全底线，高质量做好供热保障工作。要树牢底线思维，科学预判极端寒潮、用热高峰，完善应急热源调度方案，健全快速响应机制，保障供热稳定舒适。要强化服务意识，畅通服务热线，对群众供热咨询、报修等诉求快速响应、闭环处置，以扎实的供热保障、暖心的服务举措，确保广大群众安心温暖过冬。\n市委常委、副市长任庆虎参加活动。\n新闻排行\n进入新闻中心",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "welfare",
+  "keywords": [
+    "集中供热",
+    "民生保障",
+    "安全生产"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "liu-qiang-jinan",
+      "name_zh": "刘强",
+      "name_en": "Liu Qiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-JN",
+      "name_zh": "济南",
+      "name_en": "Jinan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "集中供热",
+      "name_en": "Central Heating"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民生保障",
+      "name_en": "Livelihood Security"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "安全生产",
+      "name_en": "Work Safety"
+    }
+  ],
+  "tags_zh": [
+    "刘强",
+    "济南",
+    "集中供热",
+    "民生保障",
+    "安全生产"
+  ],
+  "tags_en": [
+    "Liu Qiang",
+    "Jinan",
+    "Central Heating",
+    "Livelihood Security",
+    "Work Safety"
+  ],
+  "entities": {
+    "politicians": [
+      "liu-qiang-jinan",
+      "liu-qiang-shandong",
+      {
+        "id": null,
+        "name_zh": "任庆虎"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-JN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261209-local_ji_nan_ri_bao_cn_sd-85db72",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_ji_nan",
+      "source_tier": 4,
+      "url": "https://www.jinan.gov.cn/col/col52/art/2026/art_22cea9baf46547eaa79e73e80afe533b.html",
+      "title_zh": "刘强调研集中供热工作时强调 抓实抓细供热保障工作 确保群众安心温暖过冬",
+      "published_at": "2026-12-09T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

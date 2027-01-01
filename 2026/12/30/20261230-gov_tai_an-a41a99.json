@@ -1,0 +1,104 @@
+{
+  "id": "20261230-gov_tai_an-a41a99",
+  "source": "gov_tai_an",
+  "source_name_zh": "泰安市政府网",
+  "source_name_en": "泰安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-tai_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-SD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.taian.gov.cn/art/2026/12/30/art_46736_10376806.html",
+  "title_zh": "李国强主持召开泰安市人民政府常务会议",
+  "title_en": "Li Guoqiang Chairs Tai'an Municipal Government Executive Meeting",
+  "summary_zh": "12月29日，泰安市市长李国强主持召开市政府常务会议，学习中央政治局会议精神，研究支持先进制造业高质量发展等工作。",
+  "summary_en": "On Dec 29, Tai'an Mayor Li Guoqiang chaired a municipal government executive meeting to study central leadership speeches and advance high-quality development of advanced manufacturing.",
+  "body_zh": "李国强主持召开市人民政府常务会议\n发布日期：2026-12-30 10:57\n浏览次数：\n12月29日，市委副书记、市长李国强主持召开市人民政府常务会议，集体学习习近平总书记在中共中央政治局民主生活会上的重要讲话精神、在12月22日中共中央政治局会议上的重要讲话精神，研究支持先进制造业高质量发展等工作。\n会议强调，要深入学习领会习近平总书记在中共中央政治局民主生活会上的重要讲话精神，永葆对党忠诚的政治本色，坚定拥护“两个确立”、坚决做到“两个维护”。要持之以恒推进全面从严治党，切实筑牢拒腐防变思想防线。\n会议指出，要深学细悟习近平总书记在12月22日中共中央政治局会议上的重要讲话，加强对地质灾害、极端天气的监测预警，统筹做好重点行业领域隐患排查整治，切实以“时时放心不下”的责任感抓好防风险、保安全、护稳定各项工作。\n会议指出，全省先进制造业大会明确了发展先进制造业的主攻方向和重点任务，要紧密结合泰安实际，纵深推进新型工业化“头号工程”，进一步完善产业链配套，推动先进制造业与现代服务业深度融合。要大力发展绿色制造，严格落实碳排放双控要求，努力实现经济、生态、社会效益共赢发展。\n会议还研究了新兴产业发展等工作。\n打印",
+  "image_url": null,
+  "published_at": "2026-12-30T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "economy",
+  "keywords": [
+    "先进制造业",
+    "新型工业化",
+    "安全生产"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "李国强",
+      "name_en": "Li Guoqiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-TA",
+      "name_zh": "泰安",
+      "name_en": "Tai'an"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "先进制造业",
+      "name_en": "Advanced Manufacturing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新型工业化",
+      "name_en": "New-Type Industrialization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "安全生产",
+      "name_en": "Workplace Safety"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "李国强",
+    "泰安",
+    "先进制造业",
+    "新型工业化",
+    "安全生产",
+    "习近平"
+  ],
+  "tags_en": [
+    "Li Guoqiang",
+    "Tai'an",
+    "Advanced Manufacturing",
+    "New-Type Industrialization",
+    "Workplace Safety"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "李国强"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-TA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261230-gov_tai_an-a41a99",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

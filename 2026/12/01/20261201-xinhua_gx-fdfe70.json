@@ -1,0 +1,92 @@
+{
+  "id": "20261201-xinhua_gx-fdfe70",
+  "source": "xinhua_gx",
+  "source_name_zh": "新华网 广西",
+  "source_name_en": "Xinhua Guangxi",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://gx.news.cn/20261201/78caa39742074fcbb3fcb211341f14c9/c.html",
+  "title_zh": "中国共产党广西壮族自治区第十三届纪律检查委员会第一次全体会议公报",
+  "title_en": "Communique of the First Plenary Session of the 13th Guangxi Zhuang Autonomous Region Commission for Discipline Inspection of the CPC",
+  "summary_zh": "2026年11月30日，中共广西壮族自治区第十三届纪律检查委员会第一次全体会议在南宁举行，张冬云主持会议，全会选举产生自治区纪委书记、副书记和常务委员会委员。",
+  "summary_en": "On Nov 30, 2026, the 13th Guangxi Regional Discipline Inspection Commission held its first plenary session in Nanning, chaired by Zhang Dongyun, electing its secretary, deputy secretaries and standing committee members.",
+  "body_zh": "（2026年11月30日中国共产党广西壮族自治区第十三届纪律检查委员会第一次全体会议通过）\n中国共产党广西壮族自治区第十三次代表大会选举产生的中国共产党广西壮族自治区第十三届纪律检查委员会，于2026年11月30日在南宁举行第一次全体会议。张冬云同志主持会议。\n自治区纪律检查委员会委员应到54人，实到54人。全会选举了自治区纪律检查委员会书记、副书记和常务委员会委员，并报中国共产党广西壮族自治区第十三届委员会第一次全体会议批准。\n与会同志列席了中国共产党广西壮族自治区第十三届委员会第一次全体会议。",
+  "image_url": null,
+  "published_at": "2026-12-01T12:00:00+00:00",
+  "event_date": "2026-11-30",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "personnel",
+  "keywords": [
+    "纪委换届",
+    "党内选举",
+    "纪律检查"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-GX",
+      "name_zh": "广西",
+      "name_en": "Guangxi"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GX-NN",
+      "name_zh": "南宁",
+      "name_en": "Nanning"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪委换届",
+      "name_en": "Discipline Commission Re-election"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党内选举",
+      "name_en": "Intra-Party Elections"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "纪律检查",
+      "name_en": "Discipline Inspection"
+    }
+  ],
+  "tags_zh": [
+    "广西",
+    "南宁",
+    "纪委换届",
+    "党内选举",
+    "纪律检查"
+  ],
+  "tags_en": [
+    "Guangxi",
+    "Nanning",
+    "Discipline Commission Re-election",
+    "Intra-Party Elections",
+    "Discipline Inspection"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-GX",
+      "CN-GX-NN"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261201-xinhua_gx-fdfe70",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "20261231-gov_cn_yaowen-961798",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://tv.cctv.com/2026/12/31/VIDEHDLEnrGGDyA9N2GpKagE261231.shtml",
+  "title_zh": "习近平签署第九十二号至第九十六号主席令，公布金融法等多部法律并任命自然资源部部长",
+  "title_en": "Xi Jinping Signs Presidential Orders Promulgating Financial Laws and Appointing Natural Resources Minister",
+  "summary_zh": "12月31日，国家主席习近平签署第九十二号至第九十六号主席令，公布金融法、银行业监督管理法等法律，并任命巴特尔为自然资源部部长。",
+  "summary_en": "On Dec 31, President Xi Jinping signed Presidential Orders No. 92-96 promulgating the Financial Law and other legislation, and appointing Bater as Minister of Natural Resources.",
+  "body_zh": "主要内容\n央视网消息（新闻联播）：国家主席习近平12月31日签署第九十二号、第九十三号、第九十四号、第九十五号、第九十六号主席令。\n第九十二号主席令说，《中华人民共和国金融法》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年4月1日起施行。\n第九十三号主席令说，《中华人民共和国银行业监督管理法》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日修订通过，现予公布，自2027年4月1日起施行。\n第九十四号主席令说，《全国人民代表大会常务委员会关于修改〈中华人民共和国中国人民银行法〉的决定》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年4月1日起施行。\n第九十五号主席令说，《中华人民共和国国家消防救援人员法》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年1月1日起施行。\n第九十六号主席令说，根据中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日的决定：任命巴特尔为自然资源部部长。",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "party",
+  "keywords": [
+    "立法",
+    "金融法治",
+    "金融监管",
+    "人事任命"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "全国人民代表大会常务委员会",
+      "name_en": "NPC Standing Committee"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "立法",
+      "name_en": "Legislation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "金融法治",
+      "name_en": "Financial Rule of Law"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "金融监管",
+      "name_en": "Financial Regulation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事任命",
+      "name_en": "Personnel Appointment"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "全国人民代表大会常务委员会",
+    "立法",
+    "金融法治",
+    "金融监管",
+    "人事任命"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "NPC Standing Committee",
+    "Legislation",
+    "Financial Rule of Law",
+    "Financial Regulation",
+    "Personnel Appointment"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": [
+      {
+        "name_zh": "全国人民代表大会常务委员会",
+        "name_en": "NPC Standing Committee"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261231-gov_cn_yaowen-961798",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

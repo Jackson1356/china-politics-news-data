@@ -1,0 +1,96 @@
+{
+  "id": "20261215-local_zhong_guo_ji_lin_wang_cn_jl-c4104c",
+  "source": "local_zhong_guo_ji_lin_wang_cn_jl",
+  "source_name_zh": "中国吉林网",
+  "source_name_en": "中国吉林网",
+  "source_media_id": "cac-cn-jl-6505f31674",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-JL",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.cnjiwang.com/gj/202612/4108000.html",
+  "title_zh": "国防部：日本右翼势力不择手段狂热推进“新型军国主义”",
+  "title_en": "Defense Ministry: Japanese Right-Wing Forces Frantically Push 'New Militarism' by Any Means",
+  "summary_zh": "12月15日下午，国防部新闻发言人蒋斌就近期涉军问题表态，批评日本现政权加快修订“安保三文件”、大幅提升防卫开支，指其右翼势力狂热推进“新型军国主义”。",
+  "summary_en": "On the afternoon of December 15, Chinese Defense Ministry spokesperson Jiang Bin criticized Japan's current government for accelerating the revision of its three security documents and sharply raising defense spending, saying right-wing forces are frantically pushing a 'new militarism'.",
+  "body_zh": "12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。\n蒋斌：近段时间以来，日本现政权加快修订“安保三文件”，推动大幅提升防卫开支，在多个方向部署远程进攻型武器，公然撕下和平假面，掏空“专守防卫”原则，对亚洲邻国安全利益和地区和平稳定构成严重威胁。高市政府诱导日本民众被动接受增加巨额防卫预算的现实，进一步把日本经济社会绑上扩军备武战车，愈发暴露日本右翼势力不择手段推进“新型军国主义”的狂热。这种不顾经济民生、远超财政负荷的政治豪赌，到底藏着什么样的狼子野心？到底想把日本的未来与地区和平安全引向何方？日方若一意孤行，只会招致全世界爱好和平的人们坚决反对，必将再次遭到正义的审判和历史的清算。\n初审：  赵新\n复审：  张彦梅\n终审：  朱宝明\n吉网新闻热线：0431-82902222",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-15",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "foreign",
+  "keywords": [
+    "新型军国主义",
+    "日本安保政策",
+    "地区和平稳定"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MOD",
+      "name_zh": "国防部",
+      "name_en": "Ministry of National Defense"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新型军国主义",
+      "name_en": "New Militarism"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "日本安保政策",
+      "name_en": "Japan's Security Policy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "地区和平稳定",
+      "name_en": "Regional Peace and Stability"
+    }
+  ],
+  "tags_zh": [
+    "国防部",
+    "新型军国主义",
+    "日本安保政策",
+    "地区和平稳定"
+  ],
+  "tags_en": [
+    "Ministry of National Defense",
+    "New Militarism",
+    "Japan's Security Policy",
+    "Regional Peace and Stability"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "方向"
+      }
+    ],
+    "institutions": [
+      "MOD"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 4,
+  "cluster_id": "evt-20261215-local_zhong_guo_ji_lin_wang_cn_jl-c4104c",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "local_si_chuan_zai_xian_cn_sc",
+      "source_tier": 3,
+      "url": "https://www.scol.com.cn/zlts_ss/202612/83375161.html",
+      "title_zh": "视频丨国防部：日本右翼势力不择手段狂热推进“新型军国主义”",
+      "published_at": "2026-12-15T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

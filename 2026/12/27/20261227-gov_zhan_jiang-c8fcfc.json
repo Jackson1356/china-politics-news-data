@@ -1,0 +1,93 @@
+{
+  "id": "20261227-gov_zhan_jiang-c8fcfc",
+  "source": "gov_zhan_jiang",
+  "source_name_zh": "湛江市政府网",
+  "source_name_en": "湛江 Government Portal",
+  "source_media_id": "gov-cn-prefecture-zhan_jiang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.zhanjiang.gov.cn/yaowen/content/post_2262013.html",
+  "title_zh": "湛江市第十三次党代会主席团举行第二次会议",
+  "title_en": "Presidium of 13th Zhanjiang Municipal Party Congress Holds Second Meeting",
+  "summary_zh": "12月26日上午，中国共产党湛江市第十三次代表大会主席团举行第二次会议，余钢主持，通过市委委员、候补委员和市纪委委员预选候选人建议名单及大会选举办法（草案）。",
+  "summary_en": "On the morning of Dec 26, the presidium of the 13th Zhanjiang Municipal Party Congress held its second meeting, chaired by Yu Gang, approving candidate lists for municipal Party committee and discipline commission posts and the draft election method.",
+  "body_zh": "12月26日上午，中国共产党湛江市第十三次代表大会主席团举行第二次会议。会议由余钢同志主持。\n会议听取了关于十三届市委委员、候补委员和十三届市纪委委员候选人预备人选安排的说明，并通过十三届市委委员、候补委员和十三届市纪委委员预选候选人建议名单，决定提交各代表团酝酿。通过了大会选举办法（草案），提交各代表团讨论。布置推选分团预选和大会选举总监票人、监票人有关事项。\n林宇云 湛新",
+  "image_url": null,
+  "published_at": "2026-12-27T12:00:00+00:00",
+  "event_date": "2026-12-26",
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "party",
+  "keywords": [
+    "党代会",
+    "党内选举",
+    "人事安排"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "yu-gang-zhanjiang",
+      "name_zh": "余钢",
+      "name_en": "Yu Gang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GD-ZJ",
+      "name_zh": "湛江",
+      "name_en": "Zhanjiang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会",
+      "name_en": "Party Congress"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党内选举",
+      "name_en": "Intra-party Elections"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事安排",
+      "name_en": "Personnel Arrangements"
+    }
+  ],
+  "tags_zh": [
+    "余钢",
+    "湛江",
+    "党代会",
+    "党内选举",
+    "人事安排"
+  ],
+  "tags_en": [
+    "Yu Gang",
+    "Zhanjiang",
+    "Party Congress",
+    "Intra-party Elections",
+    "Personnel Arrangements"
+  ],
+  "entities": {
+    "politicians": [
+      "yu-gang-zhanjiang"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-ZJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261227-gov_zhan_jiang-c8fcfc",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

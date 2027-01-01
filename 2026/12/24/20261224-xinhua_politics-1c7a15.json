@@ -1,0 +1,91 @@
+{
+  "id": "20261224-xinhua_politics-1c7a15",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://www.news.cn/politics/20261224/e1b7ed9aaea440b4b351326a3c541255/c.html",
+  "title_zh": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务",
+  "title_en": "China to Carry Out Eight Spaceflight Missions Next Year, Including Chang'e-7 and Lanyue-1",
+  "summary_zh": "中国载人航天工程办公室12月24日宣布，我国明年将组织实施神舟二十五号、嫦娥七号、揽月一号等八次飞行任务，并启动2027年度载人航天飞行任务标识征集活动。",
+  "summary_en": "China's Manned Space Agency said on Dec 24 that the country will conduct eight spaceflight missions next year, including Shenzhou-25, Chang'e-7 and Lanyue-1, while launching a call for 2027 mission logos.",
+  "body_zh": "新华社北京12月24日电（李国利、任海根）我国明年将组织实施神舟二十五号载人飞行、神舟二十六号载人飞行、天舟十一号飞行、梦舟一号飞行试验、轻舟一号飞行试验、长征十号运载火箭技术验证飞行试验、嫦娥七号飞行、揽月一号飞行试验等八次任务。中国载人航天工程办公室24日启动2027年度载人航天飞行任务标识征集活动。\n根据任务规划，我国明年将在酒泉卫星发射中心发射神舟二十五号、神舟二十六号载人飞船和轻舟一号货运飞船，其中，飞行乘组均由3名航天员组成，神舟二十五号载人飞船发射后对接于核心舱径向端口，神舟二十六号载人飞船发射后对接于核心舱前向端口，轻舟一号货运飞船发射后对接于核心舱径向端口。\n在文昌航天发射场，我国将发射天舟十一号货运飞船、梦舟一号载人飞船，进行长征十号运载火箭技术验证飞行试验。其中，天舟十一号货运飞船主要用于上行航天员驻留物资等物品等。梦舟一号飞行试验的主要任务是首次采用长征十号甲运载火箭发射梦舟一号载人飞船，开展无人飞行试验，完成梦舟载人飞船首飞。长征十号运载火箭技术验证飞行试验的主要任务是考核长征十号系列运载火箭方案的正确性、合理性，以及运载火箭的功能和性能，全面获取飞行试验数据；开展火箭一子级返回回收试验，验证一子级返回段功能和性能等；将搭载载荷组合体送入轨道。\n此外，我国还将在文昌航天发射场组织实施嫦娥七号飞行任务，使用长征五号运载火箭发射嫦娥七号探测器，突破月面高精度详查、定点着陆、阴影坑飞跃探测、适应月球极区极端环境的智能机器人等关键技术，综合利用绕、落、巡、飞跃等方式，对月球南极开展原位及巡视探测；组织实施揽月一号飞行试验任务，采用长征十号运载火箭发射揽月一号着陆器，并开展月面着陆和起飞试验，全面验证长征十号运载火箭和揽月着陆器全系统工作状态。",
+  "image_url": null,
+  "published_at": "2026-12-24T12:00:00+00:00",
+  "event_date": "2026-12-24",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "industry",
+  "keywords": [
+    "载人航天",
+    "探月工程",
+    "运载火箭"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "载人航天",
+      "name_en": "Manned Spaceflight"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "探月工程",
+      "name_en": "Lunar Exploration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "运载火箭",
+      "name_en": "Launch Vehicles"
+    }
+  ],
+  "tags_zh": [
+    "北京",
+    "载人航天",
+    "探月工程",
+    "运载火箭"
+  ],
+  "tags_en": [
+    "Beijing",
+    "Manned Spaceflight",
+    "Lunar Exploration",
+    "Launch Vehicles"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261224-xinhua_politics-1c7a15",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_hb",
+      "source_tier": null,
+      "url": "http://hb.people.com.cn/n2/2026/1225/c194063-41789291.html",
+      "title_zh": "明年组织实施嫦娥七号等8次飞行任务",
+      "published_at": "2026-12-25T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

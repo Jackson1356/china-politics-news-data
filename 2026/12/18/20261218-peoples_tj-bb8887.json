@@ -1,0 +1,96 @@
+{
+  "id": "20261218-peoples_tj-bb8887",
+  "source": "peoples_tj",
+  "source_name_zh": "人民网 天津",
+  "source_name_en": "People's Daily Tianjin",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://tj.people.com.cn/n2/2026/1218/c375366-41782689.html",
+  "title_zh": "天津警方发布警情通报",
+  "title_en": "Tianjin Police Release Case Notification",
+  "summary_zh": "12月17日，天津公安蓟州分局通报：杨某光因侵犯公民个人信息、杨某良与金某因滋扰他人被行政拘留，涉事民警因执法不规范被处分。",
+  "summary_en": "On Dec 17, Tianjin's Jizhou Public Security Branch reported that Yang was detained for infringing personal information and two others for harassing a resident, while officers involved were disciplined for improper law enforcement.",
+  "body_zh": "天津警方发布警情通报\n人民网天津12月18日电 据天津公安蓟州分局12月17日消息，17日，天津公安蓟州分局发布警情通报。\n一、案件调查情况\n经公安机关对杨某光及其电话联系的全部人员逐一询问查证，证实刘某某个人信息确系杨某光通过上述渠道获取。\n经公安机关询问查证、调取视频、研判分析查明，金某与刘某某居住地相距约1公里，金某11月26日凌晨行车路线系常用回家路线；当日刘某某车辆由北向南行驶，杨某良车辆由东向西行驶，未发现双方车辆有路线重叠，未发现尾随情况。另经询问刘某某，其表示当日因担心被尾随报复，选择绕道回家。\n二、违法人员处理情况\n杨某光因侵犯公民个人信息，杨某良、金某因以滋扰方式干扰他人正常生活，已分别被公安机关依法予以行政拘留处罚。\n三、民警执法不规范问题核查处理情况\n（二）针对公安蓟州分局文昌街派出所民警杜某某在接处警期间，存在未按程序立案、调查甄别等问题，已依纪依规给予纪律处分。\n（三）针对公安蓟州分局交管支队、文昌街派出所存在的队伍管理问题，根据调查情况已对相关责任人依规问责处理。\n天津公安蓟州分局官方公众号截图",
+  "image_url": null,
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "discipline",
+  "keywords": [
+    "个人信息保护",
+    "执法规范",
+    "问责处理"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "天津公安蓟州分局",
+      "name_en": "Jizhou Branch of Tianjin Public Security Bureau"
+    },
+    {
+      "kind": "location",
+      "id": "CN-TJ",
+      "name_zh": "天津",
+      "name_en": "Tianjin"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "个人信息保护",
+      "name_en": "Personal Information Protection"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "执法规范",
+      "name_en": "Law Enforcement Standards"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "问责处理",
+      "name_en": "Accountability"
+    }
+  ],
+  "tags_zh": [
+    "天津公安蓟州分局",
+    "天津",
+    "个人信息保护",
+    "执法规范",
+    "问责处理"
+  ],
+  "tags_en": [
+    "Jizhou Branch of Tianjin Public Security Bureau",
+    "Tianjin",
+    "Personal Information Protection",
+    "Law Enforcement Standards",
+    "Accountability"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-TJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "天津公安蓟州分局",
+        "name_en": "Jizhou Branch of Tianjin Public Security Bureau"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261218-peoples_tj-bb8887",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

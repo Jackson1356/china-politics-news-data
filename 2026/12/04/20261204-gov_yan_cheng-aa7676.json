@@ -1,0 +1,110 @@
+{
+  "id": "20261204-gov_yan_cheng-aa7676",
+  "source": "gov_yan_cheng",
+  "source_name_zh": "盐城市政府网",
+  "source_name_en": "盐城 Government Portal",
+  "source_media_id": "gov-cn-prefecture-yan_cheng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.jiangsu.gov.cn/art/2026/12/4/art_60096_11870141.html",
+  "title_zh": "2026江苏未来产业创新创业大赛颁奖暨未来产业创新发展会议举行",
+  "title_en": "2026 Jiangsu Future Industry Innovation and Entrepreneurship Competition Awards Ceremony and Future Industry Innovation Development Conference Held",
+  "summary_zh": "2026江苏未来产业创新创业大赛颁奖大会暨未来产业创新发展会议在南京江北新区举行，省委常委、常务副省长张文兵出席致辞，会上发布《江苏省未来产业发展报告（2026年）》。",
+  "summary_en": "The 2026 Jiangsu Future Industry Innovation and Entrepreneurship Competition awards ceremony and future industry development conference was held in Nanjing Jiangbei New Area, with Executive Vice Governor Zhang Wenbing delivering remarks and a provincial future industry report released.",
+  "body_zh": "当前位置：\n2026江苏未来产业创新创业大赛颁奖暨未来产业创新发展会议举行\n近日，2026江苏未来产业创新创业大赛颁奖大会暨未来产业创新发展会议在南京江北新区举行。省委常委、常务副省长张文兵出席并致辞。\n张文兵表示，省委、省政府深入学习贯彻习近平总书记关于未来产业的重要论述，高度重视未来产业培育，加快构建“10+X”未来产业体系，前瞻布局与技术策源，体系化推动产业高质量发展。下一步，将着力打造一批省级未来产业先行发展集聚区，推动苏南、苏中、苏北找准发展坐标，因地制宜分类推进，同时发挥耐心资本作用，加快场景开放和平台建设，推动未来产业发展取得新突破。\n大会为2026江苏未来产业创新创业大赛获奖企业颁奖。据悉，江苏未来产业创新创业大赛已连续举办三届，累计有27家参赛企业获得省战新基金体系投资支持，投资额合计约3.5亿元，撬动股权投资超17亿元。今年已有11家参赛企业获得投资或通过投资决策。\n大会发布《江苏省未来产业发展报告（2026年）》。报告显示，全省未来产业核心企业达1600余家，产业规模突破4000亿元，整体实力保持全国第一方阵。大会同步发布全省首批5家未来产业先行发展集聚区、88家未来产业高成长企业和44项未来产业标志性终端产品。",
+  "image_url": null,
+  "published_at": "2026-12-04T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "industry",
+  "keywords": [
+    "未来产业",
+    "创新创业",
+    "产业政策"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhang-wenbing",
+      "name_zh": "张文兵",
+      "name_en": "Zhang Wenbing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS",
+      "name_zh": "江苏",
+      "name_en": "Jiangsu"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-NJ",
+      "name_zh": "南京",
+      "name_en": "Nanjing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "未来产业",
+      "name_en": "Future Industries"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "创新创业",
+      "name_en": "Innovation and Entrepreneurship"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业政策",
+      "name_en": "Industrial Policy"
+    }
+  ],
+  "tags_zh": [
+    "张文兵",
+    "江苏",
+    "南京",
+    "未来产业",
+    "创新创业",
+    "产业政策"
+  ],
+  "tags_en": [
+    "Zhang Wenbing",
+    "Jiangsu",
+    "Nanjing",
+    "Future Industries",
+    "Innovation and Entrepreneurship",
+    "Industrial Policy"
+  ],
+  "entities": {
+    "politicians": [
+      "zhang-wenbing"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS",
+      "CN-JS-NJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261204-gov_yan_cheng-aa7676",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_chang_zhou",
+      "source_tier": 4,
+      "url": "https://www.jiangsu.gov.cn/art/2026/12/4/art_60096_11870141.html",
+      "title_zh": "江苏省人民政府 要闻关注 2026江苏未来产业创新创业大赛颁奖暨未来产业创新发展会议举行",
+      "published_at": "2026-12-04T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

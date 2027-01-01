@@ -1,0 +1,88 @@
+{
+  "id": "20261217-beijing_daily-62b74a",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/17/12071223.shtml",
+  "title_zh": "外交部回应中方对2027年中俄合作前景的期待",
+  "title_en": "Foreign Ministry Responds on Expectations for China-Russia Cooperation in 2027",
+  "summary_zh": "12月17日，外交部发言人郭嘉昆在例行记者会上评价2026年中俄高层交往成果，并展望2027年两国深化全面战略协作的前景。",
+  "summary_en": "On December 17, Foreign Ministry spokesperson Guo Jiakun reviewed the achievements of China-Russia high-level exchanges in 2026 and outlined the outlook for deepening comprehensive strategic coordination in 2027.",
+  "body_zh": "12月17日，外交部发言人郭嘉昆主持例行记者会。\n有记者提问，2026年还剩下两周，您如何评价过去一段时间中俄两国互动，包括高层外交？中方对2027年与俄罗斯进一步推进合作的前景有何期待？\n郭嘉昆表示，今年是中俄关系砥砺前行、开拓进取的一年。两国以中俄战略协作伙伴关系建立30周年和《中俄睦邻友好合作条约》签署25周年为主线，开展一系列重要高层交往。两国元首年内四次会晤，引领中俄关系进入更有作为、更快发展的新阶段。中俄总理定期会晤、议会合作委员会、外长会晤、战略安全磋商、执法安全合作会议等机制活动及高层交往顺利开展。中俄教育年成功启动，两国各领域务实合作成果丰硕，双边贸易额将再创新高。双方在联合国、金砖国家、上海合作组织、亚太经合组织、二十国集团等多边平台保持紧密协作，为增进两国人民福祉、维护国际公平正义作出重要贡献。\n郭嘉昆说，中俄友谊历久弥坚，两国合作前景广阔。展望2027年，相信在两国元首领航掌舵下，中俄双方将牢牢把握新时代发展机遇，夯实永久睦邻友好，深化全面战略协作，提升互利合作水平，不断推动两国各自发展振兴，完善全球治理。\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "foreign",
+  "keywords": [
+    "中俄关系",
+    "高层交往",
+    "全面战略协作"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中俄关系",
+      "name_en": "China-Russia Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高层交往",
+      "name_en": "High-level Exchanges"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全面战略协作",
+      "name_en": "Comprehensive Strategic Coordination"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "中俄关系",
+    "高层交往",
+    "全面战略协作"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "China-Russia Relations",
+    "High-level Exchanges",
+    "Comprehensive Strategic Coordination"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "郭嘉昆"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261217-beijing_daily-62b74a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "20261218-gov_tong_hua-4e3e52",
+  "source": "gov_tong_hua",
+  "source_name_zh": "通化市政府网",
+  "source_name_en": "通化 Government Portal",
+  "source_media_id": "gov-cn-prefecture-tong_hua",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.tonghua.gov.cn/zwgk/ldhd/sj/202612/t20261218_792488.html",
+  "title_zh": "通化市委书记李岩会见吉林省工业科技创新集团董事长张春宇一行",
+  "title_en": "Tonghua Party Secretary Li Yan Meets Jilin Industrial Sci-Tech Innovation Group Chairman Zhang Chunyu",
+  "summary_zh": "12月17日，通化市委书记李岩会见吉林省工业科技创新集团有限公司董事长张春宇一行，双方就深化地企合作、推动科技创新与产业创新深度融合进行交流。",
+  "summary_en": "On Dec 17, Tonghua Party Secretary Li Yan met Zhang Chunyu, chairman of Jilin Industrial Sci-Tech Innovation Group, to discuss deeper government-enterprise cooperation and integrating technological and industrial innovation.",
+  "body_zh": "12月17日，市委书记李岩会见吉林省工业科技创新集团有限公司党委书记、董事长张春宇一行，双方就进一步深化地企合作、推动科技创新与产业创新深度融合等方面进行深入交流。\n李岩首先代表市委、市政府对张春宇一行的到来表示欢迎，并简要介绍全市经济社会发展情况。他说，当前通化正在深入学习贯彻习近平总书记在听取吉林省委和省政府工作汇报时的重要讲话精神，认真落实中央经济工作会议精神和省委、省政府部署要求，立足通化资源禀赋和产业基础，加快建设以科技创新为引领、以实体经济为支撑、以先进制造业为骨干、以现代服务业为依托、体现通化特色的现代化产业体系。希望集团充分发挥在成果转化、工业设计、中试验证等方面的专业优势，推动更多先进适用技术向通化企业集聚，助力企业提升工艺水平、加快产品升级、增强市场竞争力。通化市将主动对接、靠前服务，持续打造市场化、法治化优良营商环境，为双方合作事项落地见效创造良好条件。\n张春宇感谢通化市委、市政府的信任与支持，并简要介绍吉林省工业科技创新集团的发展定位和业务布局。他表示，通化产业基础扎实、创新氛围浓厚、发展潜力巨大，集团将充分发挥自身优势，紧扣通化产业发展需求，推动更多创新要素、优质资源和合作项目向通化集聚，为通化加快构建现代化产业体系、实现高质量发展贡献企业力量。",
+  "image_url": null,
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "industry",
+  "keywords": [
+    "地企合作",
+    "科技创新",
+    "现代化产业体系"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "李岩",
+      "name_en": "Li Yan"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL-TH",
+      "name_zh": "通化",
+      "name_en": "Tonghua"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "地企合作",
+      "name_en": "Government-Enterprise Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技创新",
+      "name_en": "Technological Innovation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "现代化产业体系",
+      "name_en": "Modern Industrial System"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "李岩",
+    "通化",
+    "地企合作",
+    "科技创新",
+    "现代化产业体系",
+    "习近平"
+  ],
+  "tags_en": [
+    "Li Yan",
+    "Tonghua",
+    "Government-Enterprise Cooperation",
+    "Technological Innovation",
+    "Modern Industrial System"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "李岩"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JL-TH"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261218-gov_tong_hua-38cb2e",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_tong_hua",
+      "source_tier": 4,
+      "url": "http://www.tonghua.gov.cn/zwgk/tpxw/zw/202612/t20261218_792489.html",
+      "title_zh": "通化市人民政府",
+      "published_at": "2026-12-18T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

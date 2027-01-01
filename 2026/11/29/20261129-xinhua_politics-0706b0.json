@@ -1,0 +1,103 @@
+{
+  "id": "20261129-xinhua_politics-0706b0",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261129/dc5f7a532e694fd2b6720f701c571d32/c.html",
+  "title_zh": "西藏阿里地区首个风电项目全容量并网发电",
+  "title_en": "First Wind Power Project in Tibet's Ali Region Achieves Full-Capacity Grid Connection",
+  "summary_zh": "11月29日，西藏阿里地区首个风电项目——中广核改则县5万千瓦风电项目实现全容量并网发电，预计年上网电量约1.3亿千瓦时。",
+  "summary_en": "On November 29, the first wind power project in Ali Prefecture, Tibet — CGN's 50 MW wind farm in Gerze County — achieved full-capacity grid connection, with expected annual output of about 130 million kWh.",
+  "body_zh": "新华社拉萨11月29日电（记者刘洪明）11月29日，西藏自治区阿里地区首个风电项目——中广核阿里改则县5万千瓦风电项目全容量并网发电。这一项目预计年上网电量达1.3亿千瓦时，将为阿里地区民生保障和经济社会发展提供坚实的绿色能源支撑。\n改则县5万千瓦风电项目，海拔高度在4600米至4800米之间，安装10台单机容量5兆瓦的风力发电机组，配套建设一座110千伏升压站及10兆瓦/40兆瓦时构网型储能系统。\n针对低气压绝缘、电气散热、高原气动载荷等难题，建设单位研制适配当地的风机设备，设备叶轮直径达193米，扫风面积近3万平方米，具有高原环境适配强、运行可靠性高等特点，可保障项目长期稳定运行。中广核（西藏）新能源投资有限公司总经理易金印表示，在工程建设中，项目团队以科技创新破解吊装难题，搭建实时风速监测体系，面对雨季运输路线受损等困难，及时调配机械全力抢通。\n阿里地区能源局相关负责人表示，改则县5万千瓦风电项目投运后，每年可等效减少标煤消耗约4.1万吨、减排二氧化碳约10.6万吨。这将与现有光伏、小水电等电源形成多能互补，进一步优化当地能源结构，有效缓解阿里地区冬春电力供需偏紧的局面。",
+  "image_url": null,
+  "published_at": "2026-11-29T12:00:00+00:00",
+  "event_date": "2026-11-29",
+  "ingested_at": "2026-12-01T21:23:28Z",
+  "topic": "industry",
+  "keywords": [
+    "清洁能源",
+    "风电项目",
+    "高原能源保障"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-XZ",
+      "name_zh": "西藏",
+      "name_en": ""
+    },
+    {
+      "kind": "location",
+      "id": "CN-XZ-AL",
+      "name_zh": "阿里地区",
+      "name_en": ""
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "改则县",
+      "name_en": "Gerze County"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "清洁能源",
+      "name_en": "Clean Energy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "风电项目",
+      "name_en": "Wind Power Project"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高原能源保障",
+      "name_en": "Plateau Energy Supply"
+    }
+  ],
+  "tags_zh": [
+    "西藏",
+    "阿里地区",
+    "改则县",
+    "清洁能源",
+    "风电项目",
+    "高原能源保障"
+  ],
+  "tags_en": [
+    "Gerze County",
+    "Clean Energy",
+    "Wind Power Project",
+    "Plateau Energy Supply"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "金印"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-XZ",
+      "CN-XZ-AL"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261129-xinhua_politics-0706b0",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

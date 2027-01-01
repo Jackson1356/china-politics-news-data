@@ -1,0 +1,162 @@
+{
+  "id": "20261231-peoples_politics-296f4e",
+  "source": "peoples_politics",
+  "source_name_zh": "人民网 政治",
+  "source_name_en": "People's Daily Politics",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://politics.people.com.cn/n1/2026/1231/c461001-40860855.html",
+  "title_zh": "国务院任免国家工作人员",
+  "title_en": "State Council Appoints and Removes National Government Personnel",
+  "summary_zh": "国务院12月30日发布任免通知：任命洪磊为外交部副部长，江前良为商务部部长助理等；免去袁晓明、刘健、牛之俊相关职务。",
+  "summary_en": "China's State Council announced personnel changes on Dec 30, appointing Hong Lei vice foreign minister and Jiang Qianliang an assistant commerce minister, while removing three officials from their posts.",
+  "body_zh": "国务院任免国家工作人员\n新华社北京12月30日电 国务院任免国家工作人员。\n任命洪磊为外交部副部长；任命江前良为商务部部长助理；任命刘健为国家广播电视总局副局长；任命杜巍为国家数据局副局长；任命许振强为中国地质调查局副局长。\n免去袁晓明的商务部部长助理职务；免去刘健的新华通讯社副社长职务；免去牛之俊的中国地质调查局副局长职务。\n《 人民日报 》（ 2026年12月31日 02 版）",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-30",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "personnel",
+  "keywords": [
+    "人事任免",
+    "国家机构",
+    "干部调整"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "institution",
+      "id": "MOFCOM",
+      "name_zh": "商务部",
+      "name_en": "Ministry of Commerce"
+    },
+    {
+      "kind": "institution",
+      "id": "NRTA",
+      "name_zh": "国家广播电视总局",
+      "name_en": "National Radio and Television Administration"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "国家数据局",
+      "name_en": "National Data Administration"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中国地质调查局",
+      "name_en": "China Geological Survey"
+    },
+    {
+      "kind": "institution",
+      "id": "XINHUA",
+      "name_zh": "新华通讯社",
+      "name_en": "Xinhua News Agency"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事任免",
+      "name_en": "Personnel Appointments and Removals"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国家机构",
+      "name_en": "State Institutions"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "干部调整",
+      "name_en": "Official Personnel Adjustment"
+    }
+  ],
+  "tags_zh": [
+    "国务院",
+    "外交部",
+    "商务部",
+    "国家广播电视总局",
+    "国家数据局",
+    "中国地质调查局",
+    "新华通讯社",
+    "北京",
+    "人事任免",
+    "国家机构",
+    "干部调整"
+  ],
+  "tags_en": [
+    "State Council",
+    "Ministry of Foreign Affairs",
+    "Ministry of Commerce",
+    "National Radio and Television Administration",
+    "National Data Administration",
+    "China Geological Survey",
+    "Xinhua News Agency",
+    "Beijing",
+    "Personnel Appointments and Removals",
+    "State Institutions",
+    "Official Personnel Adjustment"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "STATE-COUNCIL",
+      "MFA",
+      "MOFCOM",
+      "NRTA",
+      "XINHUA"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "国家数据局",
+        "name_en": "National Data Administration"
+      },
+      {
+        "name_zh": "中国地质调查局",
+        "name_en": "China Geological Survey"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261231-peoples_politics-296f4e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": null,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090036.htm",
+      "title_zh": "国务院任免国家工作人员",
+      "published_at": "2026-12-30T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

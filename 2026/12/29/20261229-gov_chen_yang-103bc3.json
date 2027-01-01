@@ -1,0 +1,106 @@
+{
+  "id": "20261229-gov_chen_yang-103bc3",
+  "source": "gov_chen_yang",
+  "source_name_zh": "沈阳市政府网",
+  "source_name_en": "沈阳 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chen_yang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-LN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shenyang.gov.cn/zwgk/zwdt/zwyw/202612/t20261229_5139548.html",
+  "title_zh": "中共沈阳市委召开民主协商会 霍步刚出席并讲话",
+  "title_en": "Shenyang Municipal Committee of the CPC Holds Democratic Consultation Meeting; Huo Bugang Attends and Speaks",
+  "summary_zh": "12月28日，中共沈阳市委召开民主协商会，市委书记霍步刚出席并讲话，围绕市两会人事安排与各民主党派、工商联负责人和无党派人士代表协商。",
+  "summary_en": "On December 28, the Shenyang Municipal Committee of the CPC held a democratic consultation meeting, where Party Secretary Huo Bugang spoke on personnel arrangements for the city's two sessions with representatives of non-Communist parties and the business federation.",
+  "body_zh": "12月28日，中共沈阳市委召开民主协商会，邀请市各民主党派、工商联负责人和无党派人士代表，就市两会有关人事安排进行民主协商。市委书记霍步刚出席会议并讲话。\n霍步刚指出，一直以来，中共沈阳市委十分重视加强同各民主党派、工商联和无党派人士合作共事，广泛听取意见建议。在中共沈阳市委领导下，全市各民主党派、工商联和无党派人士，围绕中心大局做了大量卓有成效的工作，为推动沈阳振兴发展作出了积极贡献。\n霍步刚强调，明年是党和国家政治生活中的重要一年，开好这次市两会，按照党中央部署及省委、市委安排做好有关人事调整，意义重大。希望各民主党派、工商联和无党派人士始终坚持正确政治方向，深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，以高度的责任感和使命感履职尽责，齐心协力完成好大会的各项任务；发挥人才荟萃、智力密集、联系广泛的独特优势，广泛凝聚共识，积极建言献策，扎实开展民主监督，把沈阳的各项事业不断推向前进。\n霍步刚表示，中共沈阳市委将毫不动摇坚持中国共产党领导的多党合作和政治协商制度，一如既往关心支持各民主党派、工商联和无党派人士开展工作，为大家履职尽责创造良好条件。\n会上，通报了换届人事安排情况，各民主党派、工商联负责人和无党派人士代表一致表示赞同。（记者李海英、张一弛）",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-28",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "party",
+  "keywords": [
+    "民主协商",
+    "人事安排",
+    "多党合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "huo-bugang",
+      "name_zh": "霍步刚",
+      "name_en": "Huo Bugang"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中共沈阳市委",
+      "name_en": "Shenyang Municipal Committee of the CPC"
+    },
+    {
+      "kind": "location",
+      "id": "CN-LN-SY",
+      "name_zh": "沈阳",
+      "name_en": "Shenyang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民主协商",
+      "name_en": "Democratic Consultation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事安排",
+      "name_en": "Personnel Arrangements"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "多党合作",
+      "name_en": "Multi-party Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "霍步刚",
+    "中共沈阳市委",
+    "沈阳",
+    "民主协商",
+    "人事安排",
+    "多党合作"
+  ],
+  "tags_en": [
+    "Huo Bugang",
+    "Shenyang Municipal Committee of the CPC",
+    "Shenyang",
+    "Democratic Consultation",
+    "Personnel Arrangements",
+    "Multi-party Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "huo-bugang"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-LN-SY"
+    ],
+    "companies": [
+      {
+        "name_zh": "中共沈阳市委",
+        "name_en": "Shenyang Municipal Committee of the CPC"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261229-gov_chen_yang-103bc3",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

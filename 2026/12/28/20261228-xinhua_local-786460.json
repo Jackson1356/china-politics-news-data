@@ -1,0 +1,110 @@
+{
+  "id": "20261228-xinhua_local-786460",
+  "source": "xinhua_local",
+  "source_name_zh": "新华网 地方",
+  "source_name_en": "Xinhua Local Aggregate",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/local/20261228/a7e4dbff41fe4b05b64140cfbe1cea80/c.html",
+  "title_zh": "海关总署推出15条举措支持北京（京津冀）国际科技创新中心建设",
+  "title_en": "China's Customs Administration Unveils 15 Measures to Support Beijing (Beijing-Tianjin-Hebei) International Science and Technology Innovation Center",
+  "summary_zh": "12月28日，海关总署宣布推出15项举措，深化京津冀海关协同合作，支持北京（京津冀）国际科技创新中心打造世界级科技创新策源地。",
+  "summary_en": "On December 28, China's General Administration of Customs announced 15 measures to deepen Beijing-Tianjin-Hebei customs coordination and support the region's international science and technology innovation center.",
+  "body_zh": "新华社北京12月28日电（记者潘洁）记者28日从海关总署了解到，为持续深化京津冀海关协同合作，海关总署推出15项具体举措，支持北京（京津冀）国际科技创新中心打造世界级科技创新策源地。\n为相关战略性新兴产业企业推广减免税“一次审核、多次使用”便利化措施；探索研究允许部分高校、科研院所等在中关村综合保税区、雄安综合保税区内备案，享受区内政策；探索药物临床试验配套使用未经注册医疗器械的便利进口措施……相关举措聚焦便利科技创新要素跨境流动、发挥综合保税区服务科技创新功能作用、助力科技创新和产业创新深度融合、提升海关综合服务保障能力等方面精准发力，更好释放创新动能。\n近年来，京津冀协同创新和产业协作不断走深走实。今年前11个月，京津冀区域外贸进出口首次突破5万亿元，区域机电产品出口值达8803.2亿元、同比增长17.5%，占区域出口总值的57.3%。\n海关总署相关负责人表示，下一步，海关总署将进一步加大政策宣传解读，指导京津冀海关深化关际协同联动，抓好15项支持措施落地实施，以高水平海关监管服务支持北京（京津冀）国际科技创新中心建设，为京津冀协同发展持续贡献海关力量。",
+  "image_url": null,
+  "published_at": "2026-12-28T12:00:00+00:00",
+  "event_date": "2026-12-28",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "industry",
+  "keywords": [
+    "科技创新",
+    "京津冀协同发展",
+    "综合保税区",
+    "跨境要素流动便利化"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "GAC",
+      "name_zh": "海关总署",
+      "name_en": "General Administration of Customs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "雄安",
+      "name_en": "Xiongan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技创新",
+      "name_en": "Science and Technology Innovation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "京津冀协同发展",
+      "name_en": "Beijing-Tianjin-Hebei Coordinated Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "综合保税区",
+      "name_en": "Comprehensive Bonded Zones"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "跨境要素流动便利化",
+      "name_en": "Facilitation of Cross-Border Flows"
+    }
+  ],
+  "tags_zh": [
+    "海关总署",
+    "北京",
+    "雄安",
+    "科技创新",
+    "京津冀协同发展",
+    "综合保税区",
+    "跨境要素流动便利化"
+  ],
+  "tags_en": [
+    "General Administration of Customs",
+    "Beijing",
+    "Xiongan",
+    "Science and Technology Innovation",
+    "Beijing-Tianjin-Hebei Coordinated Development",
+    "Comprehensive Bonded Zones",
+    "Facilitation of Cross-Border Flows"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "GAC"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261228-xinhua_local-786460",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

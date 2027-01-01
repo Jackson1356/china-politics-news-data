@@ -1,0 +1,119 @@
+{
+  "id": "20261217-gov_chen_yang-4ead39",
+  "source": "gov_chen_yang",
+  "source_name_zh": "沈阳市政府网",
+  "source_name_en": "沈阳 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chen_yang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-LN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shenyang.gov.cn/zwgk/zwdt/szfxx/zydt/202612/t20261217_5134453.html",
+  "title_zh": "王新伟参加辽宁省第十四次党代会锦州代表团讨论",
+  "title_en": "Wang Xinwei Joins Jinzhou Delegation Discussion at Liaoning Provincial Party Congress",
+  "summary_zh": "12月16日下午，王新伟到辽宁省第十四次党代会锦州代表团参加讨论，强调立足独特区位做好海洋文章，提升区域中心城市能级，在东北振兴中走得更快更好。",
+  "summary_en": "On Dec 16, Wang Xinwei joined the Jinzhou delegation at Liaoning's 14th Party Congress, urging the city to leverage its coastal advantages, raise its status as a regional hub and advance faster in Northeast revitalization.",
+  "body_zh": "12月16日下午，王新伟同志来到省第十四次党代会锦州代表团，与代表们一起讨论省党代会报告和省纪委工作报告。他强调，要深入学习贯彻党的二十届五中全会和中央经济工作会议精神，全面贯彻习近平总书记对辽宁的重要讲话和重要指示精神，认真落实省党代会报告部署要求，立足独特区位，做好海洋文章，持续提升区域中心城市能级与核心竞争力，努力在新时代东北振兴中走得更快更好。\n刘克武、孟华强、袁庆斌、尤源、赵宏亮、王华、李金兵、王靖、柳阳等代表发言。大家表示，省党代会报告全面贯彻习近平新时代中国特色社会主义思想，是一个有政治高度、实践力度、民生温度的好报告，必将凝聚起全省上下锐意进取、勇于争先的强大力量。省纪委工作报告深入贯彻习近平党建思想，充分体现了全面从严治党永远在路上的清醒坚定。完全赞同两个报告，将在今后工作中认真抓好落实。讨论中，大家就产业结构调整、基础设施建设、城市更新、生态环境保护等提出意见建议。\n认真听取发言后，王新伟说，今后五年，辽宁处于巩固拓展优势、破除瓶颈制约、补强短板弱项的战略机遇期、聚力攻坚期、重要窗口期。要坚定不移沿着习近平总书记指引的方向阔步前进，牢牢把握维护国家“五大安全”政治使命，牢牢把握高质量发展这个首要任务和构建新发展格局这个战略任务，夯实基础、补上打基础这一课，全面发力、尽快跟上国家发展步伐，奋力谱写中国式现代化辽宁篇章。",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "party",
+  "keywords": [
+    "东北振兴",
+    "海洋经济",
+    "区域中心城市",
+    "省党代会"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-xinwei-liaoning",
+      "name_zh": "王新伟",
+      "name_en": "Wang Xinwei"
+    },
+    {
+      "kind": "location",
+      "id": "CN-LN-JZ",
+      "name_zh": "锦州",
+      "name_en": "Jinzhou"
+    },
+    {
+      "kind": "location",
+      "id": "CN-LN",
+      "name_zh": "辽宁",
+      "name_en": "Liaoning"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "东北振兴",
+      "name_en": "Northeast Revitalization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "海洋经济",
+      "name_en": "Marine Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "区域中心城市",
+      "name_en": "Regional Central City"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "省党代会",
+      "name_en": "Provincial Party Congress"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "王新伟",
+    "锦州",
+    "辽宁",
+    "东北振兴",
+    "海洋经济",
+    "区域中心城市",
+    "省党代会",
+    "习近平"
+  ],
+  "tags_en": [
+    "Wang Xinwei",
+    "Jinzhou",
+    "Liaoning",
+    "Northeast Revitalization",
+    "Marine Economy",
+    "Regional Central City",
+    "Provincial Party Congress"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-xinwei-liaoning",
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-LN-JZ",
+      "CN-LN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261217-gov_chen_yang-4ead39",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

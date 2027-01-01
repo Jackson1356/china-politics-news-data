@@ -1,0 +1,100 @@
+{
+  "id": "20261228-gov_cn_yaowen-2614a3",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089841.htm",
+  "title_zh": "中柬泰三方领导人会晤发表桂林共识",
+  "title_en": "China-Cambodia-Thailand Trilateral Leaders' Meeting Issues Guilin Consensus",
+  "summary_zh": "12月28日，国务院总理李强与柬埔寨首相洪玛奈、泰国总理阿努廷在广西桂林举行三方会晤，就增进互信、维护地区和平稳定进行沟通，并发表桂林共识。",
+  "summary_en": "On Dec 28, Chinese Premier Li Qiang, Cambodian PM Hun Manet and Thai PM Anutin held a trilateral meeting in Guilin, Guangxi, on mutual trust and regional peace and stability, issuing the Guilin Consensus.",
+  "body_zh": "新华社南宁12月28日电（记者伍岳、黄耀滕）12月28日，中国国务院总理李强和柬埔寨首相洪玛奈、泰国总理阿努廷在广西桂林举行三方领导人会晤，就增进互信、维护地区和平稳定进行建设性沟通。\n作为柬泰两国的友好邻邦，中方期待双方尽快实现关系正常化，愿根据柬泰两国意愿，继续为双方对话提供支持。\n柬泰双方重申致力于通过建立信任措施等和平方式解决分歧，欢迎中方继续发挥建设性作用。",
+  "image_url": null,
+  "published_at": "2026-12-28T12:00:00+00:00",
+  "event_date": "2026-12-28",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "foreign",
+  "keywords": [
+    "三方会晤",
+    "地区和平稳定",
+    "柬泰关系正常化"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GX",
+      "name_zh": "广西",
+      "name_en": ""
+    },
+    {
+      "kind": "location",
+      "id": "CN-GX-GL",
+      "name_zh": "桂林",
+      "name_en": ""
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "三方会晤",
+      "name_en": "Trilateral Meeting"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "地区和平稳定",
+      "name_en": "Regional Peace and Stability"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "柬泰关系正常化",
+      "name_en": "Cambodia-Thailand Normalization"
+    }
+  ],
+  "tags_zh": [
+    "国务院",
+    "广西",
+    "桂林",
+    "三方会晤",
+    "地区和平稳定",
+    "柬泰关系正常化"
+  ],
+  "tags_en": [
+    "State Council",
+    "Trilateral Meeting",
+    "Regional Peace and Stability",
+    "Cambodia-Thailand Normalization"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-GX",
+      "CN-GX-GL"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261228-gov_cn_yaowen-2614a3",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "20261228-xinhua_politics-2361dd",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261228/734c34abe62c48d8ba1033645a047e96/c.html",
+  "title_zh": "全国铁路实行新的列车运行图",
+  "title_en": "National Railway Introduces New Train Operating Schedule",
+  "summary_zh": "12月28日零时起，全国铁路实行2027年一季度列车运行图，图定旅客列车增至12418列、货物列车增至24068列。",
+  "summary_en": "Starting at midnight on Dec 28, China's national railway adopted its Q1 2027 operating schedule, raising scheduled passenger trains to 12,418 and freight trains to 24,068.",
+  "body_zh": "新华社北京12月28日电（记者叶昊鸣）记者12月28日从中国国家铁路集团有限公司获悉，全国铁路12月28日零时起实行2027年一季度列车运行图。\n国铁集团运输部有关负责人介绍，调图后，全国铁路安排图定旅客列车12418列，安排货物列车24068列，旅客列车、货物列车较调图前分别增加219列、94列。\n这位负责人表示，京沪高铁列车全部采用复兴号动车组担当并按时速350公里运行，共安排628列，其中大站快车141列。首次开行上海至哈尔滨、呼和浩特、银川、西宁、成都、重庆间的跨线大站快车12列。京哈高铁安排列车448列，其中大站快车57列。沪昆高铁安排列车892列，其中大站快车46列。\n铁路部门充分利用新线、新站运力资源，提升路网通达性和覆盖面。京港高铁雄商段安排列车151列；北京西经京雄城际至京港高铁雄商段安排列车80列。巢湖至马鞍山高铁安排列车10列，淮北至蚌埠高铁安排列车76列。济南至滨州高铁安排列车8列；南宁至珠海高铁南宁东至岑溪东段安排列车6列。衡水至黄骅港高铁安排列车18列，银川至巴彦浩特铁路安排列车6列。\n在丰富客运产品供给、满足多元多样出行需求方面，这位负责人说，在京津冀、长三角、粤港澳大湾区、成渝等主要经济圈城市间安排开行夜间运行、夕发朝至的高铁动卧列车80列。在京津冀、长三角、粤港澳大湾区等主要都市圈增加服务核心城市与周边卫星城市间通勤客流、到发时间满足旅客上下班需求的通勤列车26列。安排内地各车站与香港西九龙站间开行的跨境列车254列。在旅游资源较为集中区域铺画Y字头旅游列车的运行线路173条。\n“优化货物列车开行方案，完善中国铁路物流产品体系。”这位负责人表示，铁路部门优化调整集通、格库、兰渝、侯阎等主要线路货物列车开行方案，安排开行大宗直达货物列车423列。安排增开南翔至株洲北、南仓至平湖南等方向的货物班列16列，开行跨铁路局集团公司货物班列达568列。安排开行中欧班列96列、中亚班列68列。",
+  "image_url": null,
+  "published_at": "2026-12-28T12:00:00+00:00",
+  "event_date": "2026-12-28",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "economy",
+  "keywords": [
+    "列车运行图调整",
+    "客货运输",
+    "中欧班列"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "CRG",
+      "name_zh": "中国国家铁路集团有限公司",
+      "name_en": "China State Railway Group Co., Ltd."
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "列车运行图调整",
+      "name_en": "Train Schedule Adjustment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "客货运输",
+      "name_en": "Passenger and Freight Transport"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中欧班列",
+      "name_en": "China-Europe Railway Express"
+    }
+  ],
+  "tags_zh": [
+    "中国国家铁路集团有限公司",
+    "北京",
+    "列车运行图调整",
+    "客货运输",
+    "中欧班列"
+  ],
+  "tags_en": [
+    "China State Railway Group Co., Ltd.",
+    "Beijing",
+    "Train Schedule Adjustment",
+    "Passenger and Freight Transport",
+    "China-Europe Railway Express"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CRG"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261228-xinhua_politics-2361dd",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

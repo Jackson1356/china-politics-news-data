@@ -1,0 +1,96 @@
+{
+  "id": "20261231-paper_zhengjing-9184b9",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34827150",
+  "title_zh": "全国人民代表大会常务委员会公告〔十四届〕第二十一号",
+  "title_en": "Announcement No. 21 of the Standing Committee of the 14th National People's Congress",
+  "summary_zh": "全国人大常委会发布公告，确认王陆进、陈新武代表资格有效，罢免陈吉宁、王忠林、覃伟中等6人全国人大代表职务，现实有代表2832人。",
+  "summary_en": "The NPC Standing Committee confirmed two new deputies and terminated the credentials of six others, including Chen Jining and Wang Zhonglin, leaving 2,832 sitting deputies.",
+  "body_zh": "全国人民代表大会常务委员会公告〔十四届〕第二十一号\n新华社\n全国人民代表大会常务委员会公告\n〔十四届〕第二十一号\n河南省第十四届人大常委会第二十八次会议补选王陆进为第十四届全国人民代表大会代表。重庆市第六届人大常委会第二十八次会议补选陈新武为第十四届全国人民代表大会代表。第十四届全国人民代表大会常务委员会第二十六次会议根据代表资格审查委员会提出的报告，确认王陆进、陈新武的代表资格有效。\n北京市人大常委会决定罢免夏林茂的第十四届全国人民代表大会代表职务。上海市人大常委会决定罢免陈吉宁的第十四届全国人民代表大会代表职务。湖北省人大常委会决定罢免王忠林的第十四届全国人民代表大会代表职务。广东省人大常委会决定罢免覃伟中的第十四届全国人民代表大会代表职务。重庆市人大常委会决定罢免谢文辉的第十四届全国人民代表大会代表职务。云南省人大常委会决定罢免李先祥的第十四届全国人民代表大会代表职务。依照《中华人民共和国全国人民代表大会和地方各级人民代表大会代表法》的有关规定，夏林茂、陈吉宁、王忠林、覃伟中、谢文辉、李先祥的代表资格终止。依照《中华人民共和国全国人民代表大会和地方各级人民代表大会选举法》的有关规定，王忠林的第十四届全国人民代表大会环境与资源保护委员会副主任委员职务相应撤销。\n第十四届全国人民代表大会代表郭大勇、黄蕾、徐凤秋因病去世。全国人民代表大会常务委员会对郭大勇、黄蕾、徐凤秋代表的去世表示哀悼。郭大勇、黄蕾、徐凤秋的代表资格自然终止。\n截至目前，第十四届全国人民代表大会实有代表2832人。\n特此公告。\n全国人民代表大会常务委员会",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "personnel",
+  "keywords": [
+    "人大代表资格",
+    "罢免代表职务",
+    "人事变动"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "全国人民代表大会常务委员会",
+      "name_en": "Standing Committee of the National People's Congress"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人大代表资格",
+      "name_en": "NPC Deputy Credentials"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "罢免代表职务",
+      "name_en": "Recall of Deputies"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事变动",
+      "name_en": "Personnel Changes"
+    }
+  ],
+  "tags_zh": [
+    "全国人民代表大会常务委员会",
+    "北京",
+    "人大代表资格",
+    "罢免代表职务",
+    "人事变动"
+  ],
+  "tags_en": [
+    "Standing Committee of the National People's Congress",
+    "Beijing",
+    "NPC Deputy Credentials",
+    "Recall of Deputies",
+    "Personnel Changes"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "全国人民代表大会常务委员会",
+        "name_en": "Standing Committee of the National People's Congress"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 5,
+  "cluster_id": "evt-20261231-paper_zhengjing-9184b9",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

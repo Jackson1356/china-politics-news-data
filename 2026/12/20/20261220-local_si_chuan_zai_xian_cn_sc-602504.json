@@ -1,0 +1,110 @@
+{
+  "id": "20261220-local_si_chuan_zai_xian_cn_sc-602504",
+  "source": "local_si_chuan_zai_xian_cn_sc",
+  "source_name_zh": "四川在线",
+  "source_name_en": "四川在线",
+  "source_media_id": "cac-cn-sc-41f549a4b1",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-SC",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://focus.scol.com.cn/gcdt/202612/83378162.html",
+  "title_zh": "习近平：推动经济持续向新向优向好发展",
+  "title_en": "Xi Jinping: Keep the Economy Growing Toward Renewal, Upgrading and Improvement",
+  "summary_zh": "中央经济工作会议近日在北京召开，习近平总结2026年经济工作，强调2027年要推动经济持续向新向优向好发展。",
+  "summary_en": "At the Central Economic Work Conference in Beijing, Xi Jinping reviewed 2026 economic work and urged pushing the economy toward renewal, upgrading and improvement in 2027.",
+  "body_zh": "【本期导读】\n近日，中国在北京召开中央经济工作会议。习近平总书记在总结2026年中国经济工作时指出，“成绩来之不易，值得倍加珍惜”，强调2027年要“推动经济持续向新向优向好发展”。岁末回望，2026年中国经济在风浪中“稳中有进”：2026年前三季度，中国经济增速4.6%，在全球主要经济体中位居前列；经济增量达5.7万亿元，为近5年最大规模；货物贸易进口额同比增长22.3%，为世界供应链稳定畅通作出突出贡献……\n国际社会普遍认为，2026年中国顶住外部压力、保持经济平稳运行，“十五五”实现良好开局。当前，中国经济发展各项部署正稳步推进，一个持续扩大内需、扩大开放、以创新驱动发展的中国，将为世界带来更多看得见、摸得着的红利。\n视觉：曹懿心\n校对：位树理、吕冬",
+  "image_url": null,
+  "published_at": "2026-12-20T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "economy",
+  "keywords": [
+    "中央经济工作会议",
+    "扩大内需",
+    "创新驱动发展",
+    "十五五规划"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中央经济工作会议",
+      "name_en": "Central Economic Work Conference"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "扩大内需",
+      "name_en": "Expanding Domestic Demand"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "创新驱动发展",
+      "name_en": "Innovation-Driven Development"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "十五五规划",
+      "name_en": "15th Five-Year Plan"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "北京",
+    "中央经济工作会议",
+    "扩大内需",
+    "创新驱动发展",
+    "十五五规划"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Beijing",
+    "Central Economic Work Conference",
+    "Expanding Domestic Demand",
+    "Innovation-Driven Development",
+    "15th Five-Year Plan"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20261220-local_si_chuan_zai_xian_cn_sc-602504",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "local_hai_xia_wang_cn_fj",
+      "source_tier": 3,
+      "url": "http://www.hxnews.com/news/gn/szxw/202612/21/2283145.shtml",
+      "title_zh": "【讲习所·中国与世界】习近平：推动经济持续向新向优向好发展",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

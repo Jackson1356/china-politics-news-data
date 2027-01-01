@@ -1,0 +1,111 @@
+{
+  "id": "20261225-gov_huai_bei-6bf061",
+  "source": "gov_huai_bei",
+  "source_name_zh": "淮北市政府网",
+  "source_name_en": "淮北 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_bei",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-AH",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaibei.gov.cn/xwzx/zwyw/65265480.html",
+  "title_zh": "黄韡会见北京中科金财科技公司客商",
+  "title_en": "Huang Wei Meets Delegation from Beijing Zhongke Jincai Technology",
+  "summary_zh": "12月25日上午，淮北市委副书记、市长黄韡会见北京中科金财科技公司董事长朱烨东一行，双方就人工智能应用、智能制造、数字文旅等领域合作进行交流。",
+  "summary_en": "On the morning of Dec 25, Huang Wei, mayor of Huaibei, met a delegation led by Zhu Yedong, chairman of Beijing Zhongke Jincai Technology, to discuss cooperation in AI applications, smart manufacturing and digital tourism.",
+  "body_zh": "黄韡会见北京中科金财科技公司客商\n12月25日上午，市委副书记、市长黄韡会见北京中科金财科技公司董事长朱烨东一行。市委常委、常务副市长张卫国，市政府秘书长郭海磊参加会见。\n黄韡对朱烨东一行来淮表示欢迎。他说，淮北缘煤而建、因煤而兴，区位交通优越、工业基础扎实。近年来，淮北以煤电酒纺等传统产业为基本盘，持续壮大四大优势产业，前瞻布局生物制造、空天经济、未来能源三大未来产业，加快构建现代化产业体系，人工智能应用场景丰富多元，与中科金财有广阔的合作空间。希望双方进一步沟通交流，找准合作的切入点，共同解决人工智能应用中的痛点难点问题。淮北也将全力做好服务保障，携手中科金财在智能制造、数字文旅等领域互利共赢。\n朱烨东表示，将充分对接淮北相关部门、金融机构及龙头企业，共同探讨人工智能应用前景，带动当地产业协同发展，推动合作成果落地见效。",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-25",
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "economy",
+  "keywords": [
+    "人工智能",
+    "现代化产业体系",
+    "政企合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "黄韡",
+      "name_en": "Huang Wei"
+    },
+    {
+      "kind": "location",
+      "id": "CN-AH-HB",
+      "name_zh": "淮北",
+      "name_en": "Huaibei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能",
+      "name_en": "Artificial Intelligence"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "现代化产业体系",
+      "name_en": "Modern Industrial System"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "政企合作",
+      "name_en": "Government-Enterprise Cooperation"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "朱烨东",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "黄韡",
+    "淮北",
+    "人工智能",
+    "现代化产业体系",
+    "政企合作",
+    "朱烨东"
+  ],
+  "tags_en": [
+    "Huang Wei",
+    "Huaibei",
+    "Artificial Intelligence",
+    "Modern Industrial System",
+    "Government-Enterprise Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "郭海磊"
+      },
+      {
+        "id": null,
+        "name_zh": "黄韡"
+      },
+      {
+        "id": null,
+        "name_zh": "朱烨东"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-AH-HB"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261225-gov_huai_bei-6bf061",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

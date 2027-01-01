@@ -1,0 +1,93 @@
+{
+  "id": "20261209-xinhua_politics-c6c8ba",
+  "source": "xinhua_politics",
+  "source_name_zh": "新华网 政治",
+  "source_name_en": "Xinhua Politics",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/20261209/81492dd2b1084560b2032d2dbf723a70/c.html",
+  "title_zh": "中国科学院报告研判123个科学研究前沿",
+  "title_en": "Chinese Academy of Sciences Report Identifies 123 Research Frontiers",
+  "summary_zh": "12月9日，中国科学院科技战略咨询研究院等机构在北京发布《2026研究前沿》报告，遴选出123个全球活跃或快速发展的研究前沿。",
+  "summary_en": "On December 9, the Chinese Academy of Sciences' Institutes of Science and Development and partners released the 2026 Research Fronts report in Beijing, selecting 123 highly active or fast-growing global research frontiers.",
+  "body_zh": "新华社北京12月9日电（记者刘祯）12月9日，《2026研究前沿》报告和《2026研究前沿热度指数》在京发布。报告遴选出2026年全球较为活跃或发展迅速的123个研究前沿，整体上呈现出“AI赋能、健康精准化、能源绿色化、观测大装置化、治理计算化”的鲜明特征。\n此次遴选的123个研究前沿包括110个热点前沿和13个新兴前沿，涵盖农业科学、植物学和动物学，生态与环境科学，地球科学，临床医学，生物科学，化学与材料科学，物理学，天文学与天体物理学，数学，信息科学，经济学、心理学及其他社会科学等大学科领域。\n据悉，研究前沿系列报告由中国科学院科技战略咨询研究院、中国科学院文献情报中心与科睿唯安联合发布。自2014年首次发布以来，研究方法持续优化，核心内容不断丰富。",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-09",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "industry",
+  "keywords": [
+    "科学研究前沿",
+    "科技战略",
+    "人工智能赋能"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "CAS",
+      "name_zh": "中国科学院",
+      "name_en": "Chinese Academy of Sciences"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科学研究前沿",
+      "name_en": "Research Frontiers"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "科技战略",
+      "name_en": "Science and Technology Strategy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能赋能",
+      "name_en": "AI Empowerment"
+    }
+  ],
+  "tags_zh": [
+    "中国科学院",
+    "北京",
+    "科学研究前沿",
+    "科技战略",
+    "人工智能赋能"
+  ],
+  "tags_en": [
+    "Chinese Academy of Sciences",
+    "Beijing",
+    "Research Frontiers",
+    "Science and Technology Strategy",
+    "AI Empowerment"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CAS"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261209-xinhua_politics-c6c8ba",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

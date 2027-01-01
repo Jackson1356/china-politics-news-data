@@ -1,0 +1,101 @@
+{
+  "id": "20261223-peoples_bj-80d01f",
+  "source": "peoples_bj",
+  "source_name_zh": "人民网 北京",
+  "source_name_en": "People's Daily Beijing",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://bj.people.com.cn/n2/2026/1223/c14540-41787456.html",
+  "title_zh": "殷勇主持会议 研究深化养老服务改革发展有关工作等事项",
+  "title_en": "Yin Yong Chairs Meeting on Deepening Reform and Development of Elderly Care Services",
+  "summary_zh": "12月22日，北京市政府召开常务会议，市长殷勇主持，研究深化养老服务改革发展、2027年国民经济和社会发展计划及预算草案等事项。",
+  "summary_en": "On Dec 22, the Beijing Municipal Government held an executive meeting chaired by Mayor Yin Yong to study deepening reform of elderly care services and the 2027 development plan and budget drafts.",
+  "body_zh": "市政府召开常务会议\n殷勇主持会议 研究深化养老服务改革发展有关工作等事项\n昨天，市政府召开常务会议，落实市委工作部署，研究深化养老服务改革发展有关工作等事项。市委副书记、市长殷勇主持会议。\n会议研究北京市2026年国民经济和社会发展计划执行情况与2027年国民经济和社会发展计划（草案）的报告、北京市2026年预算执行情况和2027年预算（草案）的报告时指出，要按照市委工作要求，增强发展动能，激发社会活力，畅通经济循环，持续防范化解重点领域风险，推动经济持续向新向优向好发展。\n要抓好今年工作收官，加大工作统筹协调力度，全力完成今年各项目标任务，力争取得更好结果。要毫不松懈抓好明年工作，保持工作连续性，确保明年一季度实现良好开局。科学制定经济增长目标，不断完善供需两端并重的经济运行调度框架体系，深化需求端经济运行监测，优化完善指标体系。要做好财政收支预算安排，优化支出结构，充分保障民生、基础设施等重点领域支出，做好债务风险防范工作。落实过紧日子要求，加强预算绩效管理，严控一般性和非必需非刚性支出，守住财经纪律红线。\n会议还研究了其他事项。（记者 杨旗）",
+  "image_url": null,
+  "published_at": "2026-12-23T12:00:00+00:00",
+  "event_date": "2026-12-22",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "welfare",
+  "keywords": [
+    "养老服务改革",
+    "预算管理",
+    "经济社会发展计划"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "yin-yong",
+      "name_zh": "殷勇",
+      "name_en": "Yin Yong"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "养老服务改革",
+      "name_en": "Elderly Care Reform"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "预算管理",
+      "name_en": "Budget Management"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经济社会发展计划",
+      "name_en": "Economic and Social Development Plan"
+    }
+  ],
+  "tags_zh": [
+    "殷勇",
+    "北京",
+    "养老服务改革",
+    "预算管理",
+    "经济社会发展计划"
+  ],
+  "tags_en": [
+    "Yin Yong",
+    "Beijing",
+    "Elderly Care Reform",
+    "Budget Management",
+    "Economic and Social Development Plan"
+  ],
+  "entities": {
+    "politicians": [
+      "yin-yong"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261223-peoples_bj-80d01f",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "qianlong",
+      "source_tier": 4,
+      "url": "https://beijing.qianlong.com/2026/1223/8766456.shtml",
+      "title_zh": "北京市政府召开常务会议 研究深化养老服务改革发展有关工作等事项 市长殷勇主持会议",
+      "published_at": "2026-12-23T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

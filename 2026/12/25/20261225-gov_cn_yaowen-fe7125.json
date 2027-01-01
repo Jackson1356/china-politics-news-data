@@ -1,0 +1,110 @@
+{
+  "id": "20261225-gov_cn_yaowen-fe7125",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089749.htm",
+  "title_zh": "国家推出30项举措促进民营经济高质量发展",
+  "title_en": "China Unveils 30 Measures to Boost High-Quality Development of Private Economy",
+  "summary_zh": "国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项举措落实民营经济促进法，聚焦公平竞争、规范涉企执法、权益保护等方面。",
+  "summary_en": "Seven Chinese departments, including the National Development and Reform Commission and the Supreme People's Court, jointly launched a 'rule-of-law escort for the private economy' campaign with 30 measures to implement the Private Economy Promotion Law, focusing on fair competition, regulating law enforcement and protecting rights.",
+  "body_zh": "国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项务实举措，深入落实民营经济促进法。这批举措聚焦保障公平竞争、规范涉企执法、依法保护合法权益、完善投融资支持等七个方面。\n在保障公平竞争方面提出，推进招标投标法修订，运用人工智能开展招标文件合规检测。将支持中小民营企业参与招投标纳入国有企业社会责任考核，推动民营经济保障从“放开准入”迈向“机会公平”。\n针对民营企业反映集中的执法标准不一等痛点，明确提出要制定实施市场监督管理行政处罚裁量规定，推进执法标准跨区域衔接，为民营企业发展创造稳定可预期的法治环境。",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "economy",
+  "keywords": [
+    "民营经济",
+    "公平竞争",
+    "涉企执法",
+    "法治保障"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "国家发展改革委",
+      "name_en": "National Development and Reform Commission"
+    },
+    {
+      "kind": "institution",
+      "id": "SPC",
+      "name_zh": "最高人民法院",
+      "name_en": "Supreme People's Court"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民营经济",
+      "name_en": "Private Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "公平竞争",
+      "name_en": "Fair Competition"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "涉企执法",
+      "name_en": "Law Enforcement Involving Enterprises"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "法治保障",
+      "name_en": "Rule-of-Law Safeguards"
+    }
+  ],
+  "tags_zh": [
+    "国家发展改革委",
+    "最高人民法院",
+    "民营经济",
+    "公平竞争",
+    "涉企执法",
+    "法治保障"
+  ],
+  "tags_en": [
+    "National Development and Reform Commission",
+    "Supreme People's Court",
+    "Private Economy",
+    "Fair Competition",
+    "Law Enforcement Involving Enterprises",
+    "Rule-of-Law Safeguards"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "方面"
+      }
+    ],
+    "institutions": [
+      "SPC"
+    ],
+    "locations": [],
+    "companies": [
+      {
+        "name_zh": "国家发展改革委",
+        "name_en": "National Development and Reform Commission"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261225-gov_cn_yaowen-fe7125",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

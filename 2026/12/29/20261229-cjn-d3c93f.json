@@ -1,0 +1,110 @@
+{
+  "id": "20261229-cjn-d3c93f",
+  "source": "cjn",
+  "source_name_zh": "长江日报",
+  "source_name_en": "Yangtze Daily (Wuhan)",
+  "source_media_id": "cjn",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "wuhan_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://news.cjn.cn/bsy/yw/202612/t5373485.htm",
+  "title_zh": "关志鸥会见缅甸总统敏昂莱",
+  "title_en": "Guan Zhi'ou Meets Myanmar President Min Aung Hlaing",
+  "summary_zh": "12月29日上午，湖北省委书记关志鸥在武汉会见缅甸总统敏昂莱，双方就深化经贸、科技教育、减贫等领域务实合作交换意见。",
+  "summary_en": "On December 29, Hubei Party Secretary Guan Zhi'ou met Myanmar President Min Aung Hlaing in Wuhan, pledging deeper practical cooperation in trade, technology, education and poverty reduction.",
+  "body_zh": "关志鸥会见缅甸总统敏昂莱\n12月29日上午，省委书记关志鸥在武汉会见缅甸总统敏昂莱一行。\n关志鸥代表省委、省政府对敏昂莱一行表示欢迎，并简要介绍了湖北经济社会发展情况。他说，中缅两国山水相连，情谊源远流长。在两国元首战略引领下，近年来中缅关系健康稳定发展，湖北与缅甸的交流合作保持了良好态势、取得了丰硕成果。此次总统阁下到访湖北，为深化双方交流合作带来了宝贵机遇。我们将认真落实习近平主席同总统阁下达成的重要共识，发挥湖北科教、交通、产业等优势，与缅甸在减贫扶贫、生态保护、防灾减灾、科技教育等方面进一步深化务实合作，为中缅命运共同体建设作出更大贡献。\n敏昂莱感谢湖北热情周到安排，对湖北经济社会发展取得的成绩表示赞赏。他说，缅甸和中国情谊深厚，保持着密切交往与合作。湖北是中国的重要省份，区位优越、交通便利、工业发达，缅甸与湖北合作具备广阔空间。希望以此次访问为契机，持续巩固拓展双方在经贸、制造、科技、农业、水利等多领域的交流合作，实现互利共赢，增进彼此友谊。欢迎中国企业、湖北企业到缅甸投资发展。\n缅甸有关部门负责人、驻华使领馆官员，中国驻缅甸大使马珈，省领导何良军、陈平，武汉大学校长张平文，中国科学院院士、中国工程院院士李德仁等参加会见。",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "foreign",
+  "keywords": [
+    "中缅关系",
+    "务实合作",
+    "命运共同体"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "guan-zhiou",
+      "name_zh": "关志鸥",
+      "name_en": "Guan Zhi'ou"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "敏昂莱",
+      "name_en": "Min Aung Hlaing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HB-WH",
+      "name_zh": "武汉",
+      "name_en": "Wuhan"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HB",
+      "name_zh": "湖北",
+      "name_en": "Hubei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中缅关系",
+      "name_en": "China-Myanmar Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "务实合作",
+      "name_en": "Practical Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "命运共同体",
+      "name_en": "Community with a Shared Future"
+    }
+  ],
+  "tags_zh": [
+    "关志鸥",
+    "敏昂莱",
+    "武汉",
+    "湖北",
+    "中缅关系",
+    "务实合作",
+    "命运共同体"
+  ],
+  "tags_en": [
+    "Guan Zhi'ou",
+    "Min Aung Hlaing",
+    "Wuhan",
+    "Hubei",
+    "China-Myanmar Relations",
+    "Practical Cooperation",
+    "Community with a Shared Future"
+  ],
+  "entities": {
+    "politicians": [
+      "guan-zhiou"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HB-WH",
+      "CN-HB"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261229-cjn-d3c93f",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

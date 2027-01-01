@@ -1,0 +1,120 @@
+{
+  "id": "20261216-gov_cn_yaowen-57e0cf",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089196.htm",
+  "title_zh": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
+  "title_en": "President Xi Jinping's Special Envoy and State Councilor Shen Yiqin Attends Funeral Ceremony for Thailand's Queen Mother Sirikit",
+  "summary_zh": "12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式，并会见泰方代表，推动中泰命运共同体建设。",
+  "summary_en": "On December 16, State Councilor Shen Yiqin, special envoy of President Xi Jinping, attended the funeral ceremony of Thailand's Queen Mother Sirikit in Bangkok and met Thai officials to advance the China-Thailand community with a shared future.",
+  "body_zh": "新华社曼谷12月16日电（记者常天童 刘杨）12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式。\n仪式期间，谌贻琴代表习近平主席、中国政府和中国人民，向哇集拉隆功国王、素提达王后表达对诗丽吉王太后逝世的沉痛哀悼，积极评价泰国王室对推动中泰友好作出的重要贡献。国王和王后请谌贻琴转达对习近平主席夫妇的诚挚问候，感谢习近平主席派特使专程来泰出席诗丽吉王太后葬礼。\n15日，谌贻琴在会见泰国政府代表、数字经济与社会部部长猜查诺时表示，中泰是亲密友好邻邦。今年，习近平主席两次同阿努廷总理会晤，就深化中泰命运共同体建设达成重要共识。中方愿同泰方一道，落实好两国领导人重要共识，推动中泰命运共同体建设不断走深走实。猜查诺表示，习近平主席派特使来泰出席诗丽吉王太后葬礼，体现了中方对泰中关系的高度重视和对泰国人民的深厚情谊，泰方将继续同中方深化全面战略合作，不断推进“泰中一家亲”友好关系深入发展。\n在泰期间，谌贻琴调研了曼谷中国文化中心。",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "foreign",
+  "keywords": [
+    "中泰关系",
+    "命运共同体建设",
+    "全面战略合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "person",
+      "id": "shen-yiqin",
+      "name_zh": "谌贻琴",
+      "name_en": "Shen Yiqin"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "泰国",
+      "name_en": "Thailand"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "曼谷",
+      "name_en": "Bangkok"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中泰关系",
+      "name_en": "China-Thailand Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "命运共同体建设",
+      "name_en": "Community with a Shared Future"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全面战略合作",
+      "name_en": "Comprehensive Strategic Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "谌贻琴",
+    "泰国",
+    "曼谷",
+    "中泰关系",
+    "命运共同体建设",
+    "全面战略合作"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Shen Yiqin",
+    "Thailand",
+    "Bangkok",
+    "China-Thailand Relations",
+    "Community with a Shared Future",
+    "Comprehensive Strategic Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "shen-yiqin",
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "程来泰"
+      }
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261216-gov_cn_yaowen-57e0cf",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_le_shan",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089196.htm",
+      "title_zh": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
+      "published_at": "2026-12-16T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

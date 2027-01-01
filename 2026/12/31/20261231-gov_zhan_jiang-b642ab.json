@@ -1,0 +1,101 @@
+{
+  "id": "20261231-gov_zhan_jiang-b642ab",
+  "source": "gov_zhan_jiang",
+  "source_name_zh": "湛江市政府网",
+  "source_name_en": "湛江 Government Portal",
+  "source_media_id": "gov-cn-prefecture-zhan_jiang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.zhanjiang.gov.cn/yaowen/content/post_2263729.html",
+  "title_zh": "湛江市十五届人大常委会召开第五十五次会议",
+  "title_en": "Zhanjiang Municipal People's Congress Standing Committee Holds 55th Session",
+  "summary_zh": "12月30日，湛江市十五届人大常委会召开第五十五次会议，听取审议现代化产业体系、海洋牧场、预算调整等报告，并决定召开市十六届人大一次会议。",
+  "summary_en": "On Dec 30, Zhanjiang's 15th Municipal People's Congress Standing Committee held its 55th session, hearing reports on the modern industrial system, marine economy, budget adjustment and other items.",
+  "body_zh": "12月30日，市十五届人大常委会召开第五十五次会议。市人大常委会副主任刘忠芳出席会议，副主任李更盛主持会议。市委常委、市人民政府副市长张仁建，市人民政府副市长、市公安局局长朱嘉伟，市纪委副书记、市监察委员会副主任刘勇，市中级人民法院副院长吴志勇，市人民检察院检察长曾翀等列席会议。\n会议听取市人民政府关于加快建设现代化产业体系工作情况的报告、关于“八五”普法工作情况的报告、关于全链条打造现代化海洋牧场助力海洋经济发展工作情况的报告、关于扩大普通高中办学资源情况的报告、关于体育产业发展工作情况的报告。\n会议听取审议市人民政府关于2026年民生实事项目完成情况的报告、关于市十五届人大七次会议代表建议办理工作情况的报告，并开展满意度测评；听取审议市人大常委会预算工作委员会关于《湛江市优化营商环境条例》立法后评估的报告；听取审议市人民政府关于2026年市级财政第二次预算调整方案的报告；听取审议市人大常委会代表资格审查委员会关于湛江市第十六届人大代表的代表资格审查报告。\n会议审议通过市人大常委会关于《〈湛江市优化营商环境条例〉立法后评估报告》的审议意见；审议通过关于批准2026年市级财政第二次预算调整方案的决议。\n会议审议通过关于召开湛江市第十六届人民代表大会第一次会议的决定、关于列席和邀请列席湛江市第十六届人民代表大会第一次会议人员的决定；审议通过关于湛江市第十六届人大代表的代表资格审查决议。\n文秋华 庞春敏",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-30",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "party",
+  "keywords": [
+    "现代化产业体系",
+    "海洋经济",
+    "营商环境",
+    "民生实事"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-GD-ZJ",
+      "name_zh": "湛江",
+      "name_en": "Zhanjiang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "现代化产业体系",
+      "name_en": "Modern Industrial System"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "海洋经济",
+      "name_en": "Marine Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "营商环境",
+      "name_en": "Business Environment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民生实事",
+      "name_en": "Livelihood Projects"
+    }
+  ],
+  "tags_zh": [
+    "湛江",
+    "现代化产业体系",
+    "海洋经济",
+    "营商环境",
+    "民生实事"
+  ],
+  "tags_en": [
+    "Zhanjiang",
+    "Modern Industrial System",
+    "Marine Economy",
+    "Business Environment",
+    "Livelihood Projects"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "刘忠芳"
+      },
+      {
+        "id": null,
+        "name_zh": "李更盛"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-ZJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261231-gov_zhan_jiang-b642ab",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

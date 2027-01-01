@@ -1,0 +1,128 @@
+{
+  "id": "20261231-gov_cn_yaowen-912385",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090183.htm",
+  "title_zh": "2027年全国两会召开时间公布：政协3月4日、人大3月5日在北京开幕",
+  "title_en": "2027 Two Sessions Dates Announced: CPPCC Opens March 4, NPC Opens March 5 in Beijing",
+  "summary_zh": "2026年12月31日，全国人大常委会会议表决通过决定，十四届全国人大五次会议于2027年3月5日在北京召开；全国政协主席会议建议十四届五次会议于2027年3月4日召开。",
+  "summary_en": "On December 31, 2026, the NPC Standing Committee approved a decision to convene the 5th Session of the 14th NPC on March 5, 2027 in Beijing, while the CPPCC chairpersons' meeting proposed opening its 5th Session on March 4, 2027.",
+  "body_zh": "全国人大常委会会议12月31日表决通过了关于召开十四届全国人大五次会议的决定。根据决定，十四届全国人大五次会议于2027年3月5日在北京召开。\n政协第十四届全国委员会日前召开主席会议，建议全国政协十四届五次会议于2027年3月4日在北京召开。（记者：刘硕、王鹏）",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "party",
+  "keywords": [
+    "全国两会",
+    "人大会议",
+    "政协会议"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "全国人大常委会",
+      "name_en": "NPC Standing Committee"
+    },
+    {
+      "kind": "institution",
+      "id": "CPPCC",
+      "name_zh": "全国政协",
+      "name_en": "National Committee of the CPPCC"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全国两会",
+      "name_en": "Two Sessions"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人大会议",
+      "name_en": "NPC Session"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "政协会议",
+      "name_en": "CPPCC Session"
+    }
+  ],
+  "tags_zh": [
+    "全国人大常委会",
+    "全国政协",
+    "北京",
+    "全国两会",
+    "人大会议",
+    "政协会议"
+  ],
+  "tags_en": [
+    "NPC Standing Committee",
+    "National Committee of the CPPCC",
+    "Beijing",
+    "Two Sessions",
+    "NPC Session",
+    "CPPCC Session"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CPPCC"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "全国人大常委会",
+        "name_en": "NPC Standing Committee"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261231-gov_cn_yaowen-912385",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090185.htm",
+      "title_zh": "全国政协主席会议建议2027年3月4日召开全国政协十四届五次会议",
+      "published_at": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "source": "qiushi",
+      "source_tier": 1,
+      "url": "https://www.qstheory.cn/20261231/4e04962d6eef41a1b48abb0c767c4d57/c.html",
+      "title_zh": "2027年全国两会召开时间公布",
+      "published_at": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "source": "paper_zhengjing",
+      "source_tier": 1,
+      "url": "https://www.thepaper.cn/newsDetail_forward_34824136",
+      "title_zh": "2027年全国两会召开时间来了",
+      "published_at": "2026-12-31T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

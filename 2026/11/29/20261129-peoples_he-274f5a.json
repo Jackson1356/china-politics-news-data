@@ -1,0 +1,101 @@
+{
+  "id": "20261129-peoples_he-274f5a",
+  "source": "peoples_he",
+  "source_name_zh": "人民网 河北",
+  "source_name_en": "People's Daily Hebei",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://he.people.com.cn/n2/2026/1129/c192235-41763993.html",
+  "title_zh": "河北省第十一次党代会主席团举行第四次会议",
+  "title_en": "Presidium of 11th Hebei Provincial Party Congress Holds Fourth Meeting",
+  "summary_zh": "11月28日下午，河北省第十一次党代会主席团举行第四次会议，罗文主持，通过十一届省委委员、省纪委委员正式候选人名单和省委候补委员预选候选人名单。",
+  "summary_en": "On the afternoon of Nov 28, the presidium of the 11th Hebei Provincial Party Congress held its fourth meeting, chaired by Luo Wen, approving the final candidate lists for the new provincial Party committee and discipline inspection commission.",
+  "body_zh": "河北省第十一次党代会主席团举行第四次会议\n省第十一次党代会主席团举行第四次会议\n罗文主持会议\n通过十一届省委委员、省纪委委员正式候选人名单和省委候补委员预选候选人名单\n11月28日下午，中国共产党河北省第十一次代表大会主席团举行第四次会议。\n会议由罗文同志主持。\n大会主席团成员共82名，实际到会82名，符合规定人数。\n会议听取总监票人关于预选十一届省委委员、省纪委委员结果的报告，通过十一届省委委员、省纪委委员正式候选人名单，通过十一届省委候补委员预选候选人名单。（记者刘冉、霍相博）",
+  "image_url": null,
+  "published_at": "2026-11-29T12:00:00+00:00",
+  "event_date": "2026-11-28",
+  "ingested_at": "2026-11-29T12:35:52Z",
+  "topic": "party",
+  "keywords": [
+    "党代会",
+    "换届选举",
+    "人事安排"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "luo-wen",
+      "name_zh": "罗文",
+      "name_en": "Luo Wen"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HE",
+      "name_zh": "河北",
+      "name_en": "Hebei"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会",
+      "name_en": "Party Congress"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "换届选举",
+      "name_en": "Leadership Election"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人事安排",
+      "name_en": "Personnel Arrangements"
+    }
+  ],
+  "tags_zh": [
+    "罗文",
+    "河北",
+    "党代会",
+    "换届选举",
+    "人事安排"
+  ],
+  "tags_en": [
+    "Luo Wen",
+    "Hebei",
+    "Party Congress",
+    "Leadership Election",
+    "Personnel Arrangements"
+  ],
+  "entities": {
+    "politicians": [
+      "luo-wen"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HE"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261129-peoples_he-274f5a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "peoples_he",
+      "source_tier": 3,
+      "url": "http://he.people.com.cn/n2/2026/1129/c192235-41763994.html",
+      "title_zh": "河北省第十一次党代会主席团举行第五次会议",
+      "published_at": "2026-11-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

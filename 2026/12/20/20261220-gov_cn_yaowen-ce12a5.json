@@ -1,0 +1,83 @@
+{
+  "id": "20261220-gov_cn_yaowen-ce12a5",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089392.htm",
+  "title_zh": "2027“@国务院 我为政府工作报告提建议”网民建言征集活动启动",
+  "title_en": "China Launches Online Public Consultation for the 2027 Government Work Report",
+  "summary_zh": "中国政府网自2026年12月20日起至2027年全国两会期间联合多家网络平台，征集网民对2027年《政府工作报告》及政府工作的意见建议。",
+  "summary_en": "From December 20, 2026 until the 2027 National People's Congress sessions, the Chinese government portal and partner platforms will collect public suggestions on the 2027 Government Work Report and government work.",
+  "body_zh": "对政府工作，你怎么看？希望怎么干？期待一份怎样的2027年《政府工作报告》？即日起至2027年全国两会期间，中国政府网（www.gov.cn）联合多家网络平台开展\n“@国务院 我为政府工作报告提建议”网民建言征集活动\n，听取网民对《政府工作报告》和政府工作的建议意见。\n欢迎@国务院，感谢你的参与。",
+  "image_url": null,
+  "published_at": "2026-12-20T12:00:00+00:00",
+  "event_date": "2026-12-20",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "party",
+  "keywords": [
+    "政府工作报告",
+    "网民建言",
+    "公众参与"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "政府工作报告",
+      "name_en": "Government Work Report"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "网民建言",
+      "name_en": "Public Consultation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "公众参与",
+      "name_en": "Public Participation"
+    }
+  ],
+  "tags_zh": [
+    "国务院",
+    "政府工作报告",
+    "网民建言",
+    "公众参与"
+  ],
+  "tags_en": [
+    "State Council",
+    "Government Work Report",
+    "Public Consultation",
+    "Public Participation"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261220-gov_cn_yaowen-ce12a5",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

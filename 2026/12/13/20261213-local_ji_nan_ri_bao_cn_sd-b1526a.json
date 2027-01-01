@@ -1,0 +1,92 @@
+{
+  "id": "20261213-local_ji_nan_ri_bao_cn_sd-b1526a",
+  "source": "local_ji_nan_ri_bao_cn_sd",
+  "source_name_zh": "济南日报",
+  "source_name_en": "济南日报",
+  "source_media_id": "cac-cn-sd-0a2a8429e2",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-SD",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://news.e23.cn/content/2026-12-13/2026C1300186.html",
+  "title_zh": "以国之名 悼我同胞",
+  "title_en": "In the Name of the Nation, Mourning Our Fallen Compatriots",
+  "summary_zh": "12月13日南京大屠杀死难者国家公祭日，新华社新媒体中心推出短片，呼吁铭记历史、捍卫和平，以国之名悼念罹难同胞。",
+  "summary_en": "On Dec 13, China's National Memorial Day for Nanjing Massacre Victims, Xinhua's new media center released a short video urging the public to remember history, defend peace and mourn the victims in the name of the nation.",
+  "body_zh": "“忘记历史就意味着背叛，否认罪责就意味着重犯。”2014年，习近平总书记在首个南京大屠杀死难者国家公祭仪式上强调。 12月13日是南京大屠杀死难者国家公祭日。让我们铭记历史，捍卫和平，以国之名，悼念罹难同胞! 策划：石锋 吴丹 统筹：黄庆华 周年钧 编导/制作：李丽洋 新华社新媒体中心制作 新华社出品",
+  "image_url": null,
+  "published_at": "2026-12-13T12:00:00+00:00",
+  "event_date": "2026-12-13",
+  "ingested_at": "2026-12-13T18:01:34Z",
+  "topic": "party",
+  "keywords": [
+    "南京大屠杀死难者国家公祭日",
+    "铭记历史",
+    "捍卫和平"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "XINHUA",
+      "name_zh": "新华社",
+      "name_en": "Xinhua News Agency"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "南京大屠杀死难者国家公祭日",
+      "name_en": "National Memorial Day for Nanjing Massacre Victims"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "铭记历史",
+      "name_en": "Remembering History"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "捍卫和平",
+      "name_en": "Defending Peace"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "新华社",
+    "南京大屠杀死难者国家公祭日",
+    "铭记历史",
+    "捍卫和平",
+    "习近平"
+  ],
+  "tags_en": [
+    "Xinhua News Agency",
+    "National Memorial Day for Nanjing Massacre Victims",
+    "Remembering History",
+    "Defending Peace"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [
+      "XINHUA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261213-local_ji_nan_ri_bao_cn_sd-b1526a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

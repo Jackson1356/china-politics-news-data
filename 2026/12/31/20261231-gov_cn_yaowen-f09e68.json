@@ -1,0 +1,118 @@
+{
+  "id": "20261231-gov_cn_yaowen-f09e68",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090211.htm",
+  "title_zh": "李强签署国务院令 公布《国务院关于修改和废止部分行政法规的决定》",
+  "title_en": "Li Qiang Signs State Council Decree on Amending and Repealing Certain Administrative Regulations",
+  "summary_zh": "国务院总理李强日前签署国务院令，公布修改和废止部分行政法规的决定：对12部行政法规部分条款予以修改，并废止《建设项目环境保护管理条例》，自公布之日起施行。",
+  "summary_en": "Chinese Premier Li Qiang signed a State Council decree amending 12 administrative regulations and repealing the Regulation on Environmental Protection of Construction Projects, effective upon publication.",
+  "body_zh": "李强签署国务院令\n公布《国务院关于修改和废止部分行政法规的决定》\n新华社北京12月31日电 国务院总理李强日前签署国务院令，公布《国务院关于修改和废止部分行政法规的决定》，自公布之日起施行。\n为全面有效贯彻实施《中华人民共和国生态环境法典》，确保生态环境法律制度体系逻辑统一、规则协调，国务院对涉及的行政法规开展集中清理。在2026年8月8日第一批次一揽子修改12部、废止3部行政法规的基础上，国务院对涉及的行政法规开展第二批次集中清理，决定对12部行政法规的部分条款予以修改，废止《建设项目环境保护管理条例》。\n修改《防止拆船污染环境管理条例》、《排污许可管理条例》等行政法规，相关行政法规中引用的法律已被生态环境法典废止的，相应将引用的法律名称统一修改为生态环境法典；相关行政法规中关于生态环境保护管理要求、法律责任等具体事项的规定与生态环境法典不一致的，按照生态环境法典的规定作相应修改；落实生态环境法典相关制度要求，根据生态环境保护实际需要进一步补充完善相关管理措施；将相关行政法规中使用的基本概念表述与生态环境法典统一起来。\n废止《建设项目环境保护管理条例》，更好适应高质量发展和生态文明建设的新要求。",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "economy",
+  "keywords": [
+    "行政法规清理",
+    "生态环境法典",
+    "生态文明建设"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "li-qiang",
+      "name_zh": "李强",
+      "name_en": "Li Qiang"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "行政法规清理",
+      "name_en": "Administrative Regulation Review"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "生态环境法典",
+      "name_en": "Ecological Environment Code"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "生态文明建设",
+      "name_en": "Ecological Civilization"
+    }
+  ],
+  "tags_zh": [
+    "李强",
+    "国务院",
+    "北京",
+    "行政法规清理",
+    "生态环境法典",
+    "生态文明建设"
+  ],
+  "tags_en": [
+    "Li Qiang",
+    "State Council",
+    "Beijing",
+    "Administrative Regulation Review",
+    "Ecological Environment Code",
+    "Ecological Civilization"
+  ],
+  "entities": {
+    "politicians": [
+      "li-qiang"
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261231-cpcnews-bb20a8",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_le_shan",
+      "source_tier": 4,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090211.htm",
+      "title_zh": "李强签署国务院令 公布《国务院关于修改和废止部分行政法规的决定》",
+      "published_at": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "source": "cpcnews",
+      "source_tier": null,
+      "url": "http://cpc.people.com.cn/n1/2027/0101/c64094-40861742.html",
+      "title_zh": "李强签署国务院令 公布修改和废止部分行政法规的决定",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

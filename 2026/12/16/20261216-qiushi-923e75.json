@@ -1,0 +1,128 @@
+{
+  "id": "20261216-qiushi-923e75",
+  "source": "qiushi",
+  "source_name_zh": "求是网",
+  "source_name_en": "Qiushi Theory",
+  "source_media_id": "qiushi",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://www.qstheory.cn/20261216/027d6ecb83db4f32a99b4e02f38fb066/c.html",
+  "title_zh": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+  "title_en": "Xi Jinping Sends Condolence Message to Serbian Acting President Ćupić Over Military Factory Explosion",
+  "summary_zh": "12月14日，国家主席习近平就塞尔维亚奥布雷诺瓦茨市国防军工厂爆炸造成重大伤亡向塞代总统丘皮奇致慰问电，表示深切哀悼。",
+  "summary_en": "On Dec 14, President Xi Jinping sent a condolence message to Serbia's acting president Ćupić over the explosion at a defense factory in Obrenovac that caused heavy casualties.",
+  "body_zh": "新华社北京12月16日电 12月14日，国家主席习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电。\n习近平表示，惊悉塞尔维亚奥布雷诺瓦茨市不幸发生国防军工厂爆炸事故，造成重大人员伤亡。我谨代表中国政府和中国人民，对遇难者表示深切哀悼，向遇难者家属致以诚挚慰问。祝愿伤者早日康复。\n网站编辑 -\n高淑雅\n张盼 审核 - 郭斐然",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-14",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "foreign",
+  "keywords": [
+    "慰问电",
+    "中塞关系",
+    "人道主义关怀"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "丘皮奇",
+      "name_en": "Ćupić"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "塞尔维亚",
+      "name_en": "Serbia"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "慰问电",
+      "name_en": "Condolence Message"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中塞关系",
+      "name_en": "China-Serbia Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人道主义关怀",
+      "name_en": "Humanitarian Condolence"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "丘皮奇",
+    "塞尔维亚",
+    "慰问电",
+    "中塞关系",
+    "人道主义关怀"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "Ćupić",
+    "Serbia",
+    "Condolence Message",
+    "China-Serbia Relations",
+    "Humanitarian Condolence"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261216-gov_xi_an-16992c",
+  "is_cluster_canonical": false,
+  "also_covered_by": [
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://tv.cctv.com/2026/12/16/VIDE6AbVgRdHjfv7eDpiJcwz261216.shtml",
+      "title_zh": "[视频]习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统致慰问电",
+      "published_at": "2026-12-16T12:00:00+00:00"
+    },
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089167.htm",
+      "title_zh": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+      "published_at": "2026-12-16T12:00:00+00:00"
+    },
+    {
+      "source": "gov_xi_an",
+      "source_tier": 4,
+      "url": "https://www.xa.gov.cn/xw/jrgz/2133143621363314690.html",
+      "title_zh": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+      "published_at": "2026-12-16T12:00:00+00:00"
+    },
+    {
+      "source": "cpcnews",
+      "source_tier": 1,
+      "url": "http://cpc.people.com.cn/n1/2026/1217/c64094-40852925.html",
+      "title_zh": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+      "published_at": "2026-12-17T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

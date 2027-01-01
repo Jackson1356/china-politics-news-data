@@ -1,0 +1,101 @@
+{
+  "id": "20261231-chinanews_gn-ed62e5",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-31/10757982.shtml",
+  "title_zh": "国防部：积极开展国防教育 让居安思危的清醒根植心底",
+  "title_en": "Defense Ministry: Actively Promote National Defense Education to Keep Vigilance Against Danger Deeply Rooted",
+  "summary_zh": "12月31日，中国国防部在北京举行例行记者会，新闻发言人张晓刚表示将积极开展国防教育，营造关心、热爱、建设、保卫国防的社会氛围。",
+  "summary_en": "On December 31, China's Ministry of National Defense held its regular press conference in Beijing, where spokesperson Zhang Xiaogang said the ministry will actively promote national defense education to foster public support for national defense.",
+  "body_zh": "国防部：积极开展国防教育 让居安思危的清醒根植心底\n中新网北京12月31日电 (刘梦青 李纯)12月31日，中国国防部举行例行记者会，国防部新闻发言人张晓刚答记者问。\n张晓刚说，“军民团结如一人，试看天下谁能敌”，是永远颠扑不破的真理。我们的军队是人民军队，我们的国防是全民国防。人民军队在发展壮大的历史进程中，积淀形成了一系列伟大精神谱系，新时代应大力宣传习近平强军思想和新时代强军实践，充分释放红色资源育人化人效能，发挥军史场馆、师资力量、装备设施等资源优势，丰富拓展军营开放活动，积极开展国防教育，在全社会持续营造关心国防、热爱国防、建设国防、保卫国防的浓厚氛围，让居安思危的清醒根植心底，把家国情怀涵养得更加深厚，为实现中国梦强军梦凝聚强大力量。(完)\n国内新闻精选：\n- 2026年12月31日 16:12:24\n- 2026年12月31日 15:54:31\n- 2026年12月31日 14:24:07\n- 2026年12月31日 11:22:24\n- 2026年12月31日 09:01:37\n- 2026年12月31日 08:11:32\n- 2026年12月30日 11:22:29\n- 2026年12月30日 07:47:28\n- 2026年12月29日 16:43:03\n- 2026年12月29日 14:32:57",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "party",
+  "keywords": [
+    "国防教育",
+    "全民国防",
+    "强军思想"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MOD",
+      "name_zh": "国防部",
+      "name_en": "Ministry of National Defense"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国防教育",
+      "name_en": "National Defense Education"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全民国防",
+      "name_en": "All-People National Defense"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "强军思想",
+      "name_en": "Strong Military Thought"
+    }
+  ],
+  "tags_zh": [
+    "国防部",
+    "北京",
+    "国防教育",
+    "全民国防",
+    "强军思想"
+  ],
+  "tags_en": [
+    "Ministry of National Defense",
+    "Beijing",
+    "National Defense Education",
+    "All-People National Defense",
+    "Strong Military Thought"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MOD"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261231-chinanews_gn-ed62e5",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "chinanews_gn",
+      "source_tier": 1,
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758012.shtml",
+      "title_zh": "国防部：“台独”是绝路，外人靠不住，统一挡不住",
+      "published_at": "2026-12-31T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

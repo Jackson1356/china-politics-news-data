@@ -1,0 +1,92 @@
+{
+  "id": "20270101-qianlong-3d13f5",
+  "source": "qianlong",
+  "source_name_zh": "千龙网",
+  "source_name_en": "Qianlong (Beijing)",
+  "source_media_id": "qianlong",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://china.qianlong.com/2027/0101/8770124.shtml",
+  "title_zh": "新中国人民银行法多方面完善中央银行制度",
+  "title_en": "New PBOC Law Improves Central Banking System in Multiple Aspects",
+  "summary_zh": "12月31日，中国人民银行介绍，新修改的《中国人民银行法》将于2027年4月1日施行，在货币政策、宏观审慎、数字人民币等方面完善中央银行制度。",
+  "summary_en": "On Dec 31, the People's Bank of China said the amended Law of the PRC on the People's Bank of China will take effect on April 1, 2027, improving the central banking system in monetary policy, macroprudential regulation and digital RMB.",
+  "body_zh": "12月31日，记者从中国人民银行了解到，新修改的《中华人民共和国中国人民银行法》将于2027年4月1日施行，新中国人民银行法在多个方面完善了中央银行制度。\n新中国人民银行法坚持党中央对金融工作的集中统一领导，明确中央银行工作总体要求。按照维护币值稳定和金融稳定双目标，健全货币政策和宏观审慎政策双支柱调控框架。明确中国人民银行实施宏观信贷调控，引导金融服务实体经济。规定中国人民银行会同国务院有关部门制定宏观审慎政策，监测评估金融体系的整体稳健性，防范处置系统性金融风险。加强对金融市场的宏观调控和管理，健全对金融基础设施的监管，促进金融市场稳健发展。明确数字人民币的法律地位。加强货币、支付、征信、反洗钱等监管。对有关违法行为设置更为严格的法律责任，提高违法成本。",
+  "image_url": null,
+  "published_at": "2027-01-01T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "economy",
+  "keywords": [
+    "中央银行制度",
+    "货币政策",
+    "数字人民币",
+    "金融稳定"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "PBOC",
+      "name_zh": "中国人民银行",
+      "name_en": "People's Bank of China"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中央银行制度",
+      "name_en": "Central Banking System"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "货币政策",
+      "name_en": "Monetary Policy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数字人民币",
+      "name_en": "Digital RMB"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "金融稳定",
+      "name_en": "Financial Stability"
+    }
+  ],
+  "tags_zh": [
+    "中国人民银行",
+    "中央银行制度",
+    "货币政策",
+    "数字人民币",
+    "金融稳定"
+  ],
+  "tags_en": [
+    "People's Bank of China",
+    "Central Banking System",
+    "Monetary Policy",
+    "Digital RMB",
+    "Financial Stability"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "PBOC"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20270101-qianlong-3d13f5",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

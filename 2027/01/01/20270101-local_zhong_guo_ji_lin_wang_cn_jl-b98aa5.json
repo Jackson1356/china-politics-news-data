@@ -1,0 +1,100 @@
+{
+  "id": "20270101-local_zhong_guo_ji_lin_wang_cn_jl-b98aa5",
+  "source": "local_zhong_guo_ji_lin_wang_cn_jl",
+  "source_name_zh": "中国吉林网",
+  "source_name_en": "中国吉林网",
+  "source_media_id": "cac-cn-jl-6505f31674",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-JL",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.cnjiwang.com/gj/202701/4113185.html",
+  "title_zh": "商务部：坚决反对美2026年网联汽车安全法案 将适时公布反制措施",
+  "title_en": "MOFCOM Strongly Opposes US 2026 Connected Vehicle Security Bill, Vows Countermeasures in Due Course",
+  "summary_zh": "商务部新闻发言人1月1日回应美方推动2026年网联汽车安全法案，指出美方做法属单边主义、保护主义，中方坚决反对并将适时公布反制措施。",
+  "summary_en": "A MOFCOM spokesperson on January 1 rejected the US push for a 2026 connected vehicle security bill as unilateral and protectionist, saying China firmly opposes it and will announce countermeasures in due course.",
+  "body_zh": "答：我们注意到有关情况。此前中方已多次充分表达对该法案的严正立场。中方重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。对美国国会执意推动出台相关法案我们坚决反对，将坚决采取反制措施，坚定维护国家主权、安全、发展利益，切实保护中国企业的正当权益。中方将适时公布反制措施。\n初审：  赵新\n复审：  张彦梅\n终审：  朱宝明\n吉网新闻热线：0431-82902222",
+  "image_url": null,
+  "published_at": "2027-01-01T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "foreign",
+  "keywords": [
+    "单边主义",
+    "贸易保护主义",
+    "反制措施",
+    "网联汽车安全"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MOFCOM",
+      "name_zh": "商务部",
+      "name_en": "Ministry of Commerce"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "单边主义",
+      "name_en": "Unilateralism"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "贸易保护主义",
+      "name_en": "Trade Protectionism"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "反制措施",
+      "name_en": "Countermeasures"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "网联汽车安全",
+      "name_en": "Connected Vehicle Security"
+    }
+  ],
+  "tags_zh": [
+    "商务部",
+    "单边主义",
+    "贸易保护主义",
+    "反制措施",
+    "网联汽车安全"
+  ],
+  "tags_en": [
+    "Ministry of Commerce",
+    "Unilateralism",
+    "Trade Protectionism",
+    "Countermeasures",
+    "Connected Vehicle Security"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MOFCOM"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 3,
+  "cluster_id": "evt-20270101-local_zhong_guo_ji_lin_wang_cn_jl-b98aa5",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "bjnews",
+      "source_tier": 4,
+      "url": "https://www.bjnews.com.cn/detail/1798776079129048.html",
+      "title_zh": "商务部：坚决反对美2026年网联汽车安全法案 将适时公布反制措施",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

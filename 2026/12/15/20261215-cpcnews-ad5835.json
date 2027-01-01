@@ -1,0 +1,118 @@
+{
+  "id": "20261215-cpcnews-ad5835",
+  "source": "cpcnews",
+  "source_name_zh": "中国共产党新闻网",
+  "source_name_en": "CPC News",
+  "source_media_id": "cpc_news",
+  "source_admin_level": "central",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://cpc.people.com.cn/n1/2026/1215/c64094-40851998.html",
+  "title_zh": "刘国中：高质量完成第四次全国农业普查任务",
+  "title_en": "Liu Guozhong: Complete the Fourth National Agricultural Census with High Quality",
+  "summary_zh": "12月15日，第四次全国农业普查工作视频会议在北京召开，国务院副总理刘国中出席并讲话，要求依法科学开展普查、确保数据真实准确。",
+  "summary_en": "On December 15, the video conference on the Fourth National Agricultural Census was held in Beijing, where Vice Premier Liu Guozhong spoke and urged lawful, scientific census work with accurate data.",
+  "body_zh": "新华社北京12月15日电 第四次全国农业普查工作视频会议12月15日召开，中共中央政治局委员、国务院副总理刘国中出席会议并讲话。他强调，要深入学习贯彻习近平总书记重要指示精神和党的二十届五中全会精神，贯彻落实党中央、国务院决策部署，切实增强责任意识，坚持依法普查、科学普查、为民普查，高质量完成第四次全国农业普查任务，为推进乡村全面振兴、加快农业农村现代化提供有力支撑。\n刘国中强调，第四次全国农业普查是一项重大国情国力调查。要严格执行统计法和农业普查条例相关规定，保障普查人员法定职权，保护普查对象合法权益，科学有效推进普查工作。要认真落实普查方案，精心组织现场登记，加强普查人员培训管理，优化普查登记方式。要坚持数据质量第一原则，强化各环节数据质量管控，确保普查数据真实准确、完整可信。要创新普查方式方法，扎实开展抽样调查，深化遥感测量技术应用，提升数智化水平。要加强普查成果应用，强化数据分析，依法做好数据发布和解读工作。\n刘国中强调，农业普查是一项系统工程，各地区、各部门、各级普查机构要加强组织领导，落实普查保障，搞好宣传动员，强化纪律作风，扎实做好第四次全国农业普查组织实施工作。",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-15",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "economy",
+  "keywords": [
+    "农业普查",
+    "乡村振兴",
+    "农业农村现代化"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "liu-guozhong",
+      "name_zh": "刘国中",
+      "name_en": "Liu Guozhong"
+    },
+    {
+      "kind": "institution",
+      "id": "STATE-COUNCIL",
+      "name_zh": "国务院",
+      "name_en": "State Council"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "农业普查",
+      "name_en": "Agricultural Census"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "乡村振兴",
+      "name_en": "Rural Revitalization"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "农业农村现代化",
+      "name_en": "Agricultural and Rural Modernization"
+    }
+  ],
+  "tags_zh": [
+    "刘国中",
+    "国务院",
+    "北京",
+    "农业普查",
+    "乡村振兴",
+    "农业农村现代化"
+  ],
+  "tags_en": [
+    "Liu Guozhong",
+    "State Council",
+    "Beijing",
+    "Agricultural Census",
+    "Rural Revitalization",
+    "Agricultural and Rural Modernization"
+  ],
+  "entities": {
+    "politicians": [
+      "liu-guozhong"
+    ],
+    "institutions": [
+      "STATE-COUNCIL"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261215-cpcnews-ad5835",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "xinhua_leaders",
+      "source_tier": 1,
+      "url": "https://www.news.cn/politics/leaders/20261215/e5734499298b43efa1f5cb4e14a1e95b/c.html",
+      "title_zh": "刘国中在第四次全国农业普查工作视频会议上强调 高质量完成第四次全国农业普查任务",
+      "published_at": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089030.htm",
+      "title_zh": "刘国中在第四次全国农业普查工作视频会议上强调 高质量完成第四次全国农业普查任务",
+      "published_at": "2026-12-15T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

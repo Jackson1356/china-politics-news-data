@@ -1,0 +1,92 @@
+{
+  "id": "20261216-bjnews-7552eb",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1797423846129011.html",
+  "title_zh": "新闻发言人名录“上新”，国防部第二位“80后”发言人来了",
+  "title_en": "New Spokesperson Roster Released; Defense Ministry Gets Its Second Post-80s Spokesperson",
+  "summary_zh": "12月16日，国务院新闻办公室发布《中央国家机关和地方2027年新闻发言人名录》，国防部新闻局副局长陈曦为国防部新增发言人。",
+  "summary_en": "On December 16, the State Council Information Office released the 2027 spokesperson roster for central and local government agencies, adding Chen Xi, deputy director of the Defense Ministry's information bureau, as a new Defense Ministry spokesperson.",
+  "body_zh": "新京报讯（记者陈璐）12月16日，国务院新闻办公室官网发布《中央国家机关和地方2027年新闻发言人名录》。名录显示，国防部新闻发言人为国防部新闻局局长张晓刚、国防部新闻局副局长蒋斌和国防部新闻局副局长陈曦。\n与2026年新闻发言人名录相比，国防部新闻局副局长陈曦为2027年名录中新增的新闻发言人。今年6月，陈曦首次亮相国防部新闻记者会，是中国国防部第十位新闻发言人，也是该部门第二位“80后”新闻发言人。\n公开资料显示，陈曦，1983年出生。2001年考入原解放军国际关系学院，2008年硕士研究生毕业后历任参谋、干事，2025年12月任中央军委国际军事合作办公室新闻局副局长、陆军大校军衔。\n在陈曦以新闻发言人身份亮相的首场国防部记者会中，他围绕军事关系、安全局势、海洋权益等热点话题做出了回应。在最新的一场国防部例行记者会中，陈曦对于台计划建造1320艘自杀式无人艇一事做出回应，他提到，解放军始终是捍卫祖国无坚不摧的强大力量，“‘台独’武装妄图靠几件装备‘以武拒统’，完全是蚍蜉撼树，不自量力。”\n自2025年4月起，中国国防部例行信息发布的频次增至每月3次，更及时、全面地介绍中国国防和军队建设发展情况，回应各方关切。",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-16",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "personnel",
+  "keywords": [
+    "新闻发言人制度",
+    "国防信息发布",
+    "干部履新"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "SCIO",
+      "name_zh": "国务院新闻办公室",
+      "name_en": "State Council Information Office"
+    },
+    {
+      "kind": "institution",
+      "id": "MOD",
+      "name_zh": "国防部",
+      "name_en": "Ministry of National Defense"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新闻发言人制度",
+      "name_en": "Spokesperson System"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国防信息发布",
+      "name_en": "Defense Information Release"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "干部履新",
+      "name_en": "New Appointment"
+    }
+  ],
+  "tags_zh": [
+    "国务院新闻办公室",
+    "国防部",
+    "新闻发言人制度",
+    "国防信息发布",
+    "干部履新"
+  ],
+  "tags_en": [
+    "State Council Information Office",
+    "Ministry of National Defense",
+    "Spokesperson System",
+    "Defense Information Release",
+    "New Appointment"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "SCIO",
+      "MOD"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261216-bjnews-7552eb",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

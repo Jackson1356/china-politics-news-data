@@ -1,0 +1,83 @@
+{
+  "id": "20261226-gov_cn_yaowen-d44558",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089785.htm",
+  "title_zh": "今年以来全国省际贸易持续向好",
+  "title_en": "China's Inter-Provincial Trade Continues to Improve This Year",
+  "summary_zh": "国家税务总局的发票数据显示，今年前11个月，全国省际贸易销售额占比升至41.4%，跨省异地销售经营主体户数同比增长10%，全国统一大市场建设稳步推进。",
+  "summary_en": "Invoicing data from the State Taxation Administration show that in the first 11 months of this year, inter-provincial trade accounted for 41.4% of total sales, while the number of tax-registered entities selling across provinces rose 10% year on year, as China's unified national market takes shape.",
+  "body_zh": "国家税务总局发布的最新发票数据显示，今年以来，全国省际贸易持续向好，国内区域间商品要素流动更加顺畅，全国统一大市场建设稳步推进。\n前11个月，省际贸易销售额占全部销售额的比重为41.4%，同比提高0.3个百分点。其中，先进制造业省际贸易增长较快，集成电路、锂离子电池、电子专用材料省际销售额同比分别增长57.8%、43.1%和71.3%。\n同时，跨省异地销售经营主体户数较快增长。前11个月，全国跨省异地销售的涉税经营主体户数同比增长10%，占发生销售行为总户数的比重为58.7%，较去年同期提高1.8个百分点。交通物流省际运输也在稳步增长。前11个月，交通运输仓储和邮政业省际销售额同比增长9.1%，快于同行业销售额总体增速0.7个百分点。",
+  "image_url": null,
+  "published_at": "2026-12-26T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "economy",
+  "keywords": [
+    "省际贸易",
+    "全国统一大市场",
+    "先进制造业"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "STA",
+      "name_zh": "国家税务总局",
+      "name_en": "State Taxation Administration"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "省际贸易",
+      "name_en": "Inter-Provincial Trade"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全国统一大市场",
+      "name_en": "Unified National Market"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "先进制造业",
+      "name_en": "Advanced Manufacturing"
+    }
+  ],
+  "tags_zh": [
+    "国家税务总局",
+    "省际贸易",
+    "全国统一大市场",
+    "先进制造业"
+  ],
+  "tags_en": [
+    "State Taxation Administration",
+    "Inter-Provincial Trade",
+    "Unified National Market",
+    "Advanced Manufacturing"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "STA"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261226-gov_cn_yaowen-d44558",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "20261219-local_zhong_guo_jiang_su_wang_cn_js-0c87ff",
+  "source": "local_zhong_guo_jiang_su_wang_cn_js",
+  "source_name_zh": "中国江苏网",
+  "source_name_en": "中国江苏网",
+  "source_media_id": "cac-cn-js-97d8bc0710",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-JS",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://jsnews.jschina.com.cn/jsyw/202612/t20261219_s6b25d122e4b08ab734a4a307.shtml",
+  "title_zh": "江苏部署雨雪冰冻天气防范应对工作",
+  "title_en": "Jiangsu Deploys Measures to Guard Against Rain, Snow and Freezing Weather",
+  "summary_zh": "12月18日，江苏省委书记信长星就雨雪冰冻天气防范应对再次提出要求，省长刘小涛赴省应急指挥中心检查调度，部署交通保畅、能源保供、隐患排查及考试期间保障等工作。",
+  "summary_en": "On Dec 18, Jiangsu Party Secretary Xin Changxing issued fresh requirements and Governor Liu Xiaotao inspected the provincial emergency command center to coordinate responses to rain, snow and freezing weather, covering transport, energy supply, hazard checks and exam-period safety.",
+  "body_zh": "交汇点讯 日前，我省迎来大范围雨雪冰冻天气，省委、省政府高度重视，持续调度部署防范应对工作。12月18日，省委书记信长星对防范应对工作再次提出要求，省长刘小涛到省应急指挥中心检查调度。\n在检查调度时，刘小涛指出，要积极应对冰雪天气，压紧压实各级责任，紧盯重点领域排查风险隐患，广泛动员群众做好防范应对。强化硕士研究生招生考试期间交通出行保障和考场安全防护，用心用情做好服务，确保考试平安有序。\n按照省委、省政府部署，全省各地各部门聚焦交通保畅、能源保供、隐患排查、农业防灾、民生保障等方面，进一步压紧压实责任、落细落实措施，全力防范应对雨雪冰冻天气。\n新华日报·交汇点记者 黄伟 王拓",
+  "image_url": null,
+  "published_at": "2026-12-19T12:00:00+00:00",
+  "event_date": "2026-12-18",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "welfare",
+  "keywords": [
+    "雨雪冰冻天气防范",
+    "应急管理",
+    "民生保障"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xin-changxing",
+      "name_zh": "信长星",
+      "name_en": "Xin Changxing"
+    },
+    {
+      "kind": "person",
+      "id": "liu-xiaotao",
+      "name_zh": "刘小涛",
+      "name_en": "Liu Xiaotao"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS",
+      "name_zh": "江苏",
+      "name_en": "Jiangsu"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "雨雪冰冻天气防范",
+      "name_en": "Rain, Snow and Freezing Weather Response"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "应急管理",
+      "name_en": "Emergency Management"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民生保障",
+      "name_en": "Public Welfare Guarantee"
+    }
+  ],
+  "tags_zh": [
+    "信长星",
+    "刘小涛",
+    "江苏",
+    "雨雪冰冻天气防范",
+    "应急管理",
+    "民生保障"
+  ],
+  "tags_en": [
+    "Xin Changxing",
+    "Liu Xiaotao",
+    "Jiangsu",
+    "Rain, Snow and Freezing Weather Response",
+    "Emergency Management",
+    "Public Welfare Guarantee"
+  ],
+  "entities": {
+    "politicians": [
+      "xin-changxing",
+      "liu-xiaotao"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261219-local_zhong_guo_jiang_su_wang_cn_js-0c87ff",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_chang_zhou",
+      "source_tier": 4,
+      "url": "https://www.jiangsu.gov.cn/art/2026/12/19/art_60096_11877081.html",
+      "title_zh": "江苏省人民政府 要闻关注 我省部署雨雪冰冻天气防范应对工作",
+      "published_at": "2026-12-19T12:00:00+00:00"
+    },
+    {
+      "source": "gov_yan_cheng",
+      "source_tier": 4,
+      "url": "http://www.jiangsu.gov.cn/art/2026/12/19/art_60096_11877081.html",
+      "title_zh": "江苏省人民政府 要闻关注 我省部署雨雪冰冻天气防范应对工作",
+      "published_at": "2026-12-19T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

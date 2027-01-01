@@ -1,0 +1,115 @@
+{
+  "id": "20261229-local_ji_nan_ri_bao_cn_sd-e952b0",
+  "source": "local_ji_nan_ri_bao_cn_sd",
+  "source_name_zh": "济南日报",
+  "source_name_en": "济南日报",
+  "source_media_id": "cac-cn-sd-0a2a8429e2",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-SD",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://news.e23.cn/jnnews/2026-12-29/2026C2900024.html",
+  "title_zh": "刘强会见山东重工集团客人",
+  "title_en": "Liu Qiang Meets Delegation from Shandong Heavy Industry Group",
+  "summary_zh": "12月28日，济南市委书记刘强会见山东重工集团董事长王志坚一行，就做强汽车产业链、推进新能源智能制造交换意见，并签署战略合作框架协议。",
+  "summary_en": "On Dec 28, Jinan Party Secretary Liu Qiang met Wang Zhijian, chairman of Shandong Heavy Industry Group; the two sides discussed cooperation and signed a strategic framework agreement.",
+  "body_zh": "刘强会见山东重工集团客人\n本报12月28日讯(记者 王端鹏 丁梅浩)今天，市委书记刘强在龙奥大厦会见了山东重工集团党委书记、董事长王志坚一行。\n刘强、王志坚分别介绍了济南市和山东重工集团发展情况，围绕做强汽车产业链、推进新能源智能制造等方面合作交换了意见。双方表示，将充分发挥各自优势，深化政企战略协同，进一步加强“十五五”时期重大项目谋划建设，放大“链主”企业引领效应，携手推动济南制造业数智赋能和绿色低碳转型。\n会见后，济南市、山东重工集团签署战略合作框架协议，章丘区、潍柴集团签署济南新能源动力产业园项目投资协议。\n市领导杨丽、马志勇参加活动。\n新闻排行\n进入新闻中心",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-28",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "economy",
+  "keywords": [
+    "战略合作",
+    "汽车产业链",
+    "新能源智能制造",
+    "绿色低碳转型"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "liu-qiang-jinan",
+      "name_zh": "刘强",
+      "name_en": "Liu Qiang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-JN",
+      "name_zh": "济南",
+      "name_en": "Jinan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "战略合作",
+      "name_en": "Strategic Cooperation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "汽车产业链",
+      "name_en": "Automotive Industry Chain"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源智能制造",
+      "name_en": "New Energy and Intelligent Manufacturing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "绿色低碳转型",
+      "name_en": "Green and Low-Carbon Transition"
+    }
+  ],
+  "tags_zh": [
+    "刘强",
+    "济南",
+    "战略合作",
+    "汽车产业链",
+    "新能源智能制造",
+    "绿色低碳转型"
+  ],
+  "tags_en": [
+    "Liu Qiang",
+    "Jinan",
+    "Strategic Cooperation",
+    "Automotive Industry Chain",
+    "New Energy and Intelligent Manufacturing",
+    "Green and Low-Carbon Transition"
+  ],
+  "entities": {
+    "politicians": [
+      "liu-qiang-jinan",
+      "liu-qiang-shandong",
+      {
+        "id": null,
+        "name_zh": "马志勇"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-JN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261229-local_ji_nan_ri_bao_cn_sd-e952b0",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_ji_nan",
+      "source_tier": 4,
+      "url": "https://www.jinan.gov.cn/col/col52/art/2026/art_b72223d253a0493399db2f8403624a65.html",
+      "title_zh": "刘强会见山东重工集团客人",
+      "published_at": "2026-12-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

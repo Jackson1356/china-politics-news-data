@@ -1,0 +1,106 @@
+{
+  "id": "20261231-gov_chi_feng-6c3730",
+  "source": "gov_chi_feng",
+  "source_name_zh": "赤峰市政府网",
+  "source_name_en": "赤峰 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chi_feng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.chifeng.gov.cn/ywdt/cfyw/202612/t20261231_2872272.html",
+  "title_zh": "赤峰市红十字会第五次会员代表大会召开",
+  "title_en": "Chifeng Red Cross Society Holds Its Fifth Membership Congress",
+  "summary_zh": "12月30日，赤峰市红十字会第五次会员代表大会召开，自治区红十字会党组成员、副监事长李鑫与赤峰市委副书记张国华出席并讲话。",
+  "summary_en": "On Dec 30, the Chifeng Red Cross Society held its fifth membership congress, with Li Xin, deputy chief supervisor of the regional Red Cross, and Chifeng Deputy Party Secretary Zhang Guohua attending and speaking.",
+  "body_zh": "12月30日，赤峰市红十字会第五次会员代表大会召开。自治区红十字会党组成员、副监事长李鑫，市委副书记张国华出席并讲话，市领导孟和达来、黄双燕、刘亚东出席。\n李鑫代表自治区红十字会向大会召开表示热烈祝贺，充分肯定近年来赤峰市红十字会事业取得显著成绩。他指出，赤峰市红十字会要扛牢压实全面从严治党政治责任，紧扣自治区“1571”总体工作部署，按照自治区红十字会工作总体布局，聚焦群众所盼、党政所需、红会所能，在服务大局中彰显人道担当，以实干实效提升人道服务质效，推动红十字工作不断取得新成效。\n张国华代表市委、市人大、市政府、市政协向大会召开表示祝贺，向全市广大红十字工作者、会员和志愿者致以诚挚问候。他强调，全市各级红十字会要坚持和加强党的全面领导，围绕中心服务大局，持续加强自身建设，充分发挥桥梁纽带作用，统筹做好“三救三献”、人道援助、志愿服务等工作，广泛凝聚人道事业合力，奋力谱写赤峰红十字会事业发展新篇章。全市各级各部门要高度重视红十字会工作，协同发力、鼎力支持，共同为推进红十字事业高质量发展提供便利条件、创造良好环境。\n会上，红十字志愿者代表宣读《国际红十字与红新月运动基本原则》，市总工会负责同志代表群团组织致贺词，与会领导为爱心捐赠企业、单位代表颁发红十字会奖章、奖牌。",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-30",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "party",
+  "keywords": [
+    "红十字事业",
+    "人道救助",
+    "志愿服务",
+    "群团工作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhang-guohua",
+      "name_zh": "张国华",
+      "name_en": "Zhang Guohua"
+    },
+    {
+      "kind": "location",
+      "id": "CN-NM-CF",
+      "name_zh": "赤峰",
+      "name_en": "Chifeng"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "红十字事业",
+      "name_en": "Red Cross Cause"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人道救助",
+      "name_en": "Humanitarian Assistance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "志愿服务",
+      "name_en": "Volunteer Service"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "群团工作",
+      "name_en": "Mass Organization Work"
+    }
+  ],
+  "tags_zh": [
+    "张国华",
+    "赤峰",
+    "红十字事业",
+    "人道救助",
+    "志愿服务",
+    "群团工作"
+  ],
+  "tags_en": [
+    "Zhang Guohua",
+    "Chifeng",
+    "Red Cross Cause",
+    "Humanitarian Assistance",
+    "Volunteer Service",
+    "Mass Organization Work"
+  ],
+  "entities": {
+    "politicians": [
+      "zhang-guohua",
+      {
+        "id": null,
+        "name_zh": "刘亚东"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-NM-CF"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261231-gov_chi_feng-6c3730",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

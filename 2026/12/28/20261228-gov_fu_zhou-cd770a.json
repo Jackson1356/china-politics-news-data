@@ -1,0 +1,99 @@
+{
+  "id": "20261228-gov_fu_zhou-cd770a",
+  "source": "gov_fu_zhou",
+  "source_name_zh": "抚州市政府网",
+  "source_name_en": "抚州 Government Portal",
+  "source_media_id": "gov-cn-prefecture-fu_zhou",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JX",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.fuzhou.gov.cn/zwgk/tzgg/202612/t20261228_5409551.htm",
+  "title_zh": "福州市财政局、市税务局公布2026年度获得免税资格的非营利组织名单",
+  "title_en": "Fuzhou Finance Bureau and Tax Bureau Publish 2026 List of Tax-Exempt Non-Profit Organizations",
+  "summary_zh": "福州市财政局、国家税务总局福州市税务局联合审核确认并公布2026年度获得免税资格的非营利组织名单，要求免税组织分别核算应税与免税收入并申请办理免税手续。",
+  "summary_en": "The Fuzhou Finance Bureau and the Fuzhou Tax Bureau jointly reviewed and published the 2026 list of non-profit organizations eligible for tax exemption, requiring separate accounting and formal exemption applications.",
+  "body_zh": "福州市财政局 国家税务总局福州市税务局关于公布2026年度获得免税资格的非营利组织名单的通知\n各县（市）区财政局、税务局：\n根据《财政部 国家税务总局关于非营利组织免税资格认定管理有关问题的通知》（财税〔2018〕13号）及《福建省财政厅 国家税务总局福建省税务局关于加强非营利组织免税资格认定管理的通知》(闽财税〔2018〕11号)的有关规定，现将市财政局、市税务局联合审核确认2026年度获得免税资格的非营利组织名单予以公布。\n获得免税资格的非营利组织对取得的应税收入及其有关的成本、费用、损失应与免税收入及其有关的成本、费用、损失分别核算，按照《财政部 国家税务总局关于非营利组织企业所得税免税收入问题的通知》（财税〔2009〕122号）、《财政部 国家税务总局关于非营利组织免税资格认定管理有关问题的通知》（财税〔2018〕13号）的规定，向主管税务机关申请办理免税手续。\n特此通知\n附件：2026年经福州市级财税部门确认获得免税资格的非营利组织名单\n福州市财政局 国家税务总局福州市税务局",
+  "image_url": null,
+  "published_at": "2026-12-28T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "economy",
+  "keywords": [
+    "非营利组织免税资格",
+    "税收管理"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "福州市财政局",
+      "name_en": "Fuzhou Municipal Finance Bureau"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "国家税务总局福州市税务局",
+      "name_en": "Fuzhou Tax Service, State Taxation Administration"
+    },
+    {
+      "kind": "location",
+      "id": "CN-FJ-FZ",
+      "name_zh": "福州",
+      "name_en": "Fuzhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "非营利组织免税资格",
+      "name_en": "Tax-Exempt Status for Non-Profit Organizations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "税收管理",
+      "name_en": "Tax Administration"
+    }
+  ],
+  "tags_zh": [
+    "福州市财政局",
+    "国家税务总局福州市税务局",
+    "福州",
+    "非营利组织免税资格",
+    "税收管理"
+  ],
+  "tags_en": [
+    "Fuzhou Municipal Finance Bureau",
+    "Fuzhou Tax Service, State Taxation Administration",
+    "Fuzhou",
+    "Tax-Exempt Status for Non-Profit Organizations",
+    "Tax Administration"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-FJ-FZ"
+    ],
+    "companies": [
+      {
+        "name_zh": "福州市财政局",
+        "name_en": "Fuzhou Municipal Finance Bureau"
+      },
+      {
+        "name_zh": "国家税务总局福州市税务局",
+        "name_en": "Fuzhou Tax Service, State Taxation Administration"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261228-gov_fu_zhou-cd770a",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

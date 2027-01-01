@@ -1,0 +1,96 @@
+{
+  "id": "20261218-paper_zhengjing-be9c81",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34732942",
+  "title_zh": "官方确认：明年一季度调图起，跨线兰渝铁路运行的D字头列车将停运",
+  "title_en": "Official Confirmation: D-Series Trains Crossing onto the Lanzhou-Chongqing Railway Will Be Suspended Starting Next Year's Q1 Timetable Adjustment",
+  "summary_zh": "12月18日，巴中市交通运输局答复网友称，根据国铁集团要求，自2027年一季度调图起，所有跨线兰渝铁路运行的D字头列车将全部停运，巴中至广州、杭州动车在列。",
+  "summary_en": "On Dec 18, the Bazhong Municipal Transport Bureau confirmed that, per China Railway's requirement, all D-series trains crossing onto the Lanzhou-Chongqing Railway, including Bazhong-Guangzhou and Bazhong-Hangzhou services, will be suspended from the Q1 2027 timetable adjustment.",
+  "body_zh": "官方确认：执行“动货分离”，明年一季度调图起跨线兰渝铁路运行的D字头列车将停运\n澎湃新闻记者 钟煜豪\n近日，有四川网友询问，最近看网上说巴中东站到广州南站和杭州东站的动车2027年1月28号会停运，本以为不可信，但现在查了12306官网上1月28号后的这两趟车真的没有了，想知道是什么原因停运的？\n12月18日，巴中市交通运输局在问政四川上答复称，目前，巴中至广州（D1787次）、巴中至杭州（D2245次）动车均经巴南高铁跨线兰渝铁路运行。根据国铁集团相关要求，自2027年一季度调图起，所有涉及跨线兰渝铁路运行的D字头列车将全部停运（含巴南高铁跨线兰渝铁路运行的车次）。兰渝铁路为国家I级双线客货共线铁路，设计时速160公里，部分区段预留200公里，同时运行动车、普速列车和货运列车。国铁集团执行“动货分离”原则，禁止动力分散型动车与货运列车在区间交汇，这对兰渝线的运输组织产生了直接影响，也是上述D字头跨线列车停运的重要背景原因。\n巴中市交通运输局表示，下一步，待南（充）广（安）铁路编制开行方案时，我们将积极对接铁路部门，争取开行更多通往长三角、珠三角地区的跨线长途列车。\n兰渝铁路于2017年开通，全长886公里，自甘肃兰州枢纽引出，经甘肃省榆中、渭源、漳县、岷县、宕昌至陇南，出陇南后，向东南经四川省广元、苍溪、阆中、南部、南充、武胜，至重庆市合川后引入重庆枢纽。全线设兰州、渭源、漳县、岷县、哈达铺、陇南、姚渡、广元、苍溪、阆中、南部、南充北、武胜、合川、重庆等客运办理站。兰渝铁路是国家《中长期铁路网规划》中西北至西南区域间客货并重的大能力运输新通道，是我国铁路网的重要组成部分。",
+  "image_url": null,
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "event_date": "2026-12-18",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "economy",
+  "keywords": [
+    "铁路调图",
+    "动货分离",
+    "客货共线运输组织"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "巴中市交通运输局",
+      "name_en": "Bazhong Municipal Transport Bureau"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SC-BZ",
+      "name_zh": "巴中",
+      "name_en": "Bazhong"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "铁路调图",
+      "name_en": "Railway Timetable Adjustment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "动货分离",
+      "name_en": "Passenger-Freight Separation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "客货共线运输组织",
+      "name_en": "Mixed Passenger-Freight Transport Organization"
+    }
+  ],
+  "tags_zh": [
+    "巴中市交通运输局",
+    "巴中",
+    "铁路调图",
+    "动货分离",
+    "客货共线运输组织"
+  ],
+  "tags_en": [
+    "Bazhong Municipal Transport Bureau",
+    "Bazhong",
+    "Railway Timetable Adjustment",
+    "Passenger-Freight Separation",
+    "Mixed Passenger-Freight Transport Organization"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-SC-BZ"
+    ],
+    "companies": [
+      {
+        "name_zh": "巴中市交通运输局",
+        "name_en": "Bazhong Municipal Transport Bureau"
+      }
+    ]
+  },
+  "sentiment": "negative",
+  "importance": 2,
+  "cluster_id": "evt-20261218-paper_zhengjing-be9c81",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

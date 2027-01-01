@@ -1,0 +1,104 @@
+{
+  "id": "20261218-gov_chang_chun-0b9391",
+  "source": "gov_chang_chun",
+  "source_name_zh": "长春市政府网",
+  "source_name_en": "长春 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chang_chun",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JL",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.changchun.gov.cn/szf/zfld/swsj/zyhd/202612/t20261218_3536286.html",
+  "title_zh": "连茂君会见联想集团执行副总裁、联想中国总裁刘军",
+  "title_en": "Lian Maojun Meets Lenovo Executive Vice President and Lenovo China President Liu Jun",
+  "summary_zh": "12月17日，长春市委书记连茂君会见联想集团执行副总裁、联想中国总裁刘军一行，双方就数字经济、算力建设等领域深化合作进行交流。",
+  "summary_en": "On December 17, Changchun Party Secretary Lian Maojun met with Liu Jun, Executive Vice President of Lenovo Group and President of Lenovo China, to discuss deeper cooperation in the digital economy and computing power.",
+  "body_zh": "连茂君会见联想集团执行副总裁联想中国总裁刘军\n12月17日，市委书记连茂君会见联想集团执行副总裁、联想中国总裁刘军一行。\n连茂君代表市委、市政府对联想集团深度服务长春大冬会、支持长春经济社会发展表示感谢。他说，长春正深入贯彻习近平总书记关于科技创新的重要论述和中央经济工作会议精神，加速构建现代化产业体系，促进数字经济和实体经济深度融合，锻造新一代信息技术、人工智能、高端装备等新的增长引擎。希望联想集团依托长春科教人才资源，积极融入长春现代化都市圈算力集群建设，在数字产业、算力服务、词元经济等领域深挖合作潜力，助力长春各行业加快数智化转型，努力实现更高水平互利共赢。长春将全力为企业在长投资发展、做大做强创造良好条件。\n刘军表示，将进一步发挥技术、人才、产业链优势，加强与在长校企院所协同创新，围绕智慧城市、算力建设等领域，创新合作模式，建设词元工厂，拓展应用场景，加快成果落地，共建产业生态，更好助力长春高质量发展。\n阮刚辉参加会见。\n编 辑:",
+  "image_url": null,
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "economy",
+  "keywords": [
+    "数字经济",
+    "算力基础设施",
+    "数智化转型"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "lian-maojun",
+      "name_zh": "连茂君",
+      "name_en": "Lian Maojun"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JL-CC",
+      "name_zh": "长春",
+      "name_en": "Changchun"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数字经济",
+      "name_en": "Digital Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "算力基础设施",
+      "name_en": "Computing Power Infrastructure"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "数智化转型",
+      "name_en": "Digital-Intelligent Transformation"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "刘军",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "连茂君",
+    "长春",
+    "数字经济",
+    "算力基础设施",
+    "数智化转型",
+    "刘军"
+  ],
+  "tags_en": [
+    "Lian Maojun",
+    "Changchun",
+    "Digital Economy",
+    "Computing Power Infrastructure",
+    "Digital-Intelligent Transformation"
+  ],
+  "entities": {
+    "politicians": [
+      "lian-maojun",
+      {
+        "id": null,
+        "name_zh": "刘军"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JL-CC"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261218-gov_chang_chun-0b9391",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

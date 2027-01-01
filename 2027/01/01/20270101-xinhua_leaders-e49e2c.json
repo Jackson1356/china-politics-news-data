@@ -1,0 +1,126 @@
+{
+  "id": "20270101-xinhua_leaders-e49e2c",
+  "source": "xinhua_leaders",
+  "source_name_zh": "新华网 领导人活动",
+  "source_name_en": "Xinhua Leaders' Activities",
+  "source_media_id": "xinhua",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.news.cn/politics/leaders/20270101/c3169c6cc2534e629ff4bfeb32f1e7b9/c.html",
+  "title_zh": "近镜头丨一起奔赴2027",
+  "title_en": "Close-Up: Heading Together Into 2027",
+  "summary_zh": "辞旧迎新之际，习近平总书记发表二〇二七年新年贺词致以祝福，并指出2027年是党和国家政治生活中的重要一年。",
+  "summary_en": "At the turn of the year, Xi Jinping delivered his 2027 New Year address, extending festive greetings and noting that 2027 will be an important year in the political life of the Party and the country.",
+  "body_zh": "辞旧迎新之际，习近平总书记发表二〇二七年新年贺词，向大家致以美好的祝福。\n2027年，是党和国家政治生活中的重要一年，很多大事令人瞩目。亿万追梦人的不懈奋斗，汇成新时代中国的万千气象，凝聚起共创美好未来的磅礴力量。\n大道致远，征途壮阔。让我们带着热爱和期许，一起奔赴2027！\n统筹：朱基钗 黄庆华\n记者：黄玥 胡梦雪\n制作：李丽洋 胡碧霞\n新华社国内部、新媒体中心联合制作\n新华社第一工作室出品",
+  "image_url": null,
+  "published_at": "2027-01-01T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "party",
+  "keywords": [
+    "新年贺词",
+    "党和国家政治生活",
+    "奋斗追梦"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新年贺词",
+      "name_en": "New Year Address"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党和国家政治生活",
+      "name_en": "Party and State Political Life"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "奋斗追梦",
+      "name_en": "Pursuing Dreams Through Hard Work"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "新年贺词",
+    "党和国家政治生活",
+    "奋斗追梦"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "New Year Address",
+    "Party and State Political Life",
+    "Pursuing Dreams Through Hard Work"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20270101-xinhua_leaders-e49e2c",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "cjn",
+      "source_tier": 4,
+      "url": "http://news.cjn.cn/asy/ttxw/202701/t5374499.htm",
+      "title_zh": "近镜头｜一起奔赴2027",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "source": "cjn",
+      "source_tier": 4,
+      "url": "http://news.cjn.cn/asy/ttxw/202701/t5374486.htm",
+      "title_zh": "独家视频丨习近平：中华儿女无论身在何方 血脉始终相连",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "source": "legaldaily",
+      "source_tier": 5,
+      "url": "http://www.legaldaily.com.cn/index_article/content/2027-01/01/content_9518770.html",
+      "title_zh": "近镜头丨一起奔赴2027",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "source": "local_da_zhong_wang_cn_sd",
+      "source_tier": 3,
+      "url": "https://www.dzwww.com/xinwen/guoneixinwen/202701/t20270101_18443270.htm",
+      "title_zh": "近镜头｜一起奔赴2027_时政新闻_大众网",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "source": "local_da_zhong_wang_cn_sd",
+      "source_tier": 3,
+      "url": "https://www.dzwww.com/xinwen/guoneixinwen/202701/t20270101_18443052.htm",
+      "title_zh": "视频丨习近平：中华儿女无论身在何方 血脉始终相连_时政新闻_大众网",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "source": "local_si_chuan_zai_xian_cn_sc",
+      "source_tier": 3,
+      "url": "https://focus.scol.com.cn/gcdt/202701/83385084.html",
+      "title_zh": "近镜头丨一起奔赴2027",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

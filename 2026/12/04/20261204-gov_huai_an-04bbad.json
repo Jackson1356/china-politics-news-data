@@ -1,0 +1,101 @@
+{
+  "id": "20261204-gov_huai_an-04bbad",
+  "source": "gov_huai_an",
+  "source_name_zh": "淮安市政府网",
+  "source_name_en": "淮安 Government Portal",
+  "source_media_id": "gov-cn-prefecture-huai_an",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.huaian.gov.cn/col/16655_185673/art/17960544/1796345997299ZOE88eB4.html",
+  "title_zh": "淮安市举行2026年“军事日”活动",
+  "title_en": "Huai'an City Holds 2026 'Military Day' Event",
+  "summary_zh": "12月3日，淮安市委书记顾坤、市长杨新忠等市领导到驻淮某部队参加2026年“军事日”活动，观摩装备展示与科目演练，并就党管武装、练兵备战和双拥共建提出要求。",
+  "summary_en": "On Dec 3, Huai'an Party Secretary Gu Kun and Mayor Yang Xinzhong joined other city leaders at a local military unit for the city's 2026 'Military Day' event, observing equipment displays and drills and setting out priorities on Party leadership over the armed forces, combat readiness training and military-civilian mutual support.",
+  "body_zh": "我市举行2026年“军事日”活动\n12月3日，市委书记、淮安军分区党委第一书记顾坤，市委副书记、市长杨新忠等市领导，来到驻淮某部队集体参加“军事日”活动，深入学习贯彻习近平强军思想和党的二十届五中全会精神，深化践行习近平总书记对江苏工作重要讲话精神和对淮安殷切嘱托，进一步加强党管武装、汇聚军地合力，奋力推动新时代人民武装工作高质量发展。\n顾坤一行走进训练基地，详细了解部队发展历程，现场观摩装备展示和科目演练，近距离感受官兵严明纪律、过硬作风和国防建设成果。活动中，顾坤与部队官兵深入交流，代表市委、市人大常委会、市政府、市政协和淮安军分区党委，向驻淮部队和广大官兵表示亲切慰问和崇高敬意，向大家为淮安经济社会高质量发展作出的贡献表示衷心感谢。\n顾坤指出，开展“军事日”活动，是落实党管武装制度的重要内容。淮安是红色底蕴深厚的革命老区、全国双拥模范城，要强化政治引领，深刻领悟“两个确立”的决定性意义，坚持不懈用习近平新时代中国特色社会主义思想凝心铸魂，全面落实新时代政治建军方略，坚决贯彻军委主席负责制，持续推进全面从严治党、全面从严治军，以实际行动坚决做到“两个维护”。要强化练兵备战，围绕实现建军一百年奋斗目标，更好统筹富民强市与强军兴军，一体推进国防建设与经济社会发展，高质量做好国防动员和后备力量建设，推动新质生产力同新质战斗力高效融合、双向拉动，持续提升应战应急能力水平。要强化双拥共建，用心用情用力为官兵办实事，深入挖掘丰富红色资源，广泛开展爱国主义和革命英雄主义教育，进一步营造关心国防、热爱国防、建设国防、保卫国防的良好社会氛围，不断巩固发展坚如磐石的军政军民团结。",
+  "image_url": null,
+  "published_at": "2026-12-04T12:00:00+00:00",
+  "event_date": "2026-12-03",
+  "ingested_at": "2026-12-04T04:53:06Z",
+  "topic": "party",
+  "keywords": [
+    "党管武装",
+    "双拥共建",
+    "国防动员"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "gu-kun-huaian",
+      "name_zh": "顾坤",
+      "name_en": "Gu Kun"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-HA",
+      "name_zh": "淮安",
+      "name_en": "Huai'an"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党管武装",
+      "name_en": "Party Leadership over the Armed Forces"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "双拥共建",
+      "name_en": "Military-Civilian Mutual Support"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国防动员",
+      "name_en": "National Defense Mobilization"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "顾坤",
+    "淮安",
+    "党管武装",
+    "双拥共建",
+    "国防动员",
+    "习近平"
+  ],
+  "tags_en": [
+    "Gu Kun",
+    "Huai'an",
+    "Party Leadership over the Armed Forces",
+    "Military-Civilian Mutual Support",
+    "National Defense Mobilization"
+  ],
+  "entities": {
+    "politicians": [
+      "gu-kun-huaian",
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-HA"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261204-gov_huai_an-04bbad",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

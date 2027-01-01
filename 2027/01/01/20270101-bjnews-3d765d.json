@@ -1,0 +1,83 @@
+{
+  "id": "20270101-bjnews-3d765d",
+  "source": "bjnews",
+  "source_name_zh": "新京报",
+  "source_name_en": "The Beijing News",
+  "source_media_id": "bjnews",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "beijing_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.bjnews.com.cn/detail/1798758456129803.html",
+  "title_zh": "国家统计局今年将继续组织开展劳动力调查",
+  "title_en": "National Bureau of Statistics to Continue Labor Force Survey This Year",
+  "summary_zh": "国家统计局发布公告，今年将继续在全国31个省（自治区、直辖市）的城镇和乡村开展劳动力调查，调查时间一般为每月10至16日，由县级以上统计机构派调查员入户登记。",
+  "summary_en": "The National Bureau of Statistics announced it will continue its labor force survey this year across urban and rural areas in all 31 provincial-level regions, with enumerators from county-level statistics agencies conducting household visits generally from the 10th to the 16th of each month.",
+  "body_zh": "新京报讯 据国家统计局网站消息，为真实准确地监测和反映我国的就业状况，为党和政府制定就业政策、完善就业服务、保障和改善民生提供基础依据，根据国家统计调查制度安排，国家统计局今年将继续组织开展劳动力调查。现将有关事项公告如下：\n一、调查范围：我国31个省（自治区、直辖市）的城镇和乡村地域。\n二、调查登记对象：国家统计局按照抽样方法抽中的本社区（村）家庭户和集体户。应在被抽中户中登记的人是：\n（一）调查时点居住在本户的人；\n（二）本户户籍人口中，外出不满半年的人。\n三、调查时间：一般为每月10—16日，如受法定节假日影响，调查时间作适当调整。\n四、调查方式：由县级以上人民政府统计机构派调查员到本社区（村）被抽中的住户家中进行登记。调查员入户登记时，应当出示县级以上人民政府统计机构颁发的工作证件。\n依据《中华人民共和国统计法》规定，公民有义务如实提供国家统计调查所需的资料，各级人民政府统计机构和调查人员必须对调查对象的个人信息严格予以保密。\n请社会各界特别是被抽中作为调查对象的住户，积极支持配合政府统计工作。",
+  "image_url": null,
+  "published_at": "2027-01-01T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "economy",
+  "keywords": [
+    "劳动力调查",
+    "就业政策",
+    "统计调查制度"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "NBS",
+      "name_zh": "国家统计局",
+      "name_en": "National Bureau of Statistics"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "劳动力调查",
+      "name_en": "Labor Force Survey"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "就业政策",
+      "name_en": "Employment Policy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "统计调查制度",
+      "name_en": "Statistical Survey System"
+    }
+  ],
+  "tags_zh": [
+    "国家统计局",
+    "劳动力调查",
+    "就业政策",
+    "统计调查制度"
+  ],
+  "tags_en": [
+    "National Bureau of Statistics",
+    "Labor Force Survey",
+    "Employment Policy",
+    "Statistical Survey System"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "NBS"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20270101-bjnews-3d765d",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

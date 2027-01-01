@@ -1,0 +1,123 @@
+{
+  "id": "20261222-gov_chen_yang-7c2fc2",
+  "source": "gov_chen_yang",
+  "source_name_zh": "沈阳市政府网",
+  "source_name_en": "沈阳 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chen_yang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-LN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shenyang.gov.cn/zwgk/zwdt/szfxx/zydt/202612/t20261222_5136612.html",
+  "title_zh": "王新伟会见中金公司董事长陈亮",
+  "title_en": "Wang Xinwei Meets CICC Chairman Chen Liang",
+  "summary_zh": "12月21日，辽宁省委副书记、省长王新伟在沈阳会见中金公司党委书记、董事长陈亮，双方就金融资源导入、支持辽宁产业振兴等合作进行交流。",
+  "summary_en": "On Dec 21, Liaoning Governor Wang Xinwei met CICC Chairman Chen Liang in Shenyang to discuss channeling financial capital into the province's industrial revitalization and emerging sectors.",
+  "body_zh": "12月21日，省委副书记、省长王新伟在沈阳会见中国国际金融股份有限公司党委书记、董事长陈亮一行。\n王新伟代表省委、省政府对陈亮一行表示欢迎。他说，当前全省上下正深入学习贯彻党的二十届五中全会和中央经济工作会议精神，全面落实习近平总书记对辽宁的重要讲话和重要指示精神，按照省第十四次党代会部署，夯实基础、全面发力，扎实推动高质量发展，加快建设现代化产业体系，提升科技创新效能，拓宽开放合作空间，推动辽宁全面振兴取得新的更大突破。希望中金公司发挥全球资源优势，引导更多耐心资本、长期资本参与我省发展新质生产力母基金运作，围绕集成电路、航空航天、生物医药、低空经济、新型储能、智能机器人、高技术船舶和海工装备等新兴主导产业，导入优质资源和项目，吸引下游配套企业在辽落地，同时深化存量资产盘活、企业上市、人才培养等领域合作，为辽宁高质量发展提供有力金融支撑。我们将持续优化产业生态、创新生态、金融生态，打造市场化法治化国际化一流营商环境，为企业发展提供全生命周期服务保障。\n陈亮简要介绍了中金公司发展情况。他表示，中金公司与辽宁具有良好合作基础，将坚持服务国家战略和实体经济，继续把辽宁作为业务布局重点区域，聚焦重大战略、重点领域、重大项目，创新投融资服务，对接落实合作事项，为辽宁振兴发展注入更多金融活水，携手提升金融服务实体经济质效。\n副省长顾军，中金公司董事总经理张一鸣参加会见。",
+  "image_url": null,
+  "published_at": "2026-12-22T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-23T10:29:26Z",
+  "topic": "economy",
+  "keywords": [
+    "金融服务实体经济",
+    "现代化产业体系",
+    "新质生产力",
+    "政企合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-xinwei-liaoning",
+      "name_zh": "王新伟",
+      "name_en": "Wang Xinwei"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "陈亮",
+      "name_en": "Chen Liang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-LN-SY",
+      "name_zh": "沈阳",
+      "name_en": "Shenyang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-LN",
+      "name_zh": "辽宁",
+      "name_en": "Liaoning"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "金融服务实体经济",
+      "name_en": "Financial Services for the Real Economy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "现代化产业体系",
+      "name_en": "Modern Industrial System"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新质生产力",
+      "name_en": "New Quality Productive Forces"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "政企合作",
+      "name_en": "Government-Enterprise Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "王新伟",
+    "陈亮",
+    "沈阳",
+    "辽宁",
+    "金融服务实体经济",
+    "现代化产业体系",
+    "新质生产力",
+    "政企合作"
+  ],
+  "tags_en": [
+    "Wang Xinwei",
+    "Chen Liang",
+    "Shenyang",
+    "Liaoning",
+    "Financial Services for the Real Economy",
+    "Modern Industrial System",
+    "New Quality Productive Forces",
+    "Government-Enterprise Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-xinwei-liaoning",
+      {
+        "id": null,
+        "name_zh": "张一鸣"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-LN-SY",
+      "CN-LN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261222-gov_chen_yang-7c2fc2",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

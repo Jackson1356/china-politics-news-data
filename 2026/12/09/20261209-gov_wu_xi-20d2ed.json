@@ -1,0 +1,91 @@
+{
+  "id": "20261209-gov_wu_xi-20d2ed",
+  "source": "gov_wu_xi",
+  "source_name_zh": "无锡市政府网",
+  "source_name_en": "无锡 Government Portal",
+  "source_media_id": "gov-cn-prefecture-wu_xi",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.wuxi.gov.cn/doc/2026/12/09/4868578.shtml",
+  "title_zh": "无锡市领导参加区人大代表换届选举投票",
+  "title_en": "Wuxi Leaders Vote in District People's Congress Election",
+  "summary_zh": "12月8日，无锡市（县）区、镇两级人大代表换届选举投票日，市委书记、市人大常委会主任蒋锋在滨湖区第99选区投票站参加投票，市委、市人大、市政府、市政协领导分别在各自选区投票。",
+  "summary_en": "On December 8, the voting day for Wuxi's district and township people's congress elections, Jiang Feng, city party secretary and municipal people's congress director, cast his ballot at a polling station in Binhu District, while other city leaders voted in their own constituencies.",
+  "body_zh": "发布时间：2026-12-09 07:47 文字大小： [ 大 中 小 ] 浏览次数：\n12月8日是我市市（县）区、镇两级人大代表换届选举投票日。市委书记、市人大常委会主任蒋锋，在所在选区参加选举投票，依法行使民主权利，选举所在地的区人大代表。\n当天上午，滨湖区第99选区1号投票站内，五星红旗鲜艳夺目，镶嵌着国徽的红色票箱端放正中，投票工作规范有序，现场氛围庄重热烈。\n蒋锋听取有关选举事项的说明，将选民证交给工作人员核验，领取选票并认真填写后，走到票箱前郑重投下自己的一票。他指出，选举人大代表，是人民代表大会制度的基础，是人民当家作主的重要体现。要深入学习贯彻习近平总书记关于坚持和完善人民代表大会制度的重要思想，认真落实习近平总书记参加北京市区人大代表换届选举投票时的重要指示精神，践行全过程人民民主，坚持党的领导、充分发扬民主、严格依法办事，扎实做好各环节工作，严明换届选举纪律，加强选举全过程监督，确保选举工作风清气正，确保选出人民满意的代表。\n当天，市委、市人大常委会、市政府、市政协领导同志，在各自选区投票或委托他人投票。",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "party",
+  "keywords": [
+    "人大代表换届选举",
+    "全过程人民民主",
+    "人民代表大会制度"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "jiang-feng-wuxi",
+      "name_zh": "蒋锋",
+      "name_en": "Jiang Feng"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人大代表换届选举",
+      "name_en": "People's Congress Election"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全过程人民民主",
+      "name_en": "Whole-Process People's Democracy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人民代表大会制度",
+      "name_en": "People's Congress System"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "蒋锋",
+    "人大代表换届选举",
+    "全过程人民民主",
+    "人民代表大会制度",
+    "习近平"
+  ],
+  "tags_en": [
+    "Jiang Feng",
+    "People's Congress Election",
+    "Whole-Process People's Democracy",
+    "People's Congress System"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      "jiang-feng-wuxi"
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261209-gov_wu_xi-20d2ed",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

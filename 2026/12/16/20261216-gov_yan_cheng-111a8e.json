@@ -1,0 +1,103 @@
+{
+  "id": "20261216-gov_yan_cheng-111a8e",
+  "source": "gov_yan_cheng",
+  "source_name_zh": "盐城市政府网",
+  "source_name_en": "盐城 Government Portal",
+  "source_media_id": "gov-cn-prefecture-yan_cheng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.yancheng.gov.cn/art/2026/12/16/art_49_4476043.html",
+  "title_zh": "盐城市660多万选民投下庄严一票",
+  "title_en": "Over 6.6 Million Voters in Yancheng Cast Ballots for County and Township People's Congress Deputies",
+  "summary_zh": "12月8日为江苏省盐城市县乡两级人大代表选举日，5日内全市662.8万选民参加投票，投票率达95.02%，选举产生县级人大代表2834名、镇人大代表8081名。",
+  "summary_en": "On December 8, Yancheng City in Jiangsu held elections for county- and township-level people's congress deputies; over five days 6.628 million voters cast ballots, a turnout of 95.02%, electing 2,834 county-level and 8,081 township-level deputies.",
+  "body_zh": "人民代表人民选，选好代表为人民。\n12月8日是盐城市县乡两级人大代表选举日。5日内，盐城市660多万选民一人一票，直接选举新一届盐城市县乡两级人大代表。广大选民以高度的政治责任感和主人翁精神，积极参与投票，庄严行使宪法和法律赋予的民主权利，共同为盐城经济社会高质量发展选出满意的“代言人”。\n全市18周岁以上户籍选民680.1万人，实际登记677.8万人，登记率99.66%，另登记流动人口选民19.75万人；全市共划分1239个县级代表选区、3324个乡镇代表选区，设立投票站8992个，召开选举大会168场，每一个选举大会会场和投票站，都设立了秘密写票处，以保障选民自主意愿表达。一张张选票寄托着对美好生活的向往与期待，承载着满满的责任与使命，见证着全过程人民民主的生动实践。\n全市共有662.8万选民参加投票选举或委托投票，投票率95.02%，依法选举产生县级人大代表2834名、镇人大代表8081名。选举结果由县镇两级选举委员会依法确认并公布。",
+  "image_url": null,
+  "published_at": "2026-12-16T12:00:00+00:00",
+  "event_date": "2026-12-08",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "party",
+  "keywords": [
+    "人大代表选举",
+    "全过程人民民主",
+    "基层民主"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-JS-YC",
+      "name_zh": "盐城",
+      "name_en": "Yancheng"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人大代表选举",
+      "name_en": "People's Congress Deputy Elections"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全过程人民民主",
+      "name_en": "Whole-Process People's Democracy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "基层民主",
+      "name_en": "Grassroots Democracy"
+    },
+    {
+      "kind": "person",
+      "id": "zhuang-yan-ningxia",
+      "name_zh": "庄严",
+      "name_en": ""
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "万选民",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "盐城",
+    "人大代表选举",
+    "全过程人民民主",
+    "基层民主",
+    "庄严",
+    "万选民"
+  ],
+  "tags_en": [
+    "Yancheng",
+    "People's Congress Deputy Elections",
+    "Whole-Process People's Democracy",
+    "Grassroots Democracy"
+  ],
+  "entities": {
+    "politicians": [
+      "zhuang-yan-ningxia",
+      {
+        "id": null,
+        "name_zh": "万选民"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-YC"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261216-gov_yan_cheng-111a8e",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

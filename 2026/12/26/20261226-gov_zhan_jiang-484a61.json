@@ -1,0 +1,101 @@
+{
+  "id": "20261226-gov_zhan_jiang-484a61",
+  "source": "gov_zhan_jiang",
+  "source_name_zh": "湛江市政府网",
+  "source_name_en": "湛江 Government Portal",
+  "source_media_id": "gov-cn-prefecture-zhan_jiang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-GD",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.zhanjiang.gov.cn/yaowen/content/post_2261990.html",
+  "title_zh": "湛江市第十三次党代会开幕",
+  "title_en": "13th Zhanjiang Municipal Party Congress Opens",
+  "summary_zh": "12月26日上午，中国共产党湛江市第十三次代表大会在湛江国际会展中心开幕，余钢作报告，李勇毅主持。",
+  "summary_en": "On the morning of Dec 26, the 13th Zhanjiang Municipal Party Congress opened at the Zhanjiang International Convention and Exhibition Center, with Yu Gang delivering a report and Li Yongyi presiding.",
+  "body_zh": "12月26日上午，中国共产党湛江市第十三次代表大会在湛江国际会展中心开幕。余钢同志代表中国共产党湛江市第十二届委员会向大会作报告。大会由李勇毅同志主持。\n大会的主题是：高举习近平新时代中国特色社会主义思想伟大旗帜，深入学习贯彻习近平总书记对广东系列重要讲话和重要指示精神，加快打造现代化沿海经济带重要发展极，高标准建设省域副中心城市，努力为广东在推进中国式现代化建设中走在前列作出湛江贡献。\n大会期间，将听取和审查中国共产党湛江市第十二届委员会报告；审查中国共产党湛江市第十二届纪律检查委员会工作报告（书面）；选举中国共产党湛江市第十三届委员会；选举中国共产党湛江市第十三届纪律检查委员会。\n林宇云 陈彦 何有凤 陈逸卓 莫涛",
+  "image_url": null,
+  "published_at": "2026-12-26T12:00:00+00:00",
+  "event_date": "2026-12-26",
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "party",
+  "keywords": [
+    "党代会",
+    "现代化沿海经济带",
+    "省域副中心城市"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "li-yongyi-zhanjiang",
+      "name_zh": "李勇毅",
+      "name_en": "Li Yongyi"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GD-ZJ",
+      "name_zh": "湛江",
+      "name_en": "Zhanjiang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党代会",
+      "name_en": "Party Congress"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "现代化沿海经济带",
+      "name_en": "Modern Coastal Economic Belt"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "省域副中心城市",
+      "name_en": "Provincial Sub-center City"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "李勇毅",
+    "湛江",
+    "党代会",
+    "现代化沿海经济带",
+    "省域副中心城市",
+    "习近平"
+  ],
+  "tags_en": [
+    "Li Yongyi",
+    "Zhanjiang",
+    "Party Congress",
+    "Modern Coastal Economic Belt",
+    "Provincial Sub-center City"
+  ],
+  "entities": {
+    "politicians": [
+      "li-yongyi-zhanjiang",
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GD-ZJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261226-gov_zhan_jiang-484a61",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

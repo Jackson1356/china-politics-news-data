@@ -1,0 +1,101 @@
+{
+  "id": "20261211-gov_yan_cheng-7e1318",
+  "source": "gov_yan_cheng",
+  "source_name_zh": "盐城市政府网",
+  "source_name_en": "盐城 Government Portal",
+  "source_media_id": "gov-cn-prefecture-yan_cheng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.jiangsu.gov.cn/art/2026/12/11/art_60096_11873172.html",
+  "title_zh": "“苏新消费·暖冬购物季”活动在常州启幕",
+  "title_en": "Jiangsu's 'Su New Consumption · Warm Winter Shopping Season' Campaign Opens in Changzhou",
+  "summary_zh": "12月10日，江苏省商务厅与常州市人民政府共同在常州启动2026“苏新消费·暖冬购物季”促消费活动，副省长史志军出席。",
+  "summary_en": "On Dec 10, Jiangsu's Provincial Department of Commerce and Changzhou Municipal Government jointly launched the 2026 'Su New Consumption · Warm Winter Shopping Season' campaign in Changzhou, with Vice Governor Shi Zhijun attending.",
+  "body_zh": "当前位置：\n“苏新消费·暖冬购物季”活动常州启幕\n12月10日，由省商务厅、常州市人民政府共同主办的2026“苏新消费·暖冬购物季”暨“龙城冬韵·乐购常州”主题促消费活动在常州市江南环球港举行。\n作为冬季促消费活动的“开场大戏”，本次启幕仪式现场设置约200个展位、七大主题板块，融合江苏十三市特色与常州城市产业名片，集中展示展销“苏品苏货”，让全省冬季促消费举措和活动可感可及、可逛可购。\n据悉，在2026“苏新消费·暖冬购物季”主题促消费系列活动期间，全省商务系统将累计开展超1500场“一市一特色”促消费活动，组织超2万家商贸企业参与，进一步释放冬季消费潜力。\n副省长史志军出席活动并走进“苏品苏货·暖冬市集”，沉浸式感受江苏特色好物。",
+  "image_url": null,
+  "published_at": "2026-12-11T12:00:00+00:00",
+  "event_date": "2026-12-10",
+  "ingested_at": "2026-12-11T20:01:16Z",
+  "topic": "economy",
+  "keywords": [
+    "促消费",
+    "冬季消费",
+    "苏品苏货"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "shi-zhijun-huaian",
+      "name_zh": "史志军",
+      "name_en": "Shi Zhijun"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS-CZ",
+      "name_zh": "常州",
+      "name_en": "Changzhou"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "促消费",
+      "name_en": "Consumption Promotion"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "冬季消费",
+      "name_en": "Winter Consumption"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "苏品苏货",
+      "name_en": "Jiangsu Products"
+    }
+  ],
+  "tags_zh": [
+    "史志军",
+    "常州",
+    "促消费",
+    "冬季消费",
+    "苏品苏货"
+  ],
+  "tags_en": [
+    "Shi Zhijun",
+    "Changzhou",
+    "Consumption Promotion",
+    "Winter Consumption",
+    "Jiangsu Products"
+  ],
+  "entities": {
+    "politicians": [
+      "shi-zhijun-huaian"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-CZ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261211-gov_yan_cheng-7e1318",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_chang_zhou",
+      "source_tier": 4,
+      "url": "https://www.jiangsu.gov.cn/art/2026/12/11/art_60096_11873172.html",
+      "title_zh": "江苏省人民政府 要闻关注 “苏新消费·暖冬购物季”活动常州启幕",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

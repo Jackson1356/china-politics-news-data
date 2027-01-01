@@ -1,0 +1,115 @@
+{
+  "id": "20261221-chinanews_gn-7bc7e5",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-21/10752377.shtml",
+  "title_zh": "美参议院通过AI芯片出口管制法案 中方：敦促美方尊重市场经济规律",
+  "title_en": "US Senate Passes AI Chip Export Control Bill; China Urges US to Respect Market Economy Rules",
+  "summary_zh": "12月21日，外交部发言人郭嘉昆在北京例行记者会上就美参议院通过AI芯片出口管制法案表态，敦促美方停止将经贸问题政治化、武器化。",
+  "summary_en": "On December 21, Chinese Foreign Ministry spokesperson Guo Jiakun told a regular press briefing in Beijing that China firmly opposes a US Senate bill on AI chip export controls and urged Washington to stop politicizing trade issues.",
+  "body_zh": "美参议院通过AI芯片出口管制法案 中方：敦促美方尊重市场经济规律\n中新网北京12月21日电 (记者 郭超凯)中国外交部发言人郭嘉昆21日主持例行记者会。\n郭嘉昆：中方在美国输华芯片问题上的立场是一贯明确的。中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全，滥用出口管制，滥行非法制裁。中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益，保护中国企业正当权益。(完)\n国内新闻精选：\n- 2026年12月21日 11:32:47\n- 2026年12月21日 10:37:55\n- 2026年12月20日 12:06:30\n- 2026年12月19日 19:07:44\n- 2026年12月19日 17:42:14\n- 2026年12月19日 16:49:11\n- 2026年12月19日 16:35:26\n- 2026年12月19日 16:32:54\n- 2026年12月19日 13:40:51\n- 2026年12月19日 11:55:31",
+  "image_url": null,
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "event_date": "2026-12-21",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "foreign",
+  "keywords": [
+    "出口管制",
+    "中美经贸关系",
+    "人工智能芯片"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "出口管制",
+      "name_en": "Export Controls"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中美经贸关系",
+      "name_en": "China-US Economic and Trade Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人工智能芯片",
+      "name_en": "AI Chips"
+    }
+  ],
+  "tags_zh": [
+    "外交部",
+    "北京",
+    "出口管制",
+    "中美经贸关系",
+    "人工智能芯片"
+  ],
+  "tags_en": [
+    "Ministry of Foreign Affairs",
+    "Beijing",
+    "Export Controls",
+    "China-US Economic and Trade Relations",
+    "AI Chips"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "negative",
+  "importance": 3,
+  "cluster_id": "evt-20261221-chinanews_gn-7bc7e5",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "chinanews_gn",
+      "source_tier": 1,
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752390.shtml",
+      "title_zh": "美国以协助伊朗石油贸易为由制裁中国公司 中方回应",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "source": "chinanews_gn",
+      "source_tier": 1,
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752382.shtml",
+      "title_zh": "马来西亚国民阵线宣布不再支持现任团结政府 中方回应",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "source": "chinanews_gn",
+      "source_tier": 1,
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752379.shtml",
+      "title_zh": "美国对古巴制裁涉及中国公司 中方：美方应立即停止干扰破坏中古正常合作",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

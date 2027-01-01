@@ -1,0 +1,115 @@
+{
+  "id": "20261230-xinhua_gz-872dfb",
+  "source": "xinhua_gz",
+  "source_name_zh": "新华网 贵州",
+  "source_name_en": "Xinhua Guizhou",
+  "source_media_id": "xinhua_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "xinhua",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://gz.news.cn/20261230/a98d3fe1b7cd47319f6a3d1ba52f465a/c.html",
+  "title_zh": "2026年“新时代的贵州人”发布仪式举行 徐麟作批示",
+  "title_en": "2026 \"New Era Guizhou People\" Award Ceremony Held, Xu Lin Issues Instructions",
+  "summary_zh": "12月29日，2026年“新时代的贵州人”发布仪式在贵阳举行，省委书记徐麟作批示，卢雍政出席并致发布辞，发布17名先进个人和2个先进集体。",
+  "summary_en": "On Dec 29 in Guiyang, Guizhou Party Secretary Xu Lin issued instructions at the 2026 \"New Era Guizhou People\" ceremony, which honored 17 individuals and 2 groups.",
+  "body_zh": "12月29日，2026年“新时代的贵州人”发布仪式在贵阳举行。省委书记徐麟作批示。省委常委、省委宣传部部长卢雍政出席并致发布辞。省人大常委会副主任王忠，副省长蔡朝林出席。\n徐麟在批示中向受表彰的先进集体和先进个人表示热烈祝贺，向长期奋战在全省各行各业建设一线的各族群众表示诚挚问候，希望全省广大党员、干部和各行各业工作者深学笃用习近平总书记考察贵州重要讲话精神，以先进典型为榜样，苦干实干、善作善成，在中国式现代化进程中展现贵州新风采，以实干实绩迎接党的二十一大胜利召开。\n仪式上公开发布了17名先进个人和2个先进集体。发布辞指出，伟大长征精神始终激励一代代贵州儿女团结奋斗、攻坚克难、赶超跨越，推动贵州高质量发展取得历史性成绩，全省各行业各领域涌现出一批先进典型，他们的事迹可学可做、精神可追可及，充分展现了新时代贵州人的时代风采。要以他们为榜样，坚定理想信念，用心用情解决群众急难愁盼，在破解发展难题、改革发展一线中真抓实干，努力在平凡岗位干出不平凡的业绩，奋发有为走好高质量发展新路。\n省有关部门、各市（州）党委宣传部、中央驻黔新闻单位、省主要新闻单位负责同志参加发布仪式。（记者 权若青）",
+  "image_url": null,
+  "published_at": "2026-12-30T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "party",
+  "keywords": [
+    "先进典型表彰",
+    "高质量发展"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xu-lin",
+      "name_zh": "徐麟",
+      "name_en": "Xu Lin"
+    },
+    {
+      "kind": "person",
+      "id": "lu-yongzheng",
+      "name_zh": "卢雍政",
+      "name_en": "Lu Yongzheng"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GZ",
+      "name_zh": "贵州",
+      "name_en": "Guizhou"
+    },
+    {
+      "kind": "location",
+      "id": "CN-GZ-GY",
+      "name_zh": "贵阳",
+      "name_en": "Guiyang"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "先进典型表彰",
+      "name_en": "Commendation of Model Individuals"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高质量发展",
+      "name_en": "High-Quality Development"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "徐麟",
+    "卢雍政",
+    "贵州",
+    "贵阳",
+    "先进典型表彰",
+    "高质量发展",
+    "习近平"
+  ],
+  "tags_en": [
+    "Xu Lin",
+    "Lu Yongzheng",
+    "Guizhou",
+    "Guiyang",
+    "Commendation of Model Individuals",
+    "High-Quality Development"
+  ],
+  "entities": {
+    "politicians": [
+      "lu-yongzheng",
+      "xi-jinping",
+      "xu-lin",
+      "xu-lin-guizhou",
+      {
+        "id": null,
+        "name_zh": "蔡朝林"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-GZ",
+      "CN-GZ-GY"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261230-xinhua_gz-872dfb",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

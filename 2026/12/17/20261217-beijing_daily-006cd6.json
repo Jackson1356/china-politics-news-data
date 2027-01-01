@@ -1,0 +1,88 @@
+{
+  "id": "20261217-beijing_daily-006cd6",
+  "source": "beijing_daily",
+  "source_name_zh": "北京日报",
+  "source_name_en": "Beijing Daily",
+  "source_media_id": "cac-cn-bj-5a3205a2e4",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-BJ",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://news.bjd.com.cn/2026/12/17/90096549.shtml",
+  "title_zh": "商务部：中国是帮欧洲解决问题的同路人，希望欧方充分重视中国企业诉求",
+  "title_en": "MOFCOM: China Is a Partner Helping Europe Solve Problems, Hopes EU Fully Values Chinese Firms' Demands",
+  "summary_zh": "12月17日，商务部新闻发言人黄玲就欧盟中国商会年度报告表示，中国是帮欧洲解决问题的同路人，希望欧方为中国企业提供公平、透明、开放、可预期的营商环境。",
+  "summary_en": "On December 17, MOFCOM spokesperson Huang Ling responded to the EU Chamber of Commerce in China's annual report, saying China is a partner helping Europe solve problems and urging the EU to provide a fair, transparent, open and predictable business environment for Chinese firms.",
+  "body_zh": "近日，欧盟中国商会发布了题为《向上平衡、携手应对挑战》的中国企业在欧盟发展年度报告，报告显示，多数在欧中企认为在欧经营成本上升，竞争压力增大，在欧发展战略正从“积极加码”转向“审慎深耕”。对此，商务部新闻发言人黄玲12月17日表示，中方多次强调，中国不是欧洲所面临经贸问题的制造者，而是可以帮助欧洲解决问题的同路人。中国企业在欧盟27国直接投资企业超过3200家，雇佣当地员工21.5万人，助力欧洲提升经济竞争力、改善民生福祉。希望欧方充分重视中国企业有关诉求，提供公平、透明、开放、可预期的营商环境。（北京日报社原创新闻作品）\n如遇作品内容、版权等问题，请在相关文章刊发之日起30日内与本网联系。版权侵权联系电话：010-85201664\n扫描二维码",
+  "image_url": null,
+  "published_at": "2026-12-17T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-17T10:13:41Z",
+  "topic": "foreign",
+  "keywords": [
+    "中欧经贸关系",
+    "营商环境",
+    "中国企业诉求"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "MOFCOM",
+      "name_zh": "商务部",
+      "name_en": "Ministry of Commerce"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中欧经贸关系",
+      "name_en": "China-EU Economic and Trade Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "营商环境",
+      "name_en": "Business Environment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中国企业诉求",
+      "name_en": "Demands of Chinese Enterprises"
+    }
+  ],
+  "tags_zh": [
+    "商务部",
+    "中欧经贸关系",
+    "营商环境",
+    "中国企业诉求"
+  ],
+  "tags_en": [
+    "Ministry of Commerce",
+    "China-EU Economic and Trade Relations",
+    "Business Environment",
+    "Demands of Chinese Enterprises"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "方多次"
+      }
+    ],
+    "institutions": [
+      "MOFCOM"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 3,
+  "cluster_id": "evt-20261217-beijing_daily-006cd6",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

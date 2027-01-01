@@ -1,0 +1,93 @@
+{
+  "id": "20270101-local_da_zhong_wang_cn_sd-130bb1",
+  "source": "local_da_zhong_wang_cn_sd",
+  "source_name_zh": "大众网",
+  "source_name_en": "大众网",
+  "source_media_id": "cac-cn-sd-9149c52ad8",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "local-media-system:CN-SD",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.dzwww.com/xinwen/guoneixinwen/202701/t20270101_18443051.htm",
+  "title_zh": "习近平发表二〇二七年新年贺词",
+  "title_en": "Xi Jinping Delivers 2027 New Year Address: Let Us March into 2027 with Love and Hope",
+  "summary_zh": "新年前夕，国家主席习近平通过中央广播电视总台和互联网发表二〇二七年新年贺词，向全国人民致以祝福。",
+  "summary_en": "On New Year's Eve, President Xi Jinping delivered his 2027 New Year address via China Media Group and the internet, extending his blessings to people across the nation.",
+  "body_zh": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。\n习近平：此刻，霞光渐隐，星河初现。从繁华都市到广袤乡村，无数家庭团聚在一起，亲朋围坐、孩子嬉闹、院落飘香。还有很多人正在为职责坚守、为事业打拼。人间烟火里的温情，千万奋斗者的奉献，绘就了辞旧迎新的最美画卷。\n让我们带着热爱和期许，一起奔赴2027。祝祖国时和岁稔、物阜民丰！祝大家三阳开泰、四时呈祥，福气满满、喜气洋洋！\n审核：王振霞",
+  "image_url": null,
+  "published_at": "2027-01-01T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "party",
+  "keywords": [
+    "新年贺词",
+    "奋斗奉献",
+    "国家发展"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": "Xi Jinping"
+    },
+    {
+      "kind": "institution",
+      "id": "CMG",
+      "name_zh": "中央广播电视总台",
+      "name_en": "China Media Group"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新年贺词",
+      "name_en": "New Year Address"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "奋斗奉献",
+      "name_en": "Dedication and Hard Work"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "国家发展",
+      "name_en": "National Development"
+    }
+  ],
+  "tags_zh": [
+    "习近平",
+    "中央广播电视总台",
+    "新年贺词",
+    "奋斗奉献",
+    "国家发展"
+  ],
+  "tags_en": [
+    "Xi Jinping",
+    "China Media Group",
+    "New Year Address",
+    "Dedication and Hard Work",
+    "National Development"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [
+      "CMG"
+    ],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 5,
+  "cluster_id": "evt-20270101-local_da_zhong_wang_cn_sd-130bb1",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

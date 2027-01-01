@@ -1,0 +1,118 @@
+{
+  "id": "20261221-gov_chen_yang-3272fb",
+  "source": "gov_chen_yang",
+  "source_name_zh": "沈阳市政府网",
+  "source_name_en": "沈阳 Government Portal",
+  "source_media_id": "gov-cn-prefecture-chen_yang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-LN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.shenyang.gov.cn/zwgk/zwdt/szfxx/zydt/202612/t20261221_5135815.html",
+  "title_zh": "辽宁省委宣传部召开机关干部大会 白英任省委宣传部部长",
+  "title_en": "Bai Ying Appointed Head of Liaoning Party Publicity Department",
+  "summary_zh": "12月19日，辽宁省委宣传部召开机关干部大会，宣布白英任省委宣传部部长，省委书记许昆林出席会议并讲话。",
+  "summary_en": "On Dec 19, the Liaoning Provincial Party Committee's Publicity Department held a cadre meeting announcing Bai Ying's appointment as its head; Party Secretary Xu Kunlin attended and spoke.",
+  "body_zh": "12月19日，省委宣传部召开机关干部大会，宣布关于省委有关领导同志任职的决定。省委书记许昆林出席会议并讲话。\n会上，省委常委、组织部部长李忠宣读省委决定。省委决定，白英同志任辽宁省委宣传部部长。\n许昆林在讲话中指出，这次干部调整变动，是根据党中央批准的省委领导班子换届人事安排，经过党中央通盘考虑、慎重研究决定的，充分体现了以习近平同志为核心的党中央对辽宁省委班子建设的高度重视和亲切关怀，体现了对辽宁干部的充分肯定和高度信任。省委坚决拥护党中央的决定。\n许昆林指出，近年来，全省宣传思想文化战线深入学习贯彻习近平文化思想，紧紧围绕全省中心大局，奋发进取、真抓实干，推动党的创新理论深入人心，持续壮大主流思想舆论，繁荣发展文化事业和文化产业，宣传思想文化队伍面貌一新，各项工作取得新进展新成效。\n白英、赵承作表态讲话。",
+  "image_url": null,
+  "published_at": "2026-12-21T12:00:00+00:00",
+  "event_date": "2026-12-19",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "personnel",
+  "keywords": [
+    "干部任职",
+    "宣传思想文化工作",
+    "领导班子换届"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "xu-kunlin",
+      "name_zh": "许昆林",
+      "name_en": "Xu Kunlin"
+    },
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "辽宁省委宣传部",
+      "name_en": "Publicity Department of the Liaoning Provincial Party Committee"
+    },
+    {
+      "kind": "location",
+      "id": "CN-LN",
+      "name_zh": "辽宁",
+      "name_en": "Liaoning"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "干部任职",
+      "name_en": "Cadre Appointment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "宣传思想文化工作",
+      "name_en": "Publicity and Cultural Work"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "领导班子换届",
+      "name_en": "Leadership Team Transition"
+    }
+  ],
+  "tags_zh": [
+    "许昆林",
+    "辽宁省委宣传部",
+    "辽宁",
+    "干部任职",
+    "宣传思想文化工作",
+    "领导班子换届"
+  ],
+  "tags_en": [
+    "Xu Kunlin",
+    "Publicity Department of the Liaoning Provincial Party Committee",
+    "Liaoning",
+    "Cadre Appointment",
+    "Publicity and Cultural Work",
+    "Leadership Team Transition"
+  ],
+  "entities": {
+    "politicians": [
+      "xu-kunlin",
+      {
+        "id": null,
+        "name_zh": "林在"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-LN"
+    ],
+    "companies": [
+      {
+        "name_zh": "辽宁省委宣传部",
+        "name_en": "Publicity Department of the Liaoning Provincial Party Committee"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261221-gov_chen_yang-3272fb",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_chen_yang",
+      "source_tier": 4,
+      "url": "https://www.shenyang.gov.cn/zwgk/zwdt/zwyw/202612/t20261221_5135803.html",
+      "title_zh": "省委办公厅召开机关干部大会 宣布省委有关任职决定 许昆林出席会议并讲话-政务要闻-沈阳市人民政府",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

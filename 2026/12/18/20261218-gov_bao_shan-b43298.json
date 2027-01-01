@@ -1,0 +1,95 @@
+{
+  "id": "20261218-gov_bao_shan-b43298",
+  "source": "gov_bao_shan",
+  "source_name_zh": "保山市政府网",
+  "source_name_en": "保山 Government Portal",
+  "source_media_id": "gov-cn-prefecture-bao_shan",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-YN",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.baoshan.gov.cn/info/1037/10429014.htm",
+  "title_zh": "学习贯彻党的二十届五中全会精神市委宣讲团报告会在龙陵举行",
+  "title_en": "Municipal Preaching Team Holds Report Meeting on the Spirit of the Fifth Plenary Session of the 20th CPC Central Committee in Longling",
+  "summary_zh": "12月17日，学习贯彻党的二十届五中全会精神市委宣讲团报告会在云南龙陵举行，市委宣讲团成员刘新平作专题宣讲，县委书记牛永东主持。",
+  "summary_en": "On Dec 17, a municipal preaching team report meeting on the spirit of the Fifth Plenary Session of the 20th CPC Central Committee was held in Longling, Yunnan, with Liu Xinping lecturing and County Party Secretary Niu Yongdong presiding.",
+  "body_zh": "12月17日，学习贯彻党的二十届五中全会精神市委宣讲团报告会在龙陵举行。市委宣讲团成员、市委宣传部分管日常工作的副部长刘新平作专题宣讲。\n县委书记牛永东主持会议并讲话，李永标、赵兴灿等在家的县级领导参加会议。\n报告会上，刘新平围绕学习贯彻习近平总书记在党的二十届五中全会上的重要讲话精神和全会通过的《决定》，从深刻认识全会的重要意义，深入学习领会习近平总书记在党的二十届五中全会上的重要讲话精神，全面准确理解持之以恒推进全面从严治党的总体要求、战略任务和重大举措，推动全会精神落地，以实干实绩书写保山高质量发展新答卷等方面，结合保山和龙陵实际，对全会精神作了系统解读和深入阐释。\n会议要求，全县各级党组织要在深学细悟上下功夫，把全会精神同习近平党建思想、习近平总书记考察云南重要讲话精神以及省第十二次党代会、市第六次党代会和县第十五次党代会确定的各项目标任务结合起来，把全面从严治党贯穿经济社会发展各方面全过程。要在宣传阐释上求实效，严格对照全会公报、《决定》以及权威解读，紧扣龙陵管党治党、基层治理、产业发展等实际，全方位、多角度、深层次、多形式宣传解读全会精神，让广大党员干部群众听得懂、记得住、用得上。要在落地转化上见真章，拿出拼搏实干的劲头、务实见效的举措、聚力攻坚的行动，推动全会精神落实到具体的项目上、产业上，当好龙陵现代化建设的坚定执行者、行动派和实干家。\n当天，刘新平还到龙陵县木城乡老满坡村开展基层宣讲，与边境一线党员干部群众面对面交流，推动全会精神深入人心。",
+  "image_url": null,
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "event_date": "2026-12-17",
+  "ingested_at": "2026-12-19T09:50:44Z",
+  "topic": "party",
+  "keywords": [
+    "二十届五中全会精神",
+    "全面从严治党",
+    "基层宣讲"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-YN",
+      "name_zh": "云南",
+      "name_en": ""
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "二十届五中全会精神",
+      "name_en": "Spirit of the Fifth Plenary Session of the 20th CPC Central Committee"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全面从严治党",
+      "name_en": "Full and Rigorous Party Self-Governance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "基层宣讲",
+      "name_en": "Grassroots Preaching"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "云南",
+    "二十届五中全会精神",
+    "全面从严治党",
+    "基层宣讲",
+    "习近平"
+  ],
+  "tags_en": [
+    "Spirit of the Fifth Plenary Session of the 20th CPC Central Committee",
+    "Full and Rigorous Party Self-Governance",
+    "Grassroots Preaching"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "牛永东"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-YN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261218-gov_bao_shan-b43298",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

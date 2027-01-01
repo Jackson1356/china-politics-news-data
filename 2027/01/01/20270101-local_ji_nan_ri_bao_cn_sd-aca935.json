@@ -1,0 +1,95 @@
+{
+  "id": "20270101-local_ji_nan_ri_bao_cn_sd-aca935",
+  "source": "local_ji_nan_ri_bao_cn_sd",
+  "source_name_zh": "济南日报",
+  "source_name_en": "济南日报",
+  "source_media_id": "cac-cn-sd-0a2a8429e2",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "local-media-system:CN-SD",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://news.e23.cn/jnnews/2027-01-01/2027010100031.html",
+  "title_zh": "孙喜民主持召开市政府常务会议 研究优化营商环境创新提升行动等事项",
+  "title_en": "Sun Ximin Chairs Municipal Government Executive Meeting on Business Environment Improvement Measures",
+  "summary_zh": "2026年12月31日，济南市委副书记、代市长孙喜民主持召开市政府常务会议，研究《济南市优化营商环境创新提升行动实施方案（2027版）》及配套措施等事项。",
+  "summary_en": "On December 31, 2026, Sun Ximin, Acting Mayor of Jinan, chaired a municipal government executive meeting to review the 2027 action plan for improving the business environment and its supporting measures.",
+  "body_zh": "孙喜民主持召开市政府常务会议 研究优化营商环境创新提升行动等事项\n本报2026年12月31日讯(记者 林江丽)今天，市委副书记、代市长孙喜民主持召开市政府常务会议，研究优化营商环境创新提升行动等事项。\n会议听取了关于《济南市优化营商环境创新提升行动实施方案(2027版)》及配套措施起草情况的汇报，审议了2026年全市优化营商环境和推进政府职能转变工作情况，指出要落实落细各项政策举措，聚焦重点领域创新突破，进一步健全涉企诉求全链条闭环处置体系，持续提升服务便利化水平，全力营造稳定、公平、透明、可预期的发展环境。\n会议还研究了其他事项。\n新闻排行\n进入新闻中心",
+  "image_url": null,
+  "published_at": "2027-01-01T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2027-01-01T11:34:25Z",
+  "topic": "economy",
+  "keywords": [
+    "优化营商环境",
+    "政府职能转变"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "孙喜民",
+      "name_en": "Sun Ximin"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SD-JN",
+      "name_zh": "济南",
+      "name_en": "Jinan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "优化营商环境",
+      "name_en": "Business Environment Improvement"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "政府职能转变",
+      "name_en": "Transformation of Government Functions"
+    }
+  ],
+  "tags_zh": [
+    "孙喜民",
+    "济南",
+    "优化营商环境",
+    "政府职能转变"
+  ],
+  "tags_en": [
+    "Sun Ximin",
+    "Jinan",
+    "Business Environment Improvement",
+    "Transformation of Government Functions"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "孙喜民"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-SD-JN"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20270101-local_ji_nan_ri_bao_cn_sd-aca935",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_ji_nan",
+      "source_tier": 4,
+      "url": "https://www.jinan.gov.cn/col/col52/art/2027/art_210a14914717499f8910e4ef836a4085.html",
+      "title_zh": "孙喜民主持召开市政府常务会议",
+      "published_at": "2027-01-01T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

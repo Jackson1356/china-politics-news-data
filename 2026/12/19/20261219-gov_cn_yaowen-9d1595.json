@@ -1,0 +1,106 @@
+{
+  "id": "20261219-gov_cn_yaowen-9d1595",
+  "source": "gov_cn_yaowen",
+  "source_name_zh": "中国政府网 要闻",
+  "source_name_en": "State Council Top News",
+  "source_media_id": "gov_cn",
+  "source_admin_level": "central",
+  "source_parent_org_id": "state_council",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089359.htm",
+  "title_zh": "王毅同塔吉克斯坦外长穆赫里丁会谈",
+  "title_en": "Wang Yi Holds Talks with Tajik Foreign Minister Muhriddin",
+  "summary_zh": "中共中央政治局委员、外交部长王毅18日在北京同塔吉克斯坦外长穆赫里丁举行会谈，双方就中塔关系和中国－中亚合作交换意见。",
+  "summary_en": "Chinese Foreign Minister Wang Yi held talks with Tajik Foreign Minister Muhriddin in Beijing on Dec 18, discussing bilateral ties and China-Central Asia cooperation.",
+  "body_zh": "新华社北京12月18日电 中共中央政治局委员、外交部长王毅18日在北京同塔吉克斯坦外长穆赫里丁举行会谈。\n王毅欢迎穆赫里丁访华并出席中国－中亚外长第七次会晤，表示在习近平主席和拉赫蒙总统战略引领下，中塔关系保持高位运行。中方愿同塔方以明年两国建交35周年为契机，推动中塔关系迈上新台阶，愿共同筹备好第三届中国－中亚峰会。\n穆赫里丁就甘肃地震向中方表达慰问，表示愿同中方落实好两国元首共识，筑牢塔中新时代全面战略合作伙伴关系，推动中国－中亚机制取得长足发展。",
+  "image_url": null,
+  "published_at": "2026-12-19T12:00:00+00:00",
+  "event_date": "2026-12-18",
+  "ingested_at": "2026-12-21T11:05:48Z",
+  "topic": "foreign",
+  "keywords": [
+    "中塔关系",
+    "中国－中亚合作"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "穆赫里丁",
+      "name_en": "Sirojiddin Muhriddin"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中塔关系",
+      "name_en": "China-Tajikistan Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中国－中亚合作",
+      "name_en": "China-Central Asia Cooperation"
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "穆赫里丁",
+    "外交部",
+    "北京",
+    "中塔关系",
+    "中国－中亚合作"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Sirojiddin Muhriddin",
+    "Ministry of Foreign Affairs",
+    "Beijing",
+    "China-Tajikistan Relations",
+    "China-Central Asia Cooperation"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-yi",
+      {
+        "id": null,
+        "name_zh": "方表达"
+      }
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261219-cpcnews-ae93ef",
+  "is_cluster_canonical": false,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

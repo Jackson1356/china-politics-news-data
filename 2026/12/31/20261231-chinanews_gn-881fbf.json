@@ -1,0 +1,110 @@
+{
+  "id": "20261231-chinanews_gn-881fbf",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-31/10757999.shtml",
+  "title_zh": "十四届全国人大五次会议将于2027年3月5日在北京召开",
+  "title_en": "Fifth Session of the 14th National People's Congress to Open in Beijing on March 5, 2027",
+  "summary_zh": "全国人大常委会第二十六次会议12月31日表决通过决定，十四届全国人大五次会议将于2027年3月5日在北京召开。",
+  "summary_en": "The 26th session of the NPC Standing Committee voted on Dec 31 to convene the fifth session of the 14th National People's Congress in Beijing on March 5, 2027.",
+  "body_zh": "十四届全国人大五次会议将于2027年3月5日在北京召开\n中新社北京12月31日电 十四届全国人大常委会第二十六次会议2026年12月31日表决通过了关于召开十四届全国人大五次会议的决定。根据决定，十四届全国人大五次会议将于2027年3月5日在北京召开。\n决定建议十四届全国人大五次会议的议程是：审议政府工作报告；审查2026年国民经济和社会发展计划执行情况与2027年国民经济和社会发展计划草案的报告、2027年国民经济和社会发展计划草案；审查2026年中央和地方预算执行情况与2027年中央和地方预算草案的报告、2027年中央和地方预算草案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国国有资产法(草案)》的议案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国刑事诉讼法(修正草案)》的议案；审议全国人民代表大会常务委员会关于提请审议《第十四届全国人民代表大会第五次会议关于第十五届全国人民代表大会代表名额和选举问题的决定(草案)》的议案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国香港特别行政区选举第十五届全国人民代表大会代表的办法(草案)》的议案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国澳门特别行政区选举第十五届全国人民代表大会代表的办法(草案)》的议案；审议全国人民代表大会常务委员会工作报告；审议最高人民法院工作报告；审议最高人民检察院工作报告。(完)\n国内新闻精选：\n- 2026年12月31日 16:12:24\n- 2026年12月31日 15:54:31\n- 2026年12月31日 14:24:07\n- 2026年12月31日 11:22:24\n- 2026年12月31日 09:01:37\n- 2026年12月31日 08:11:32\n- 2026年12月30日 11:22:29\n- 2026年12月30日 07:47:28\n- 2026年12月29日 16:43:03\n- 2026年12月29日 14:32:57",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "party",
+  "keywords": [
+    "全国人大会议",
+    "立法议程"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "全国人大常委会",
+      "name_en": "NPC Standing Committee"
+    },
+    {
+      "kind": "institution",
+      "id": "NPC",
+      "name_zh": "全国人民代表大会",
+      "name_en": "National People's Congress"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全国人大会议",
+      "name_en": "NPC Session"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "立法议程",
+      "name_en": "Legislative Agenda"
+    }
+  ],
+  "tags_zh": [
+    "全国人大常委会",
+    "全国人民代表大会",
+    "北京",
+    "全国人大会议",
+    "立法议程"
+  ],
+  "tags_en": [
+    "NPC Standing Committee",
+    "National People's Congress",
+    "Beijing",
+    "NPC Session",
+    "Legislative Agenda"
+  ],
+  "entities": {
+    "politicians": [
+      {
+        "id": null,
+        "name_zh": "程是"
+      }
+    ],
+    "institutions": [
+      "NPC"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "全国人大常委会",
+        "name_en": "NPC Standing Committee"
+      }
+    ]
+  },
+  "sentiment": "neutral",
+  "importance": 4,
+  "cluster_id": "evt-20261231-chinanews_gn-881fbf",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090184.htm",
+      "title_zh": "十四届全国人大五次会议将于2027年3月5日在京召开",
+      "published_at": "2026-12-31T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

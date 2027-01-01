@@ -1,0 +1,102 @@
+{
+  "id": "20261231-gov_xu_chang-bdd401",
+  "source": "gov_xu_chang",
+  "source_name_zh": "许昌市政府网",
+  "source_name_en": "许昌 Government Portal",
+  "source_media_id": "gov-cn-prefecture-xu_chang",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-HA",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.xuchang.gov.cn/ywdt/001004/001004002/20261231/cd4c6c4a-bec8-4e21-b308-dd996cb86059.html",
+  "title_zh": "建安区区长刘建伟主持召开区政府第64次常务会议",
+  "title_en": "Jian'an District Head Liu Jianwei Chairs 64th District Government Executive Meeting",
+  "summary_zh": "12月31日，许昌市建安区区长刘建伟主持召开区政府第64次常务会议，传达学习习近平总书记重要讲话精神及省委、市委经济工作会议精神，研究部署经济运行、安全生产等工作。",
+  "summary_en": "On Dec 31, Jian'an District head Liu Jianwei chaired the 64th district government executive meeting in Xuchang, conveying central and provincial economic work conference guidance and deploying economic and workplace safety tasks.",
+  "body_zh": "12月31日，区长刘建伟主持召开建安区人民政府第64次常务会议，传达学习习近平总书记在中共中央政治局民主生活会上的重要讲话精神，传达学习省委、市委经济工作会议精神，听取2026年全区经济社会发展情况及2027年经济社会发展建议汇报，组织学习国务院《生产安全事故隐患排查治理条例》，传达上级领导批示精神及2026年度省安全生产、防灾减灾救灾和消防工作考核巡查反馈会精神，研究部署经济运行、安全生产等工作。\n会议传达学习习近平总书记在中共中央政治局民主生活会上的重要讲话精神。指出各级各部门要认真学习领会，不折不扣抓好贯彻落实。要持续加强党性修养，坚持用习近平新时代中国特色社会主义思想凝心铸魂，扎实做好民主生活会筹备召开工作，把对党忠诚落实到贯彻党中央决策部署实际行动中。要着力提高能力素质，强化战略思维、系统观念、底线思维，不断提升科学决策、民主决策、依法决策水平，加强经济运行、项目运作、招商引资等业务学习，补齐能力短板，克服本领恐慌。要全力抓好工作落实，全面复盘年度目标任务，补齐短板弱项，统筹谋划新一年各项工作，细化量化任务指标，压实工作责任，为明年工作实现良好开局筑牢基础。\n会议传达学习省委、市委经济工作会议精神，听取2026年全区经济社会发展情况及2027年经济社会发展建议的汇报。指出全区上下要学深悟透上级会议精神，推动各项任务落地落实。要紧盯目标任务加压奋进，对标省、市工作部署，围绕消费提振、项目投资、科技创新、产业培育等重点领域细化落实举措，做大做强主导产业，用心服务存量企业、助力企业纾困解难，持续培育发展增量，健全项目常态化谋划机制，运用改革创新办法破解发展难题，积极争取上级试点示范政策支持。要健全机制强化督查落实，用好经济运行监测调度、重大项目专班推进等工作机制，政府督查部门要常态化开展督导检查，及时补齐工作短板，保障各项工作高效落地。",
+  "image_url": null,
+  "published_at": "2026-12-31T12:00:00+00:00",
+  "event_date": "2026-12-31",
+  "ingested_at": "2026-12-31T11:11:32Z",
+  "topic": "economy",
+  "keywords": [
+    "经济运行",
+    "安全生产",
+    "贯彻落实中央精神"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": null,
+      "name_zh": "刘建伟",
+      "name_en": "Liu Jianwei"
+    },
+    {
+      "kind": "location",
+      "id": null,
+      "name_zh": "建安区",
+      "name_en": "Jian'an District"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "经济运行",
+      "name_en": "Economic Operation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "安全生产",
+      "name_en": "Workplace Safety"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "贯彻落实中央精神",
+      "name_en": "Implementing Central Guidance"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "刘建伟",
+    "建安区",
+    "经济运行",
+    "安全生产",
+    "贯彻落实中央精神",
+    "习近平"
+  ],
+  "tags_en": [
+    "Liu Jianwei",
+    "Jian'an District",
+    "Economic Operation",
+    "Workplace Safety",
+    "Implementing Central Guidance"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping",
+      {
+        "id": null,
+        "name_zh": "刘建伟"
+      }
+    ],
+    "institutions": [],
+    "locations": [],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261231-gov_xu_chang-bdd401",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

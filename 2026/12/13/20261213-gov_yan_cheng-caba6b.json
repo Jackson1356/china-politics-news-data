@@ -1,0 +1,93 @@
+{
+  "id": "20261213-gov_yan_cheng-caba6b",
+  "source": "gov_yan_cheng",
+  "source_name_zh": "盐城市政府网",
+  "source_name_en": "盐城 Government Portal",
+  "source_media_id": "gov-cn-prefecture-yan_cheng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "http://www.jiangsu.gov.cn/art/2026/12/13/art_60096_11873959.html",
+  "title_zh": "江苏省领导调度部署雨雪冰冻灾害防范应对工作",
+  "title_en": "Jiangsu Provincial Leaders Deploy Response to Rain, Snow and Freezing Disasters",
+  "summary_zh": "12月12日，江苏省委常委、常务副省长张文兵通过省政府总值班室视频系统，调度部署全省雨雪冰冻灾害防范应对工作，要求保障群众安全温暖过冬。",
+  "summary_en": "On December 12, Zhang Wenbing, executive vice governor of Jiangsu, deployed the province's response to rain, snow and freezing disasters via the provincial government's video system, ordering measures to keep residents safe and warm through winter.",
+  "body_zh": "当前位置：\n省领导调度部署雨雪冰冻灾害防范应对工作\n12月12日，省委常委、常务副省长张文兵通过省政府总值班室视频系统，调度部署全省雨雪冰冻灾害防范应对工作。\n会议强调，要充分发挥村、社区等基层组织作用，加强农业设施加固和作物防冻保苗，强化取暖安全宣传教育，做好走访排查工作，加强对独居老人、留守儿童、困难群体等的关爱帮扶，确保群众安全温暖过冬。要抓好高速公路、城市高架、道路桥梁、隧道、轨道交通等领域扫雪除冰，加强道路巡逻和路面保障，加密供水、供气、供热、通信等管网线路巡检，保障群众生产生活秩序。要加强农村危旧房屋、在建工地临时建筑物和自建房等排查除险。要严格执行24小时值班和领导带班制度，前置备勤应急救援力量，及时报告、高效处置险情灾情，确保人民群众生命财产安全和社会大局稳定。\n会上，省气象局通报了最新气象情况，省有关部门和徐州市、连云港市、宿迁市分别汇报了防范应对工作。",
+  "image_url": null,
+  "published_at": "2026-12-13T12:00:00+00:00",
+  "event_date": "2026-12-12",
+  "ingested_at": "2026-12-13T18:01:34Z",
+  "topic": "welfare",
+  "keywords": [
+    "雨雪冰冻灾害防范",
+    "应急管理",
+    "民生保障"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "zhang-wenbing",
+      "name_zh": "张文兵",
+      "name_en": "Zhang Wenbing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-JS",
+      "name_zh": "江苏",
+      "name_en": "Jiangsu"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "雨雪冰冻灾害防范",
+      "name_en": "Rain, Snow and Freezing Disaster Prevention"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "应急管理",
+      "name_en": "Emergency Management"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "民生保障",
+      "name_en": "Livelihood Security"
+    }
+  ],
+  "tags_zh": [
+    "张文兵",
+    "江苏",
+    "雨雪冰冻灾害防范",
+    "应急管理",
+    "民生保障"
+  ],
+  "tags_en": [
+    "Zhang Wenbing",
+    "Jiangsu",
+    "Rain, Snow and Freezing Disaster Prevention",
+    "Emergency Management",
+    "Livelihood Security"
+  ],
+  "entities": {
+    "politicians": [
+      "zhang-wenbing"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261213-gov_yan_cheng-caba6b",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

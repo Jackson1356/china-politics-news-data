@@ -1,0 +1,92 @@
+{
+  "id": "20261215-gov_yan_cheng-9ed687",
+  "source": "gov_yan_cheng",
+  "source_name_zh": "盐城市政府网",
+  "source_name_en": "盐城 Government Portal",
+  "source_media_id": "gov-cn-prefecture-yan_cheng",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "government:CN-JS",
+  "source_authority": "first_party_gov_cn_portal",
+  "source_url": "https://www.yancheng.gov.cn/art/2026/12/15/art_49_4475702.html",
+  "title_zh": "盐城市政府党组（扩大）会议召开",
+  "title_en": "Yancheng Municipal Government Party Group Holds Expanded Meeting",
+  "summary_zh": "12月14日上午，盐城市政府党组（扩大）会议召开，市长吴炜主持并讲话，学习贯彻中央经济工作会议精神，部署扩大内需、产业升级、网络治理等工作。",
+  "summary_en": "On Dec 14, Yancheng Mayor Wu Wei chaired an expanded municipal government Party group meeting to study the Central Economic Work Conference spirit and plan work on demand, industry and internet governance.",
+  "body_zh": "12月14日上午，市政府党组（扩大）会议召开，深入学习习近平总书记近期重要讲话重要指示精神。市政府党组书记、市长吴炜主持会议并讲话。\n会议强调，要认真学习中央经济工作会议精神，与省市党代会部署一体贯彻落实，坚定发展信心、保持战略定力，谋细谋实明年的重点工程、重大项目和重要事项，推动经济持续向新向优向好发展。要准确把握国家政策导向，围绕扩大内需、产业升级、科技创新等重点领域，系统梳理政策清单、项目清单和资金争取清单，努力把政策机遇转化为发展实效。要集中精力冲刺全年，进一步找差补短、提质增效、争先进位，全力以赴完成今年各项目标任务，努力实现“十五五”良好开局。\n会议指出，要深入学习贯彻习近平总书记在《求是》杂志上发表的重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》，强化网络阵地意识，压实各地各部门管网治网责任，健全信息共享、会商研判、协同处置机制。要加强网络文明建设，丰富优质内容供给，积极倡导正面声音、主流价值、时代新风。要坚持把网络舆情应对、安全防护纳入日常管理，坚决整治网络乱象，牢牢把握网络治理主动权。\n会议指出，要认真学习领会习近平总书记对法治宣传教育工作作出的重要指示精神，坚持法治为民，把普法融入执法、司法和法律服务全过程，推动普法工作常态化、长效化。要创新方式方法，用好以案释法、数智普法等手段，真正让群众记得住、用得上。市政府领导班子成员要带头尊法学法守法用法，牢固树立依法行政、依法履职意识，自觉在法治轨道上想问题、作决策、办事情，为推动高质量发展提供有力法治保障。\n有关同志作交流发言。",
+  "image_url": null,
+  "published_at": "2026-12-15T12:00:00+00:00",
+  "event_date": "2026-12-14",
+  "ingested_at": "2026-12-15T23:33:10Z",
+  "topic": "party",
+  "keywords": [
+    "扩大内需",
+    "产业升级",
+    "网络治理"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-JS-YC",
+      "name_zh": "盐城",
+      "name_en": "Yancheng"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "扩大内需",
+      "name_en": "Expanding Domestic Demand"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "产业升级",
+      "name_en": "Industrial Upgrading"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "网络治理",
+      "name_en": "Internet Governance"
+    },
+    {
+      "kind": "person",
+      "id": "xi-jinping",
+      "name_zh": "习近平",
+      "name_en": ""
+    }
+  ],
+  "tags_zh": [
+    "盐城",
+    "扩大内需",
+    "产业升级",
+    "网络治理",
+    "习近平"
+  ],
+  "tags_en": [
+    "Yancheng",
+    "Expanding Domestic Demand",
+    "Industrial Upgrading",
+    "Internet Governance"
+  ],
+  "entities": {
+    "politicians": [
+      "xi-jinping"
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-JS-YC"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261215-gov_yan_cheng-9ed687",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

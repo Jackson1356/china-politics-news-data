@@ -1,0 +1,111 @@
+{
+  "id": "20261209-paper_zhengjing-fd6741",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34660437",
+  "title_zh": "京沪高铁再提速，列车将全部按时速350公里运行",
+  "title_en": "Beijing-Shanghai High-Speed Railway Speeds Up: All Trains to Run at 350 km/h",
+  "summary_zh": "12月28日零时起全国铁路实行2027年一季度新运行图，京沪高铁列车全部按时速350公里运行，客座能力提升13%，并首次开行北京南至上海虹桥一站直达列车。",
+  "summary_en": "Starting Dec 28, China's railways will adopt the 2027 Q1 timetable, with all Beijing-Shanghai high-speed trains running at 350 km/h, a 13% capacity increase, and the first nonstop Beijing South-Shanghai Hongqiao services.",
+  "body_zh": "京沪高铁再提速，列车将全部按时速350公里运行\n记者从中国国家铁路集团有限公司获悉，12月28日零时起，全国铁路将实行2027年一季度列车运行图。调图后，京沪高铁列车将全部采用复兴号动车组担当，按时速350公里高标运行，平均旅行速度提升3.6%，全线客座能力提升13%。\n此次调图，铁路部门将优化主要干线高铁列车开行方案，在出行需求旺盛的区间扩充运能，增加中间站停站2000余站次。其中，京沪高铁安排G字头列车628列，包括停站少、旅时短的大站快车141列，较调图前增加52列。北京南至上海虹桥间首次开行一站直达列车4列，两地间最快旅行时间为4小时08分。\n此外，12月28日零时起，全国铁路将同步实施第二批列车车次变更，启用新的动车组列车车次编码体系。调图后，全国铁路安排图定旅客列车12418列、货物列车24068列，分别较调图前增加219列、94列。\n根据2026版《列车车次编排规定》，最高运行时速350公里的复兴号动车组列车使用G字头，最高运行时速300公里的动车组列车使用T字头，最高运行时速200公里至250公里的动车组列车使用K字头。最高运行时速200公里及以下的动力集中动车组列车和城际旅客列车分别使用D字头、C字头，最高运行时速160公里及以下的市郊旅客列车继续沿用S字头。\n根据新图，铁路部门将在京津冀、长三角、粤港澳、成渝等主要经济圈城市间安排开行夕发朝至的G、T、K字头高铁动卧列车80列，较调图前增加26列。\n铁路部门提示，新图车票将于12月14日起陆续发售，其中试点预约购票服务的京沪高铁、京沪铁路列车车票将于12月9日起陆续兑现，旅客可通过铁路12306查询列车开行信息。",
+  "image_url": null,
+  "published_at": "2026-12-09T12:00:00+00:00",
+  "event_date": "2026-12-28",
+  "ingested_at": "2026-12-09T16:50:53Z",
+  "topic": "economy",
+  "keywords": [
+    "铁路调图",
+    "京沪高铁",
+    "高铁提速",
+    "客运运力"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": "CRG",
+      "name_zh": "中国国家铁路集团有限公司",
+      "name_en": "China State Railway Group"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "location",
+      "id": "CN-SH",
+      "name_zh": "上海",
+      "name_en": "Shanghai"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "铁路调图",
+      "name_en": "Railway Timetable Adjustment"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "京沪高铁",
+      "name_en": "Beijing-Shanghai High-Speed Railway"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "高铁提速",
+      "name_en": "High-Speed Rail Speed Increase"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "客运运力",
+      "name_en": "Passenger Capacity"
+    }
+  ],
+  "tags_zh": [
+    "中国国家铁路集团有限公司",
+    "北京",
+    "上海",
+    "铁路调图",
+    "京沪高铁",
+    "高铁提速",
+    "客运运力"
+  ],
+  "tags_en": [
+    "China State Railway Group",
+    "Beijing",
+    "Shanghai",
+    "Railway Timetable Adjustment",
+    "Beijing-Shanghai High-Speed Railway",
+    "High-Speed Rail Speed Increase",
+    "Passenger Capacity"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [
+      "CRG"
+    ],
+    "locations": [
+      "CN-BJ",
+      "CN-SH"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261209-paper_zhengjing-fd6741",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "20261226-cjn-400104",
+  "source": "cjn",
+  "source_name_zh": "长江日报",
+  "source_name_en": "Yangtze Daily (Wuhan)",
+  "source_media_id": "cjn",
+  "source_admin_level": "prefecture",
+  "source_parent_org_id": "wuhan_media_group",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://news.cjn.cn/bsy/yw/202612/t5372691.htm",
+  "title_zh": "2026年武汉英才颁证仪式暨《大城·知音》人才专场演出举行",
+  "title_en": "2026 Wuhan Talent Certificate Ceremony and 'Great City · Soulmate' Talent Special Performance Held",
+  "summary_zh": "2026年武汉英才颁证仪式暨人才专场演出举行，孙志洋、熊征宇为8位代表颁发武汉英才证书，并强调实施人才强市战略、优化人才政策。",
+  "summary_en": "Wuhan held its 2026 Talent Certificate Ceremony and a talent-themed performance, where Sun Zhiyang and Xiong Zhengyu presented certificates to eight representatives and stressed the city's talent-first strategy and improved talent policies.",
+  "body_zh": "2026年武汉英才颁证仪式暨《大城·知音》人才专场演出举行\n活动现场，武汉英才战略科技人才丁琪超、武汉英才卓越工程师严诗佳分别发言。孙志洋、熊征宇为武汉联影科技高级工程师史爱伟、中南建筑设计院数字中心主任张慎等8位代表颁发武汉英才证书。\n孙志洋代表市委、市政府向入选英才表示热烈祝贺，向长期以来关心支持武汉发展的社会各界人士表示衷心感谢。他说，人才是第一资源，武汉自古就有崇文重教、尊才爱才的文化基因。进入新时代，武汉坚持把人才工作作为推动高质量发展的基础性、战略性工作，出台多项人才政策，优化实施“武汉英才计划”，推动人才工作取得新进展新突破，大批优秀人才从世界各地集聚武汉。\n孙志洋说，当前，武汉发展蒸蒸日上、热气腾腾，在全国全省发展大局中的地位进一步提升，正集聚天时、地利、人和多重优势，步入转型发展的快车道。武汉将坚定不移实施人才强市战略，进一步加大改革力度，优化人才政策，完善服务体系，积极争创国家吸引集聚人才平台，把武汉建成海内外英才创新创业的热土、追梦圆梦的福地。\n孙志洋强调，要突出事业聚才，加快建设武汉区域科技创新中心，构建体现武汉优势的现代化产业体系，让各类人才在武汉发展有舞台、成长有阶梯、出彩有机会。要突出环境留才，树立经营城市理念，以绣花功夫做精城市品质，以特色风貌做优城市品位，以规划引领做强城市品牌，让各类人才愿意来、留得住。要突出服务稳才，持续优化生活服务，提供更多满足精神需求的高品质服务，让人才在武汉静心工作、舒心生活。希望各位英才成为武汉的城市合伙人，与这座英雄城市结成奋斗共同体、发展共同体，创造更加辉煌的事业，成就更加美好的未来。\n颁证仪式结束后，与会领导、人才代表一同观看《大城·知音》人才专场演出。\n市领导王发读、叶文静、叶晓飞参加活动。",
+  "image_url": null,
+  "published_at": "2026-12-26T12:00:00+00:00",
+  "event_date": null,
+  "ingested_at": "2026-12-27T10:42:25Z",
+  "topic": "personnel",
+  "keywords": [
+    "人才强市战略",
+    "武汉英才计划",
+    "人才政策"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "sun-zhiyang-guangzhou",
+      "name_zh": "孙志洋",
+      "name_en": "Sun Zhiyang"
+    },
+    {
+      "kind": "location",
+      "id": "CN-HB-WH",
+      "name_zh": "武汉",
+      "name_en": "Wuhan"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人才强市战略",
+      "name_en": "Talent-Strengthening City Strategy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "武汉英才计划",
+      "name_en": "Wuhan Talent Program"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "人才政策",
+      "name_en": "Talent Policy"
+    }
+  ],
+  "tags_zh": [
+    "孙志洋",
+    "武汉",
+    "人才强市战略",
+    "武汉英才计划",
+    "人才政策"
+  ],
+  "tags_en": [
+    "Sun Zhiyang",
+    "Wuhan",
+    "Talent-Strengthening City Strategy",
+    "Wuhan Talent Program",
+    "Talent Policy"
+  ],
+  "entities": {
+    "politicians": [
+      "sun-zhiyang-guangzhou",
+      {
+        "id": null,
+        "name_zh": "叶晓飞"
+      }
+    ],
+    "institutions": [],
+    "locations": [
+      "CN-HB-WH"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 2,
+  "cluster_id": "evt-20261226-cjn-400104",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

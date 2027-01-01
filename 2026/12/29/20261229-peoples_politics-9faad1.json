@@ -1,0 +1,104 @@
+{
+  "id": "20261229-peoples_politics-9faad1",
+  "source": "peoples_politics",
+  "source_name_zh": "人民网 政治",
+  "source_name_en": "People's Daily Politics",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://politics.people.com.cn/n1/2026/1229/c461001-40860082.html",
+  "title_zh": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+  "title_en": "Foreign-Language and Ethnic-Language Editions of Key Documents of the Fifth Plenary Session of the 20th CPC Central Committee Published",
+  "summary_zh": "12月29日，党的二十届五中全会公报、全面从严治党《决定》及其说明的10种外文版和7种民族文版出版，即日起公开发行。",
+  "summary_en": "On December 29, the communique and the decision on full and rigorous Party self-governance from the Fifth Plenary Session of the 20th CPC Central Committee were published in 10 foreign languages and 7 ethnic-minority languages for public distribution.",
+  "body_zh": "党的二十届五中全会主要文件外文版和民族文版出版发行\n新华社北京12月29日电 《中国共产党第二十届中央委员会第五次全体会议公报》《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》《关于〈中共中央关于持之以恒推进全面从严治党若干重大问题的决定〉的说明》的英文、法文、西班牙文、日文、俄文、德文、阿拉伯文、葡萄牙文、越南文、老挝文等10种外文版已由中央编译出版社、外文出版社出版，即日起向国内外公开发行。\n同时，蒙古文、藏文、维吾尔文、哈萨克文、朝鲜文、彝文、壮文等7种民族文版已由民族出版社出版，即日起向全国公开发行。",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "party",
+  "keywords": [
+    "全面从严治党",
+    "党的二十届五中全会",
+    "文件出版发行"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中国共产党第二十届中央委员会",
+      "name_en": "20th CPC Central Committee"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全面从严治党",
+      "name_en": "Full and Rigorous Party Self-Governance"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "党的二十届五中全会",
+      "name_en": "Fifth Plenary Session of the 20th CPC Central Committee"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "文件出版发行",
+      "name_en": "Document Publication and Distribution"
+    }
+  ],
+  "tags_zh": [
+    "中国共产党第二十届中央委员会",
+    "北京",
+    "全面从严治党",
+    "党的二十届五中全会",
+    "文件出版发行"
+  ],
+  "tags_en": [
+    "20th CPC Central Committee",
+    "Beijing",
+    "Full and Rigorous Party Self-Governance",
+    "Fifth Plenary Session of the 20th CPC Central Committee",
+    "Document Publication and Distribution"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中国共产党第二十届中央委员会",
+        "name_en": "20th CPC Central Committee"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261229-peoples_politics-9faad1",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "gov_cn_yaowen",
+      "source_tier": 1,
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089930.htm",
+      "title_zh": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+      "published_at": "2026-12-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

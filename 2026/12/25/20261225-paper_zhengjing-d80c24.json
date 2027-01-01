@@ -1,0 +1,83 @@
+{
+  "id": "20261225-paper_zhengjing-d80c24",
+  "source": "paper_zhengjing",
+  "source_name_zh": "澎湃新闻 时政",
+  "source_name_en": "The Paper — Politics & Economy",
+  "source_media_id": "legacy:paper_zhengjing",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "project_curated",
+  "source_url": "https://www.thepaper.cn/newsDetail_forward_34783717",
+  "title_zh": "北京：持普通小客车指标市民可不限次数切换购置燃油车或新能源车",
+  "title_en": "Beijing: Holders of Ordinary Passenger Car Quota Can Switch Between Fuel and New Energy Vehicles Unlimited Times",
+  "summary_zh": "12月25日，北京市机动车调控管理办公室表示，按2025年修订的实施细则，持普通小客车指标购买新能源车后，出售或报废仍可申请普通指标，切换次数不限。",
+  "summary_en": "On Dec 25, the Beijing Municipal Vehicle Regulation Office said that under the 2025 revised rules, holders of ordinary passenger car quotas who buy new energy vehicles may still obtain an ordinary quota after selling or scrapping them, with no limit on switches.",
+  "body_zh": "北京：持普通小客车指标市民，可不限次数切换购置燃油车或新能源车\n刘洋/@北京青年报\n12月26日，北京将进行2026年最后一期普通小客车（油车）指标配置。12月25日，据北京市机动车调控管理办公室介绍，北京支持普通小客车指标购置新能源小客车。\n根据《<北京市小客车数量调控暂行规定>实施细则（2025年修订）》第二十九条规定，持普通小客车指标购置的新能源小客车在出售、报废后，可以申请普通小客车更新指标。按此规定，普通指标可不限次数切换购置燃油车或新能源车。\n持有普通小客车指标的市民可以自由选择购买燃油小客车、纯电动小客车、插电式混合动力（含增程式）小客车和燃料电池小客车等。持有普通小客车指标购买登记的以上类型小客车，在车辆出售或报废后，机动车所有人仍可更新为普通小客车指标，没有次数限制。",
+  "image_url": null,
+  "published_at": "2026-12-25T12:00:00+00:00",
+  "event_date": "2026-12-25",
+  "ingested_at": "2026-12-25T10:49:33Z",
+  "topic": "economy",
+  "keywords": [
+    "小客车指标调控",
+    "新能源汽车",
+    "汽车消费"
+  ],
+  "tags": [
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "小客车指标调控",
+      "name_en": "Passenger Car Quota Regulation"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "新能源汽车",
+      "name_en": "New Energy Vehicles"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "汽车消费",
+      "name_en": "Auto Consumption"
+    }
+  ],
+  "tags_zh": [
+    "北京",
+    "小客车指标调控",
+    "新能源汽车",
+    "汽车消费"
+  ],
+  "tags_en": [
+    "Beijing",
+    "Passenger Car Quota Regulation",
+    "New Energy Vehicles",
+    "Auto Consumption"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "neutral",
+  "importance": 2,
+  "cluster_id": "evt-20261225-paper_zhengjing-d80c24",
+  "is_cluster_canonical": true,
+  "also_covered_by": [],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

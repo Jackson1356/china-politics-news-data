@@ -1,0 +1,111 @@
+{
+  "id": "20261229-peoples_politics-acdddb",
+  "source": "peoples_politics",
+  "source_name_zh": "人民网 政治",
+  "source_name_en": "People's Daily Politics",
+  "source_media_id": "people_provincial_network",
+  "source_admin_level": "provincial",
+  "source_parent_org_id": "people_daily",
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "http://politics.people.com.cn/n1/2026/1229/c1001-40859987.html",
+  "title_zh": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言",
+  "title_en": "Wang Yi Attends 2026 Symposium on International Situation and China's Diplomacy and Delivers Keynote Speech",
+  "summary_zh": "12月29日，中共中央政治局委员、外交部长王毅在北京出席2026年国际形势与中国外交研讨会开幕式并作主旨发言，盘点全年外交亮点。",
+  "summary_en": "On December 29, Chinese Foreign Minister Wang Yi attended the opening of a symposium on the international situation and China's diplomacy in Beijing and delivered a keynote speech reviewing the year's diplomatic highlights.",
+  "body_zh": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言\n新华社北京12月29日电（记者冯歆然、吴梦桐）中共中央政治局委员、外交部长王毅29日在北京出席2026年国际形势与中国外交研讨会开幕式并作主旨发言。\n王毅表示，2026年的世界动荡变革、孕育新机。2026年的中国自信自强、稳健前行。2026年的中国外交胸怀天下、担当作为。习近平总书记以人类前途为怀、以民族复兴为念，擘画带领中国外交取得新的标志性成就，引领塑造了百年变局新的历史时刻，开创了国际关系史新的时代篇章。\n王毅强调，盘点全年外交工作，七大亮点举世瞩目。一是人类命运共同体建设开拓进取，彰显共建美好世界的新担当；二是中美元首四度会晤，确立建设性战略稳定关系的新定位；三是APEC深圳会议成果丰硕，绘就亚太共同体建设的新蓝图；四是中俄美元首会晤史无前例，塑造大国关系的新范式；五是四大全球倡议落地落实，开辟引领全球治理的新境界；六是高水平对外开放惠及世界，汇聚全球发展的新动能；七是“中国之治”赢得世界认可，带动我国国际影响力实现了新跃升。此外，各领域各方向对外工作卓有成效。\n王毅表示，中国的大国强国外交越来越展现出鲜明的中国特色、中国风格、中国风范，进入一个可以更有作为的新阶段。2027年我们将以习近平外交思想为指引，奋力书写中国特色大国外交新华章。\n研讨会由中国国际问题研究院主办。",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "foreign",
+  "keywords": [
+    "中国外交",
+    "大国关系",
+    "全球治理"
+  ],
+  "tags": [
+    {
+      "kind": "person",
+      "id": "wang-yi",
+      "name_zh": "王毅",
+      "name_en": "Wang Yi"
+    },
+    {
+      "kind": "institution",
+      "id": "MFA",
+      "name_zh": "外交部",
+      "name_en": "Ministry of Foreign Affairs"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "中国外交",
+      "name_en": "China's Diplomacy"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "大国关系",
+      "name_en": "Major-Country Relations"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "全球治理",
+      "name_en": "Global Governance"
+    }
+  ],
+  "tags_zh": [
+    "王毅",
+    "外交部",
+    "北京",
+    "中国外交",
+    "大国关系",
+    "全球治理"
+  ],
+  "tags_en": [
+    "Wang Yi",
+    "Ministry of Foreign Affairs",
+    "Beijing",
+    "China's Diplomacy",
+    "Major-Country Relations",
+    "Global Governance"
+  ],
+  "entities": {
+    "politicians": [
+      "wang-yi"
+    ],
+    "institutions": [
+      "MFA"
+    ],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": []
+  },
+  "sentiment": "positive",
+  "importance": 4,
+  "cluster_id": "evt-20261229-peoples_politics-acdddb",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "xinhua_leaders",
+      "source_tier": 1,
+      "url": "https://www.news.cn/politics/leaders/20261229/ac80b0c47d434f52a33ec6a66446ffff/c.html",
+      "title_zh": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言",
+      "published_at": "2026-12-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}

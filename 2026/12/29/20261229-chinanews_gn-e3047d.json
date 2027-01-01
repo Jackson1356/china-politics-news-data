@@ -1,0 +1,104 @@
+{
+  "id": "20261229-chinanews_gn-e3047d",
+  "source": "chinanews_gn",
+  "source_name_zh": "中国新闻网 国内",
+  "source_name_en": "China News Service",
+  "source_media_id": "china_news_service",
+  "source_admin_level": "central",
+  "source_parent_org_id": null,
+  "source_authority": "cac_internet_news_sources_2025_06",
+  "source_url": "https://www.chinanews.com.cn/gn/2026/12-29/10756756.shtml",
+  "title_zh": "中央军委表彰全军军事训练先进单位和先进个人",
+  "title_en": "Central Military Commission Commends Advanced Units and Individuals in Military Training",
+  "summary_zh": "中央军委日前印发通报，表彰10个全军军事训练先进单位和20名先进个人，并号召全军部队向受表彰单位和个人学习。",
+  "summary_en": "The Central Military Commission issued a notice commending 10 advanced units and 20 individuals for military training excellence, urging all troops to learn from them.",
+  "body_zh": "中央军委表彰全军军事训练先进单位和先进个人\n新华社北京12月29日电 日前，中央军委印发通报，对10个全军军事训练先进单位和20名全军军事训练先进个人予以表彰。\n通报指出，近年来，全军部队坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻习近平强军思想，深入贯彻新时代军事战略方针，全面落实新时代政治建军方略，着眼提升打赢现代战争能力，积极适应军事形态变革新要求，坚持向战聚焦、向联聚力、向新突破，大力加强实战化训练，着力推动训练改革创新，持续打造先进战斗力，涌现出一批政治立场坚定、训练实绩突出、示范作用明显的先进典型。\n通报号召，全军部队和广大官兵要以受表彰的单位和个人为榜样，坚决贯彻党中央、中央军委决策部署和习主席重要指示精神，加强党对军事训练工作的领导，强化当兵打仗、带兵打仗、练兵打仗思想，坚定不移把军事训练摆在战略位置、作为中心工作，紧盯科技之变、战争之变、对手之变，深化体系练兵、科技练兵、对抗练兵，强化指挥员带头参训组训，加强军事斗争一线练兵，加大新域新质力量训练，赓续优良传统，弘扬一不怕苦、二不怕死战斗精神，练强指挥能力，练好战斗本领，练硬战斗作风，以崭新政治面貌迎接建军一百周年。\n国内新闻精选：\n- 2026年12月29日 16:43:03\n- 2026年12月29日 14:32:57\n- 2026年12月29日 12:55:54\n- 2026年12月29日 12:22:52\n- 2026年12月29日 10:35:00\n- 2026年12月29日 10:12:30\n- 2026年12月29日 10:07:08\n- 2026年12月28日 10:32:48\n- 2026年12月28日 09:47:43\n- 2026年12月27日 13:15:08",
+  "image_url": null,
+  "published_at": "2026-12-29T12:00:00+00:00",
+  "event_date": "2026-12-29",
+  "ingested_at": "2026-12-29T11:24:49Z",
+  "topic": "party",
+  "keywords": [
+    "军事训练",
+    "表彰先进",
+    "实战化练兵"
+  ],
+  "tags": [
+    {
+      "kind": "institution",
+      "id": null,
+      "name_zh": "中央军委",
+      "name_en": "Central Military Commission"
+    },
+    {
+      "kind": "location",
+      "id": "CN-BJ",
+      "name_zh": "北京",
+      "name_en": "Beijing"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "军事训练",
+      "name_en": "Military Training"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "表彰先进",
+      "name_en": "Commendation of Advanced Models"
+    },
+    {
+      "kind": "theme",
+      "id": null,
+      "name_zh": "实战化练兵",
+      "name_en": "Combat-Oriented Training"
+    }
+  ],
+  "tags_zh": [
+    "中央军委",
+    "北京",
+    "军事训练",
+    "表彰先进",
+    "实战化练兵"
+  ],
+  "tags_en": [
+    "Central Military Commission",
+    "Beijing",
+    "Military Training",
+    "Commendation of Advanced Models",
+    "Combat-Oriented Training"
+  ],
+  "entities": {
+    "politicians": [],
+    "institutions": [],
+    "locations": [
+      "CN-BJ"
+    ],
+    "companies": [
+      {
+        "name_zh": "中央军委",
+        "name_en": "Central Military Commission"
+      }
+    ]
+  },
+  "sentiment": "positive",
+  "importance": 3,
+  "cluster_id": "evt-20261229-chinanews_gn-e3047d",
+  "is_cluster_canonical": true,
+  "also_covered_by": [
+    {
+      "source": "paper_zhengjing",
+      "source_tier": 1,
+      "url": "https://www.thepaper.cn/newsDetail_forward_34810053",
+      "title_zh": "中央军委表彰全军军事训练先进单位和先进个人",
+      "published_at": "2026-12-29T12:00:00+00:00"
+    }
+  ],
+  "extraction": {
+    "model": "deepseek-v4-flash",
+    "version": "v1",
+    "deepseek_upgraded": false,
+    "deepseek_notes": null
+  }
+}
